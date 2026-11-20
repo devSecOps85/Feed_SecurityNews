@@ -10,6 +10,7 @@ Este documento define as regras para processar links, e-mails e newsletters de c
 - **Ordem cronológica inversa dentro de cada `.md`:** As notícias mais recentes devem ficar sempre **no topo** do arquivo (logo abaixo do título `# ...`), empurrando as mais antigas para baixo.
 - **Deduplicação obrigatória:** Nunca registrar a mesma notícia, CVE ou incidente duas vezes. Se uma nova fonte trouxer detalhes adicionais sobre um item já registrado, **atualizar a entrada existente** e acrescentar a nova fonte.
 - **Idioma:** Todo o conteúdo resumido deve ser escrito em **Português (PT-BR)**, mantendo termos técnicos, nomes de CVEs, flags e versões originais.
+- **Compatibilidade com Obsidian (Vault):** Este repositório é utilizado como um *Vault* do Obsidian. Use sempre links relativos padrão (`[texto](./pasta/arquivo.md)`) entre notas e evite âncoras no estilo slug do GitHub (`#titulo-com-hifens`), pois não resolvem no Obsidian (se precisar referenciar uma seção interna, use `[[#Nome Exato da Seção]]`).
 
 ---
 

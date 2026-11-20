@@ -4,21 +4,6 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 ---
 
-## Sumário
-
-- [Atenção Imediata (Exploração Ativa / PoC Pública Crítica)](#atenção-imediata-exploração-ativa--poc-pública-crítica)
-- [Índice por Categoria](#índice-por-categoria)
-  - [01. Redes e Infraestrutura](#01-redes-e-infraestrutura)
-  - [02. Linguagens e Runtimes](#02-linguagens-e-runtimes)
-  - [03. Bancos de Dados](#03-bancos-de-dados)
-  - [04. Endpoints, Browsers e Mobile](#04-endpoints-browsers-e-mobile)
-  - [05. Plataformas Corporativas e Cloud](#05-plataformas-corporativas-e-cloud)
-  - [06. IA e Segurança](#06-ia-e-segurança)
-  - [07. Ameaças, APTs e Incidentes](#07-ameaças-apts-e-incidentes)
-  - [08. Gestão e Governança](#08-gestão-e-governança)
-
----
-
 ## Atenção Imediata (Exploração Ativa / PoC Pública Crítica)
 
 - **Java / OpenJDK — Java4Shell (`CVE-2026-114938`):** Tentativas de exploração ativa em andamento e alerta imediato da CISA. Afeta Jira, Jenkins, Confluence, Keycloak e PingFederate. [Ver detalhes](./02-Linguagens-e-Runtimes/java-openjdk.md)
