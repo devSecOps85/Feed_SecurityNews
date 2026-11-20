@@ -1,10 +1,15 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-19
+ultima_atualizacao: 2026-11-20
 ---
 
 # APTs e Espionagem
+
+## 2026-11-20 — Comissão Europeia confirma ciberataque assistido por IA (ARTEX) que paralisou serviços internos
+- **Tipo:** Incidente / Ameaças com IA
+- **Resumo:** A **Comissão Europeia** confirmou que um ciberataque detectado em 22 de outubro envolveu o uso indevido de ferramenta de IA (identificada como o framework **ARTEX**, segundo o CERT-EU) e manteve sistemas internos críticos fora do ar por mais de 10 dias, incluindo **Sysper** (RH/salários), **MyPMO** e sistemas de tradução. Não há evidência de vazamento amplo de dados de servidores nem pedido de resgate.
+- **Fontes:** SecurityWeek (20/11/2026)
 
 ## 2026-11-19 — APT russo Star Blizzard se passa por funcionário de empresa invadida para atacar organização nos EUA
 - **Tipo:** APT / Espionagem Cibernética (Star Blizzard / FSB)

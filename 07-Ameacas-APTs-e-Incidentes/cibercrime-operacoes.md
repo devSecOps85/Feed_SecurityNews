@@ -1,10 +1,25 @@
 ---
 tecnologia: Cibercrime e Operações
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-19
+ultima_atualizacao: 2026-11-20
 ---
 
 # Cibercrime e Operações
+
+## 2026-11-20 — Vazamento no SBC Medical Group afeta 1,62 milhão de clientes e 20 mil funcionários
+- **Tipo:** Incidente / Violação de Dados
+- **Resumo:** Em formulário 8-K à SEC, o **SBC Medical Group** (rede de clínicas no Japão) revelou dois incidentes simultâneos descobertos em 16/11/2026: acesso a bancos de dados internos e comprometimento de contas administrativas na plataforma de reservas terceirizada **Tribeau** (56 clínicas). Foram expostos dados de cerca de **1,624 milhão** de pacientes/clientes e **20.000** funcionários (incluindo dados bancários e fiscais de 459 colaboradores).
+- **Fontes:** SecurityWeek (20/11/2026)
+
+## 2026-11-20 — JPMorgan, Visa e Mastercard atribuem vazamentos a incidentes em terceiros após alegação do grupo n0n
+- **Tipo:** Incidente / Violação de Dados (Terceiros)
+- **Resumo:** Após o grupo de extorsão **n0n** reivindicar o vazamento de dados de clientes, **JPMorgan Chase**, **Visa** e **Mastercard** negaram invasões em suas redes centrais ou exposição de números de cartões e contas financeiras. Os três bancos atribuíram os vazamentos a fornecedores externos (parceiros de marketing no JPMorgan, provedor na região APAC na Visa e programa de benefícios na Mastercard), expondo nomes, e-mails e dados de contato limitados.
+- **Fontes:** SecurityWeek (20/11/2026)
+
+## 2026-11-20 — Empresas de energia da Noruega (Equinor e Skagerak Energi) sofrem ciberataques em sistemas de TI
+- **Tipo:** Incidente de Segurança (Setor de Energia)
+- **Resumo:** As companhias norueguesas de energia **Equinor** e **Skagerak Energi** confirmaram ciberataques direcionados a parte de seus sistemas de TI. Ambas informaram que a produção e as operações não foram afetadas e que não há indícios iniciais de exfiltração de dados.
+- **Fontes:** SecurityWeek (20/11/2026)
 
 ## 2026-11-19 — Barracuda sofre invasão em contas na nuvem atribuída a ataques automatizados com ARTEX
 - **Tipo:** Incidente / Ameaças com IA (Barracuda / ARTEX)

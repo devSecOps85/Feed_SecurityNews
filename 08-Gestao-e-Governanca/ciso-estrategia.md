@@ -1,10 +1,15 @@
 ---
 tecnologia: CISO e Estratégia
 categoria: Gestão e Governança
-ultima_atualizacao: 2026-11-19
+ultima_atualizacao: 2026-11-20
 ---
 
 # CISO e Estratégia
+
+## 2026-11-20 — Debate sobre velocidade de patches com IA após onda de interrupções globais
+- **Tipo:** Análise / Governança e Resiliência
+- **Resumo:** A sequência de interrupções recentes (Microsoft 365, FAA, JPMorgan e NSA) gerou debate sobre o impacto da velocidade de correções impulsionada por IA. Especialistas como Gil Tene (Azul) e Nick Andersen (diretor interino da CISA) destacaram que a pressão para aplicar grandes volumes de updates rapidamente sobrecarrega infraestruturas legadas e reforça a necessidade de priorizar **resiliência operacional** nos pipelines de atualização.
+- **Fontes:** SecurityWeek (20/11/2026)
 
 ## 2026-11-19 — Google Project Zero reduz prazo de divulgação para 30 dias até 2028 diante da aceleração por IA
 - **Tipo:** Política de Divulgação / Estratégia (Project Zero)

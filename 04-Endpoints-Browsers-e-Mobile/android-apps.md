@@ -1,10 +1,17 @@
 ---
 tecnologia: Apps Android
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-11-18
+ultima_atualizacao: 2026-11-20
 ---
 
 # Apps Android
+
+## 2026-11-20 — WhatsApp corrige falha no Android descoberta durante operação contra campanha de golpes
+- **CVE / Severidade:** CVE-2026-23871 (Média)
+- **Status:** Exploração em campanha de golpes / Patch disponível
+- **Resumo:** A Meta corrigiu no WhatsApp e WhatsApp Business para Android uma falha de validação incompleta de URLs externas em respostas de anúncios *Click to WhatsApp*, descoberta durante ação contra golpistas. O bug permitia carregar mídia a partir de URL controlada pelo atacante no chat, podendo expor o endereço IP da vítima e dar aparência legítima a mensagens fraudulentas.
+- **Afetados / Correção:** Atualizar o WhatsApp / WhatsApp Business no Android para a versão **2.26.17.4** ou superior.
+- **Fontes:** SecurityWeek (20/11/2026), The Hacker News
 
 ## 2026-11-18 — Pesquisadores demonstram dois exploits de RCE que burlam defesas do Telegram no Android
 - **Tipo:** Pesquisa / Vulnerabilidade Mobile (Telegram)
