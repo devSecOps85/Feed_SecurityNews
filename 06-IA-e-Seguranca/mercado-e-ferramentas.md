@@ -6,6 +6,16 @@ ultima_atualizacao: 2026-11-19
 
 # Mercado e Ferramentas de IA e Segurança
 
+## 2026-11-19 — Corma capta US$ 125 milhões e atinge US$ 1 bilhão para treinar modelos defensivos de IA
+- **Tipo:** Mercado / Investimento (Série A)
+- **Resumo:** A startup **Corma** levantou US$ 125 milhões em rodada Série A liderada pela NEA (com participação de Sequoia, Khosla e Coatue), alcançando *valuation* de US$ 1 bilhão três meses após sair do modo *stealth*. A empresa treina *foundation models* focados exclusivamente em telemetria defensiva (logs de auditoria, fluxos de rede e eventos de segurança) para atuar como força de trabalho autônoma ao lado de equipes de defesa.
+- **Fontes:** SecurityWeek (19/11/2026)
+
+## 2026-11-19 — PreTxt sai do modo stealth com US$ 5 milhões para supervisão em tempo real de agentes de IA
+- **Tipo:** Mercado / Investimento (Seed)
+- **Resumo:** Fundada por ex-líderes da AppOmni, a **PreTxt** captou US$ 5 milhões (liderados pela Deciens Capital) para lançar uma camada de *AI Supervision* em tempo de execução. Usando um motor quase determinístico que avalia ações em milissegundos, a ferramenta monitora agentes de IA no meio da tarefa para corrigir desvios de política ou escalar para revisão humana antes que ocorram impactos de negócio.
+- **Fontes:** SecurityWeek (19/11/2026)
+
 ## 2026-11-19 — Palo Alto Networks vai adquirir startup Applied Compute por US$ 4,5 bilhões
 - **Tipo:** Mercado / M&A
 - **Resumo:** Acordo em ações para adquirir a startup de IA **Applied Compute**, trazendo uma plataforma de pós-treinamento, *fine-tuning* e inferência segura de modelos *open-weight* em nuvens públicas e ambientes soberanos. A conclusão está prevista para o 3º trimestre fiscal de 2027.

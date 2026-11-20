@@ -14,6 +14,9 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - **PHP — PHP2Shell (`CVE-2026-109618` / `CVE-2026-109619`) e 7 novas RCEs:** Exploração ativa contra interfaces de gerenciamento de firewalls e novo pacote de correções em 19/11/2026. [Ver detalhes](./02-Linguagens-e-Runtimes/php.md) | [Firewalls](./01-Redes-e-Infraestrutura/firewalls.md)
 - **Python / PyPI — `agent-framework` (Microsoft):** Versões `1.26.1` e `1.26.2` comprometidas com ladrão de credenciais Azure/GitHub. [Ver detalhes](./02-Linguagens-e-Runtimes/python-supply-chain.md)
 - **UnrealIRCd (`CVE-2026-114713`):** Injeção de comandos no módulo `labeled-response` sob exploração ativa e incluída no catálogo KEV da CISA. [Ver detalhes](./01-Redes-e-Infraestrutura/unrealircd.md)
+- **N-able N-central (17 zero-days *Able2Shell*):** Exploração ativa com mineradores e PoCs públicas; APIs legadas bloqueadas no Hotfix 3. [Ver detalhes](./05-Plataformas-e-Cloud/n-able.md)
+- **ConnectWise ScreenConnect (`CVE-2026-84869` / `CVE-2026-127603`):** Campanha ativa contra MSPs implantando o toolkit **SCKit**. [Ver detalhes](./05-Plataformas-e-Cloud/screenconnect.md)
+- **Copeland XWEB EVO (`CVE-2026-124010` / `CVE-2026-124014`):** RCE crítica como `root` em controladores de refrigeração (*End-of-Support*, sem patch) com sondagens ativas. [Ver detalhes](./01-Redes-e-Infraestrutura/ics-ot.md)
 
 ---
 
@@ -26,6 +29,8 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Perforce Puppet (`puppet.md`)](./01-Redes-e-Infraestrutura/puppet.md)
 - [Hardware e TPM (`hardware-tpm.md`)](./01-Redes-e-Infraestrutura/hardware-tpm.md)
 - [UnrealIRCd (`unrealircd.md`)](./01-Redes-e-Infraestrutura/unrealircd.md)
+- [Tor (`tor.md`)](./01-Redes-e-Infraestrutura/tor.md)
+- [ICS e OT — Copeland (`ics-ot.md`)](./01-Redes-e-Infraestrutura/ics-ot.md)
 
 ### 02. Linguagens e Runtimes
 - [Java / OpenJDK (`java-openjdk.md`)](./02-Linguagens-e-Runtimes/java-openjdk.md)
@@ -41,12 +46,14 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 ### 04. Endpoints, Browsers e Mobile
 - [Google Chrome (`chrome.md`)](./04-Endpoints-Browsers-e-Mobile/chrome.md)
 - [Apps Android (`android-apps.md`)](./04-Endpoints-Browsers-e-Mobile/android-apps.md)
+- [Apple iOS / macOS (`apple-ios-macos.md`)](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md)
 
 ### 05. Plataformas Corporativas e Cloud
 - [Splunk (`splunk.md`)](./05-Plataformas-e-Cloud/splunk.md)
 - [Apache e Atlassian (`apache-atlassian.md`)](./05-Plataformas-e-Cloud/apache-atlassian.md)
 - [Microsoft Cloud e Segurança (`microsoft-cloud.md`)](./05-Plataformas-e-Cloud/microsoft-cloud.md)
 - [N-able (`n-able.md`)](./05-Plataformas-e-Cloud/n-able.md)
+- [ConnectWise ScreenConnect (`screenconnect.md`)](./05-Plataformas-e-Cloud/screenconnect.md)
 
 ### 06. IA e Segurança
 - [Governança e Riscos de IA (`governanca-e-riscos-ia.md`)](./06-IA-e-Seguranca/governanca-e-riscos-ia.md)

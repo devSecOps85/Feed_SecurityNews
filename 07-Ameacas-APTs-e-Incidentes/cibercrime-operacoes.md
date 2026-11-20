@@ -6,6 +6,26 @@ ultima_atualizacao: 2026-11-19
 
 # Cibercrime e Operações
 
+## 2026-11-19 — Barracuda sofre invasão em contas na nuvem atribuída a ataques automatizados com ARTEX
+- **Tipo:** Incidente / Ameaças com IA (Barracuda / ARTEX)
+- **Resumo:** A **Barracuda Networks** revelou que atacantes invadiram cerca de 10 contas na nuvem ao longo de 44 horas (1–2 de novembro) usando uma chave de acesso antiga emitida a um fornecedor de IA comprometido. Os invasores pivotaram rapidamente para sistemas de análise de dados, tokens de código-fonte e clusters Kubernetes com padrões associados ao framework agêntico **ARTEX** — alvo de alerta do FBI por comprimir invasões completas para menos de 3 horas.
+- **Fontes:** SecurityWeek (19/11/2026), FBI
+
+## 2026-11-19 — Vazamento na Uber expõe dados de 149.346 motoristas após invasão na Fireworks AI
+- **Tipo:** Incidente / Violação de Dados (Terceiros)
+- **Resumo:** Notificações regulatórias nos EUA confirmaram que **149.346 motoristas da Uber** tiveram dados expostos após um incidente em 7 de outubro na provedora de IA **Fireworks AI**. Atacantes usaram credenciais comprometidas da fornecedora para acessar uma conta em nuvem da Uber sem acionar alertas, expondo nomes, endereços, datas de nascimento, números e imagens de carteiras de motorista e documentos oficiais.
+- **Fontes:** SecurityWeek (19/11/2026), BleepingComputer
+
+## 2026-11-19 — Fandango alerta clientes sobre exposição de dados de cartões por web skimmer no checkout
+- **Tipo:** Incidente / E-skimming
+- **Resumo:** A **Fandango Media** notificou compradores de ingressos sobre a injeção de código malicioso (*web skimmer*) em suas páginas de checkout entre 8 e 11 de outubro de 2026. O ataque expôs números de cartões, códigos CVV, datas de validade, CEPs de cobrança e e-mails; senhas e números de Seguro Social não foram comprometidos.
+- **Fontes:** SecurityWeek (19/11/2026), BleepingComputer
+
+## 2026-11-19 — Ipsos investiga invasão em sistema interno descoberta em 11 de novembro
+- **Tipo:** Incidente de Segurança
+- **Resumo:** A gigante de pesquisas de mercado **Ipsos** comunicou estar investigando um acesso não autorizado a um de seus sistemas internos de informação, descoberto e denunciado às autoridades em 11 de novembro. A empresa afirmou que o incidente não afetou suas operações contínuas e que ainda apura se dados de clientes ou respondentes foram comprometidos.
+- **Fontes:** SecurityWeek (19/11/2026)
+
 ## 2026-11-19 — Rede classificada da NSA (NSANet) sai do ar durante manutenção
 - **Tipo:** Incidente Operacional
 - **Resumo:** A rede interna classificada da NSA (**NSANet**) sofreu uma interrupção que levou ao alerta interno *"code yellow"* e ao adiamento da chegada de pessoal não essencial em Fort Meade. A agência atribuiu a falha a "degradação temporária durante manutenção de rotina programada" e afirmou não haver indícios de ciberataque.
@@ -29,4 +49,4 @@ ultima_atualizacao: 2026-11-19
 ## 2026-11-16 — Chave roubada da Fireworks AI levou a incidente com extensão trojanizada do Claude Code no Cursor
 - **Tipo:** Incidente / Cadeia de Suprimentos (Cursor / Fireworks AI)
 - **Resumo:** A **Cursor** revelou que a publicação de versões maliciosas da extensão **Claude Code** (`2.1.312` e `2.1.313`) em seu marketplace decorreu de uma invasão à provedora **Fireworks AI**, onde atacantes roubaram uma chave de acesso a um bucket compartilhado contendo traços com credenciais não redigidas (<0,01% dos clientes). Com essas credenciais, os invasores pivotaram para ferramentas SaaS internas da Cursor e injetaram a extensão trojanizada no cache do marketplace, expondo cerca de 5.000 desenvolvedores por ~11 horas (a Anthropic não foi comprometida).
-- **Fontes:** The Hacker News (16/11/2026), Cursor
+- **Fontes:** The Hacker News (16/11/2026), Cursor, SecurityWeek (19/11/2026)
