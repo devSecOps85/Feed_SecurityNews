@@ -1,0 +1,61 @@
+# Base de Conhecimento — Notícias de Cibersegurança
+
+Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo. Consulte [AGENTS.md](./AGENTS.md) para as regras de curadoria.
+
+---
+
+## Atenção Imediata (Exploração Ativa / PoC Pública Crítica)
+
+- **Java / OpenJDK — Java4Shell (`CVE-2026-114938`):** Tentativas de exploração ativa em andamento e alerta imediato da CISA. Afeta Jira, Jenkins, Confluence, Keycloak e PingFederate. [Ver detalhes](./02-Linguagens-e-Runtimes/java-openjdk.md)
+- **NGINX / F5 — NGINX2Root (`CVE-2026-123007`):** Falha crítica de 10 anos no HTTP/2 com PoCs públicas e potencial escalação para `root`. [Ver detalhes](./01-Redes-e-Infraestrutura/nginx-f5.md)
+- **Perforce Puppet (`CVE-2026-115731`):** RCE crítica sob exploração ativa e incluída no catálogo KEV da CISA. [Ver detalhes](./01-Redes-e-Infraestrutura/puppet.md)
+- **Cisco Expressway (`CVE-2026-76466`, CVSS 9.8):** RCE crítica explorada logo após publicação de PoC no GitHub. [Ver detalhes](./01-Redes-e-Infraestrutura/cisco.md)
+- **Apache Roller (`CVE-2026-129448`) e Axis (`CVE-2026-90436`):** Vulnerabilidades críticas exploradas ativamente em ataques. [Ver detalhes](./05-Plataformas-e-Cloud/apache-atlassian.md)
+- **PHP — PHP2Shell (`CVE-2026-109618` / `CVE-2026-109619`) e 7 novas RCEs:** Exploração ativa contra interfaces de gerenciamento de firewalls e novo pacote de correções em 19/11/2026. [Ver detalhes](./02-Linguagens-e-Runtimes/php.md) | [Firewalls](./01-Redes-e-Infraestrutura/firewalls.md)
+- **Python / PyPI — `agent-framework` (Microsoft):** Versões `1.26.1` e `1.26.2` comprometidas com ladrão de credenciais Azure/GitHub. [Ver detalhes](./02-Linguagens-e-Runtimes/python-supply-chain.md)
+- **UnrealIRCd (`CVE-2026-114713`):** Injeção de comandos no módulo `labeled-response` sob exploração ativa e incluída no catálogo KEV da CISA. [Ver detalhes](./01-Redes-e-Infraestrutura/unrealircd.md)
+
+---
+
+## Índice por Categoria
+
+### 01. Redes e Infraestrutura
+- [Cisco (`cisco.md`)](./01-Redes-e-Infraestrutura/cisco.md)
+- [NGINX e F5 (`nginx-f5.md`)](./01-Redes-e-Infraestrutura/nginx-f5.md)
+- [Firewalls (`firewalls.md`)](./01-Redes-e-Infraestrutura/firewalls.md)
+- [Perforce Puppet (`puppet.md`)](./01-Redes-e-Infraestrutura/puppet.md)
+- [Hardware e TPM (`hardware-tpm.md`)](./01-Redes-e-Infraestrutura/hardware-tpm.md)
+- [UnrealIRCd (`unrealircd.md`)](./01-Redes-e-Infraestrutura/unrealircd.md)
+
+### 02. Linguagens e Runtimes
+- [Java / OpenJDK (`java-openjdk.md`)](./02-Linguagens-e-Runtimes/java-openjdk.md)
+- [PHP (`php.md`)](./02-Linguagens-e-Runtimes/php.md)
+- [Ruby (`ruby.md`)](./02-Linguagens-e-Runtimes/ruby.md)
+- [Python / Supply Chain (`python-supply-chain.md`)](./02-Linguagens-e-Runtimes/python-supply-chain.md)
+
+### 03. Bancos de Dados
+- [Oracle (`oracle.md`)](./03-Bancos-de-Dados/oracle.md)
+- [PostgreSQL (`postgresql.md`)](./03-Bancos-de-Dados/postgresql.md)
+- [MySQL (`mysql.md`)](./03-Bancos-de-Dados/mysql.md)
+
+### 04. Endpoints, Browsers e Mobile
+- [Google Chrome (`chrome.md`)](./04-Endpoints-Browsers-e-Mobile/chrome.md)
+- [Apps Android (`android-apps.md`)](./04-Endpoints-Browsers-e-Mobile/android-apps.md)
+
+### 05. Plataformas Corporativas e Cloud
+- [Splunk (`splunk.md`)](./05-Plataformas-e-Cloud/splunk.md)
+- [Apache e Atlassian (`apache-atlassian.md`)](./05-Plataformas-e-Cloud/apache-atlassian.md)
+- [Microsoft Cloud e Segurança (`microsoft-cloud.md`)](./05-Plataformas-e-Cloud/microsoft-cloud.md)
+- [N-able (`n-able.md`)](./05-Plataformas-e-Cloud/n-able.md)
+
+### 06. IA e Segurança
+- [Governança e Riscos de IA (`governanca-e-riscos-ia.md`)](./06-IA-e-Seguranca/governanca-e-riscos-ia.md)
+- [Mercado e Ferramentas (`mercado-e-ferramentas.md`)](./06-IA-e-Seguranca/mercado-e-ferramentas.md)
+
+### 07. Ameaças, APTs e Incidentes
+- [Ransomware (`ransomware.md`)](./07-Ameacas-APTs-e-Incidentes/ransomware.md)
+- [APTs e Espionagem (`apts-espionagem.md`)](./07-Ameacas-APTs-e-Incidentes/apts-espionagem.md)
+- [Cibercrime e Operações (`cibercrime-operacoes.md`)](./07-Ameacas-APTs-e-Incidentes/cibercrime-operacoes.md)
+
+### 08. Gestão e Governança
+- [CISO e Estratégia (`ciso-estrategia.md`)](./08-Gestao-e-Governanca/ciso-estrategia.md)
