@@ -17,6 +17,10 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - **N-able N-central (17 zero-days *Able2Shell*):** Exploração ativa com mineradores e PoCs públicas; APIs legadas bloqueadas no Hotfix 3. [Ver detalhes](./05-Plataformas-e-Cloud/n-able.md)
 - **ConnectWise ScreenConnect (`CVE-2026-84869` / `CVE-2026-127603`):** Campanha ativa contra MSPs implantando o toolkit **SCKit**. [Ver detalhes](./05-Plataformas-e-Cloud/screenconnect.md)
 - **Copeland XWEB EVO (`CVE-2026-124010` / `CVE-2026-124014`):** RCE crítica como `root` em controladores de refrigeração (*End-of-Support*, sem patch) com sondagens ativas. [Ver detalhes](./01-Redes-e-Infraestrutura/ics-ot.md)
+- **VMware vCenter (`CVE-2026-123890`, CVSS 9.8):** Zero-day explorado pelo grupo chinês Armory Castle (BONESAW) para acesso admin e exfiltração; corrigido no vCenter `8.0 U3m`. [Ver detalhes](./05-Plataformas-e-Cloud/vmware.md)
+- **Linux KVM em hosts AMD (`CVE-2026-99312`):** Falha permite que VMs convidadas leiam memória física do host quando virtualização aninhada está ativa. [Ver detalhes](./01-Redes-e-Infraestrutura/linux-kvm.md)
+- **Windows (`FastUnlock`):** Zero-day físico sem patch na tela de bloqueio do Windows 11 permite executar programas via Narrador. [Ver detalhes](./04-Endpoints-Browsers-e-Mobile/windows.md)
+- **PHP — phpAfterShell (`CVE-2026-126714`, CVSS 9.2):** Desserialização e RCE em sessões em arquivo; exige PHP `8.2.36+` / `8.3.37+` / `8.4.28+` / `8.5.13+`. [Ver detalhes](./02-Linguagens-e-Runtimes/php.md)
 
 ---
 
@@ -31,6 +35,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [UnrealIRCd (`unrealircd.md`)](./01-Redes-e-Infraestrutura/unrealircd.md)
 - [Tor (`tor.md`)](./01-Redes-e-Infraestrutura/tor.md)
 - [ICS e OT — Copeland (`ics-ot.md`)](./01-Redes-e-Infraestrutura/ics-ot.md)
+- [Linux KVM (`linux-kvm.md`)](./01-Redes-e-Infraestrutura/linux-kvm.md)
 
 ### 02. Linguagens e Runtimes
 - [Java / OpenJDK (`java-openjdk.md`)](./02-Linguagens-e-Runtimes/java-openjdk.md)
@@ -47,6 +52,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Google Chrome (`chrome.md`)](./04-Endpoints-Browsers-e-Mobile/chrome.md)
 - [Apps Android (`android-apps.md`)](./04-Endpoints-Browsers-e-Mobile/android-apps.md)
 - [Apple iOS / macOS (`apple-ios-macos.md`)](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md)
+- [Windows (`windows.md`)](./04-Endpoints-Browsers-e-Mobile/windows.md)
 
 ### 05. Plataformas Corporativas e Cloud
 - [Splunk (`splunk.md`)](./05-Plataformas-e-Cloud/splunk.md)
@@ -54,6 +60,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Microsoft Cloud e Segurança (`microsoft-cloud.md`)](./05-Plataformas-e-Cloud/microsoft-cloud.md)
 - [N-able (`n-able.md`)](./05-Plataformas-e-Cloud/n-able.md)
 - [ConnectWise ScreenConnect (`screenconnect.md`)](./05-Plataformas-e-Cloud/screenconnect.md)
+- [VMware vCenter (`vmware.md`)](./05-Plataformas-e-Cloud/vmware.md)
 
 ### 06. IA e Segurança
 - [Governança e Riscos de IA (`governanca-e-riscos-ia.md`)](./06-IA-e-Seguranca/governanca-e-riscos-ia.md)

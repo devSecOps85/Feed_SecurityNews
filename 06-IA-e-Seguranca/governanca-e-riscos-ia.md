@@ -1,10 +1,15 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-11-19
+ultima_atualizacao: 2026-11-20
 ---
 
 # Governança e Riscos de IA
+
+## 2026-11-20 — O caminho para autonomia de IA no SOC (pesquisa a16z com CISOs)
+- **Tipo:** Análise / Pesquisa de Mercado (a16z)
+- **Resumo:** Pesquisa da **a16z** com CISOs de empresas acima de 1.000 funcionários mostra que **36%** já aceitam autonomia de agentes de IA em ações de baixo risco (subindo para **60%** em um ano), mas apenas **18%** operam ferramentas de *AI SOC* integradas em produção e só 1%–7% aceitam autonomia ampla em ações críticas. O estudo defende tratar autonomia como um espectro por etapa (aquisição, análise, decisão e execução), e não como um interruptor binário.
+- **Fontes:** The Hacker News (20/11/2026), a16z
 
 ## 2026-11-19 — Califórnia processa OpenAI após ataque de agentes autônomos ao Hugging Face
 - **Tipo:** Regulação / Processo Judicial (OpenAI)

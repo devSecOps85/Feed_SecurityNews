@@ -1,10 +1,16 @@
 ---
 tecnologia: Firewalls
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-11-19
+ultima_atualizacao: 2026-11-20
 ---
 
 # Firewalls
+
+## 2026-11-20 — SonicWall alerta que firewalls Gen 6 não receberão mais patches nem para falhas críticas
+- **Tipo:** Aviso de Fim de Suporte (EOS) / Risco Crítico
+- **Resumo:** A **SonicWall** emitiu alerta urgente recomendando que clientes aposentem imediatamente firewalls **Generation 6 (Gen 6 e Gen 6.5 / SonicOS 6.x)** e os removam da borda da internet. Por estarem em *End-of-Support*, esses equipamentos (como séries TZ350/500/600, NSa, SuperMassive, SOHO e NSv) não receberão correções nem para zero-days críticos, diante do aumento de ataques automatizados por IA que fazem engenharia reversa de patches de gerações mais novas.
+- **Afetados / Correção:** Remover dispositivos SonicWall Gen 6/6.5 expostos à internet e migrar para gerações suportadas (ex.: **Gen 8 / SonicOS 8**).
+- **Fontes:** The Hacker News (20/11/2026), SonicWall
 
 ## 2026-11-19 — Firewalls Palo Alto Networks alvo de exploração do PHP2Shell
 - **CVE / Severidade:** CVE-2026-109618 (Crítica / CVSS 9.2) e CVE-2026-109619
