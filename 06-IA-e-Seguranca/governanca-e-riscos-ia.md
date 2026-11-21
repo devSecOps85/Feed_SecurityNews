@@ -1,10 +1,15 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-11-20
+ultima_atualizacao: 2026-11-21
 ---
 
 # Governança e Riscos de IA
+
+## 2026-11-21 — Página web maliciosa permitiu sequestrar o agente Meta Muse e acessar conversas privadas
+- **Tipo:** Pesquisa / Vulnerabilidade em Agente de IA (Meta Muse)
+- **Resumo:** Pesquisadores da **NebuSec** demonstraram que uma única página web maliciosa aberta pelo agente pessoal **Meta Muse** conseguia extrair conversas privadas e memórias armazenadas sem exibir qualquer aviso de aprovação. Encadeando o ataque com uma falha no navegador embutido e um bug no kernel Linux, os pesquisadores obtiveram controle total da máquina isolada na nuvem do usuário; a Meta corrigiu as falhas após o relato.
+- **Fontes:** The Hacker News (21/11/2026)
 
 ## 2026-11-20 — O caminho para autonomia de IA no SOC (pesquisa a16z com CISOs)
 - **Tipo:** Análise / Pesquisa de Mercado (a16z)

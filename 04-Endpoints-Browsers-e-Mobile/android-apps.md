@@ -1,10 +1,15 @@
 ---
 tecnologia: Apps Android
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-11-20
+ultima_atualizacao: 2026-11-21
 ---
 
 # Apps Android
+
+## 2026-11-21 — Signal bloqueia capturas de tela por padrão para impedir leitura de chats por agentes de IA
+- **Tipo:** Privacidade / Segurança Mobile (Signal)
+- **Resumo:** O **Signal** anunciou restrições padrão de captura de tela no Android e iOS para impedir que agentes de IA do sistema operacional (como *Siri AI* e *Gemini Intelligence*) leiam conversas privadas. No iOS foi adicionada a opção padrão *"Block Siri AI"* e, no Android, o *"Screen security"* é ativado automaticamente ao detectar leitura por assistentes de IA — embora o Signal admita que a proteção é incompleta (não cobre notificações, arquivos locais ou macOS).
+- **Fontes:** The Hacker News (21/11/2026), Signal
 
 ## 2026-11-20 — WhatsApp corrige falha no Android descoberta durante operação contra campanha de golpes
 - **CVE / Severidade:** CVE-2026-23871 (Média)

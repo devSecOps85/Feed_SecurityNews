@@ -21,6 +21,9 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - **Linux KVM em hosts AMD (`CVE-2026-99312`):** Falha permite que VMs convidadas leiam memória física do host quando virtualização aninhada está ativa. [Ver detalhes](./01-Redes-e-Infraestrutura/linux-kvm.md)
 - **Windows (`FastUnlock`):** Zero-day físico sem patch na tela de bloqueio do Windows 11 permite executar programas via Narrador. [Ver detalhes](./04-Endpoints-Browsers-e-Mobile/windows.md)
 - **PHP — phpAfterShell (`CVE-2026-126714`, CVSS 9.2):** Desserialização e RCE em sessões em arquivo; exige PHP `8.2.36+` / `8.3.37+` / `8.4.28+` / `8.5.13+`. [Ver detalhes](./02-Linguagens-e-Runtimes/php.md)
+- **GnuPG / GPGME (`CVE-2026-129975`):** Falha crítica de *double-free* via chaves OpenPGP maliciosas expõe dados ou permite RCE; atualizar para `GPGME 2.3.1` / `Gpg4win 5.1.2`. [Ver detalhes](./02-Linguagens-e-Runtimes/gnupg-gpgme.md)
+- **SAP NetWeaver (`CVE-2025-42884`):** Falha no Enterprise Portal incluída no catálogo CISA KEV sob exploração ativa (prazo BOD 26-04: 23/11/2026). [Ver detalhes](./05-Plataformas-e-Cloud/sap.md)
+- **MONAI Label (`CVE-2026-133968`):** Zero-day descoberto e explorado por agentes de IA ligados à China para acesso `root` em servidor universitário. [Ver detalhes](./07-Ameacas-APTs-e-Incidentes/apts-espionagem.md)
 
 ---
 
@@ -42,6 +45,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [PHP (`php.md`)](./02-Linguagens-e-Runtimes/php.md)
 - [Ruby (`ruby.md`)](./02-Linguagens-e-Runtimes/ruby.md)
 - [Python / Supply Chain (`python-supply-chain.md`)](./02-Linguagens-e-Runtimes/python-supply-chain.md)
+- [GnuPG / GPGME (`gnupg-gpgme.md`)](./02-Linguagens-e-Runtimes/gnupg-gpgme.md)
 
 ### 03. Bancos de Dados
 - [Oracle (`oracle.md`)](./03-Bancos-de-Dados/oracle.md)
@@ -61,6 +65,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [N-able (`n-able.md`)](./05-Plataformas-e-Cloud/n-able.md)
 - [ConnectWise ScreenConnect (`screenconnect.md`)](./05-Plataformas-e-Cloud/screenconnect.md)
 - [VMware vCenter (`vmware.md`)](./05-Plataformas-e-Cloud/vmware.md)
+- [SAP NetWeaver (`sap.md`)](./05-Plataformas-e-Cloud/sap.md)
 
 ### 06. IA e Segurança
 - [Governança e Riscos de IA (`governanca-e-riscos-ia.md`)](./06-IA-e-Seguranca/governanca-e-riscos-ia.md)

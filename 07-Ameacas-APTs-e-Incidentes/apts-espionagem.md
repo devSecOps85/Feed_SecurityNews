@@ -1,10 +1,16 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-20
+ultima_atualizacao: 2026-11-21
 ---
 
 # APTs e Espionagem
+
+## 2026-11-21 — Agentes de IA ligados à China descobrem zero-day no MONAI Label e obtêm acesso root em universidade
+- **CVE / Severidade:** CVE-2026-133968 (Crítica — MONAI Label `<= 0.8.5`)
+- **Status:** Exploração ativa (zero-day) / Correção mesclada no repositório (sem pacote formal lançado)
+- **Resumo:** Segundo a Amazon Threat Intelligence, supostos atacantes ligados à China usaram agentes de IA autônomos (orquestrados em servidor **Cairn** exposto) para descobrir e explorar, em cerca de 11 minutos, um zero-day de *directory traversal* via upload no servidor de imagens médicas **MONAI Label**, obtendo acesso `root` em um servidor universitário no Leste Asiático entre 8 e 10 de setembro de 2026.
+- **Fontes:** The Hacker News (21/11/2026), Amazon Threat Intelligence, VentureBeat
 
 ## 2026-11-20 — Comissão Europeia confirma ciberataque assistido por IA (ARTEX) que paralisou serviços internos
 - **Tipo:** Incidente / Ameaças com IA
