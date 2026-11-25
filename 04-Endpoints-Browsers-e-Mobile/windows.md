@@ -1,10 +1,17 @@
 ---
 tecnologia: Windows
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-11-20
+ultima_atualizacao: 2026-11-24
 ---
 
 # Windows
+
+## 2026-11-24 — Alteração de 1 bit em arquivos .NET burlou o Windows Code Integrity (Project Zero)
+- **CVE / Severidade:** CVE-2026-108398 (Windows Code Integrity / UMCI) e CVE-2026-87268 (Oracle VirtualBox)
+- **Status:** Patch disponível (outubro e setembro de 2026)
+- **Resumo:** James Forshaw (Google Project Zero) detalhou como limpar um único bit no cabeçalho COFF (`IMAGE_FILE_EXECUTABLE_IMAGE`) de um binário **.NET Framework 4** fazia o mapeamento padrão de imagem falhar e acionar um *fallback* em memória que ignorava as verificações do **Windows Code Integrity (UMCI)**. Uma lógica semelhante permitia executar código em processos protegidos do Oracle VirtualBox no Windows.
+- **Afetados / Correção:** Corrigido pela Microsoft em outubro de 2026 (`CVE-2026-108398`) e pela Oracle em setembro de 2026 (`CVE-2026-87268`).
+- **Fontes:** The Hacker News (24/11/2026), Google Project Zero
 
 ## 2026-11-20 — Zero-day sem patch FastUnlock permite executar programas a partir da tela de bloqueio
 - **Tipo:** Vulnerabilidade / Zero-Day Local (FastUnlock)

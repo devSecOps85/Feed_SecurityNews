@@ -24,6 +24,12 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - **GnuPG / GPGME (`CVE-2026-129975`):** Falha crítica de *double-free* via chaves OpenPGP maliciosas expõe dados ou permite RCE; atualizar para `GPGME 2.3.1` / `Gpg4win 5.1.2`. [Ver detalhes](./02-Linguagens-e-Runtimes/gnupg-gpgme.md)
 - **SAP NetWeaver (`CVE-2025-42884`):** Falha no Enterprise Portal incluída no catálogo CISA KEV sob exploração ativa (prazo BOD 26-04: 23/11/2026). [Ver detalhes](./05-Plataformas-e-Cloud/sap.md)
 - **MONAI Label (`CVE-2026-133968`):** Zero-day descoberto e explorado por agentes de IA ligados à China para acesso `root` em servidor universitário. [Ver detalhes](./07-Ameacas-APTs-e-Incidentes/apts-espionagem.md)
+- **N-able Mail Assure (`CVE-2026-134624`, CVSS 9.3):** SSRF crítico descoberto em invasão, incluído no catálogo CISA KEV; corrigido na build `20261121.1943+`. [Ver detalhes](./05-Plataformas-e-Cloud/n-able.md)
+- **ASP.NET `Idunno.AntiCsrf` (`CVE-2026-131914`, CVSS 9.3):** RCE sem autenticação sob exploração ativa e no catálogo CISA KEV (sem patch — remover biblioteca). [Ver detalhes](./02-Linguagens-e-Runtimes/dotnet-aspnet.md)
+- **GL.iNet GoodCloud:** Falha explorada para instalar malware/backdoors em roteadores e KVMs; atualizar firmware mesmo após correção na nuvem. [Ver detalhes](./01-Redes-e-Infraestrutura/gl-inet.md)
+- **Azure API Management (Classic):** Bypass de autenticação explorado contra empresas de energia na Noruega; exige rotação manual de segredos e tokens. [Ver detalhes](./05-Plataformas-e-Cloud/microsoft-cloud.md)
+- **Check Point Security Management:** Campanha ativa assistida por IA (**GT13**) comprometendo servidores de gerenciamento em 22+ organizações. [Ver detalhes](./01-Redes-e-Infraestrutura/firewalls.md)
+- **VMware ESX / vCenter (`VMSA-2026-0011`):** Novas falhas críticas CVSS 9.8 (`CVE-2026-123903`, `CVE-2026-123910`, `CVE-2026-123911`). [Ver detalhes](./05-Plataformas-e-Cloud/vmware.md)
 
 ---
 
@@ -39,6 +45,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Tor (`tor.md`)](./01-Redes-e-Infraestrutura/tor.md)
 - [ICS e OT — Copeland (`ics-ot.md`)](./01-Redes-e-Infraestrutura/ics-ot.md)
 - [Linux KVM (`linux-kvm.md`)](./01-Redes-e-Infraestrutura/linux-kvm.md)
+- [GL.iNet (`gl-inet.md`)](./01-Redes-e-Infraestrutura/gl-inet.md)
 
 ### 02. Linguagens e Runtimes
 - [Java / OpenJDK (`java-openjdk.md`)](./02-Linguagens-e-Runtimes/java-openjdk.md)
@@ -46,6 +53,9 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Ruby (`ruby.md`)](./02-Linguagens-e-Runtimes/ruby.md)
 - [Python / Supply Chain (`python-supply-chain.md`)](./02-Linguagens-e-Runtimes/python-supply-chain.md)
 - [GnuPG / GPGME (`gnupg-gpgme.md`)](./02-Linguagens-e-Runtimes/gnupg-gpgme.md)
+- [.NET / ASP.NET (`dotnet-aspnet.md`)](./02-Linguagens-e-Runtimes/dotnet-aspnet.md)
+- [Ghostscript (`ghostscript.md`)](./02-Linguagens-e-Runtimes/ghostscript.md)
+- [JavaScript / Node.js (`javascript-nodejs.md`)](./02-Linguagens-e-Runtimes/javascript-nodejs.md)
 
 ### 03. Bancos de Dados
 - [Oracle (`oracle.md`)](./03-Bancos-de-Dados/oracle.md)
@@ -66,6 +76,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [ConnectWise ScreenConnect (`screenconnect.md`)](./05-Plataformas-e-Cloud/screenconnect.md)
 - [VMware vCenter (`vmware.md`)](./05-Plataformas-e-Cloud/vmware.md)
 - [SAP NetWeaver (`sap.md`)](./05-Plataformas-e-Cloud/sap.md)
+- [WHMCS (`whmcs.md`)](./05-Plataformas-e-Cloud/whmcs.md)
 
 ### 06. IA e Segurança
 - [Governança e Riscos de IA (`governanca-e-riscos-ia.md`)](./06-IA-e-Seguranca/governanca-e-riscos-ia.md)

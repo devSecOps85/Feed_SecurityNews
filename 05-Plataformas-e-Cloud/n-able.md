@@ -1,10 +1,17 @@
 ---
 tecnologia: N-able
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-11-19
+ultima_atualizacao: 2026-11-23
 ---
 
 # N-able
+
+## 2026-11-23 — N-able corrige SSRF crítico no Mail Assure / SpamExperts descoberto na investigação de invasão
+- **CVE / Severidade:** CVE-2026-134624 (Crítica / CVSS 9.3)
+- **Status:** Exploração ativa / CISA KEV / Patch disponível
+- **Resumo:** Durante a investigação da invasão de 16/11 em um servidor web do **Mail Assure / SpamExperts Hosted Cloud**, a N-able descobriu uma falha crítica de SSRF na verificação de conexão LDAP Sync. Sem restrições de destino, um usuário autenticado de API conseguia forçar conexões a hosts/portas internos arbitrários. A CISA incluiu a falha no catálogo KEV.
+- **Afetados / Correção:** Corrigido nas builds **20261121.1943** e posteriores; a N-able rotacionou credenciais da plataforma, revogou tokens API/OAuth e restaurou o painel (filtragem e entrega de e-mails não foram interrompidas).
+- **Fontes:** The Hacker News (23/11/2026), SecurityWeek (23/11/2026), CISA KEV
 
 ## 2026-11-19 — N-able desativa APIs legadas e corrige 17 zero-days no N-central (Able2Shell)
 - **CVE / Severidade:** 17 CVEs (Crítica a Média — cadeia *Able2Shell* / *4EverAble2Shell* / *Agent2Shell*)

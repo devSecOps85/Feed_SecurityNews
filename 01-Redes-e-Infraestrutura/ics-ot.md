@@ -1,10 +1,16 @@
 ---
 tecnologia: ICS e OT (Copeland)
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-11-19
+ultima_atualizacao: 2026-11-24
 ---
 
 # ICS e OT (Copeland)
+
+## 2026-11-24 — Falhas Bluetooth em controladores Elecbrakes expõem reboques a frenagem forçada remota
+- **Status:** Patch disponível para modelos EB2 e VM1 (ELBC 2000 sem patch)
+- **Resumo:** Pesquisadores (com apoio do *Claude Code* na engenharia reversa do app) descobriram que controladores eletrônicos de freio **Elecbrakes** expõem comandos GATT via Bluetooth Low Energy (BLE) sem autenticação ou criptografia. Um atacante no alcance Bluetooth (ex.: em veículo próximo na rodovia) pode enviar comandos de 4 bytes sem pareamento e acionar a frenagem total do reboque, causando risco de acidente.
+- **Afetados / Correção:** Aplicar atualização de firmware nos modelos **EB2** e **VM1**; o modelo legado **ELBC 2000** permanece sem correção (não há relatos de exploração maliciosa real).
+- **Fontes:** SecurityWeek (24/11/2026), CISA
 
 ## 2026-11-19 — Atacantes sondam falhas recém-divulgadas em controladores de refrigeração Copeland XWEB EVO
 - **CVE / Severidade:** CVE-2026-124010, CVE-2026-124014 (+ 12 outras falhas, total de 14)

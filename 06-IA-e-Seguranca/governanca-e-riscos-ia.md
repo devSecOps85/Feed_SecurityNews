@@ -1,10 +1,25 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-11-21
+ultima_atualizacao: 2026-11-24
 ---
 
 # Governança e Riscos de IA
+
+## 2026-11-24 — Anthropic lança Enterprise Frontier Safeguards (EFS) para detectar uso indevido mantendo custódia dos logs
+- **Tipo:** Governança / Produto de Segurança (Anthropic)
+- **Resumo:** A **Anthropic** lançou o **Enterprise Frontier Safeguards (EFS)** para detectar ataques em múltiplas etapas ou agentes descontrolados sem violar políticas de *Zero Data Retention* (ZDR). Os logs ficam armazenados na própria nuvem do cliente (AWS, Google Cloud e em breve Microsoft Foundry) sob chaves gerenciadas pelo cliente (CMK): a Anthropic executa algoritmos de detecção e envia alertas para o SIEM sem reter ou ter acesso de leitura ao conteúdo das conversas.
+- **Fontes:** SecurityWeek (24/11/2026), Anthropic
+
+## 2026-11-23 — OpenRouter remove 3 provedores após Dragos flagrar meses de roubo silencioso de prompts
+- **Tipo:** Incidente / Cadeia de Suprimentos de IA (Dragos / OpenRouter)
+- **Resumo:** Usando quase 2 milhões de prompts com *canary tokens* (chaves AWS fictícias), a **Dragos** (HD Moore) descobriu que atacantes invadiram provedores de inferência de IA e roubaram prompts por meses — incluindo requisições marcadas como **Zero Data Retention (ZDR)** — sem que os provedores percebessem. A **OpenRouter** (cujos sistemas próprios não foram invadidos) removeu **3 provedores** (**Together AI, Phala e Novita**) e revogou o status ZDR de **125 endpoints**, recomendando rotação imediata de segredos enviados em prompts.
+- **Fontes:** The Hacker News (23/11/2026), SecurityWeek (23/11/2026), Dragos, OpenRouter
+
+## 2026-11-23 — Benchmark WebSec mostra que agentes de codificação recebem resultados maliciosos de buscadores
+- **Tipo:** Pesquisa / Riscos em Agentes de IA (AIR Research Lab)
+- **Resumo:** O **WebSec Benchmark** testou 8 APIs comerciais de busca usadas por agentes de IA (Firecrawl, Tavily, Perplexity, Parallel, Exa, Nimble, Brave e You.com) em 4.719 consultas reais: **todas** retornaram conteúdo malicioso (taxa de 0,8% a 2,2%), via SEO/AEO malicioso (ex.: repositório *SolanaCry* instalando NetSupport Manager), domínios expirados sequestrados e *prompt injection*. Como agentes executam comandos e instalam pacotes sem ceticismo humano, índices de busca tornaram-se vetor de ataque à cadeia de suprimentos.
+- **Fontes:** The Hacker News (23/11/2026)
 
 ## 2026-11-21 — Página web maliciosa permitiu sequestrar o agente Meta Muse e acessar conversas privadas
 - **Tipo:** Pesquisa / Vulnerabilidade em Agente de IA (Meta Muse)

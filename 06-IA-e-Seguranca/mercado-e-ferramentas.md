@@ -1,10 +1,20 @@
 ---
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
-ultima_atualizacao: 2026-11-19
+ultima_atualizacao: 2026-11-24
 ---
 
 # Mercado e Ferramentas de IA e Segurança
+
+## 2026-11-24 — OpenAI e Cisco lançam Shirudo, ferramenta open-source em eBPF para blindar Linux antes do patch
+- **Tipo:** Ferramenta Open-Source / Segurança com IA (OpenAI / Cisco)
+- **Resumo:** **OpenAI** e **Cisco** lançaram o **Shirudo**, um runtime de segurança Linux *open-source* baseado em **eBPF** que permite a agentes de IA gerar e testar mitigações temporárias (*shields*) para bloquear exploits sem reiniciar serviços, reduzindo a janela até o patch definitivo. Os *shields* exigem aprovação humana, são assinados criptograficamente e auditados com **TPM 2.0**; em testes, a ferramenta bloqueou o *Java4Shell* em um Elasticsearch em execução.
+- **Fontes:** The Hacker News (24/11/2026), SecurityWeek (24/11/2026), OpenAI, Cisco
+
+## 2026-11-23 — CrowdStrike anuncia aquisição da Zscaler por US$ 43,9 bilhões
+- **Tipo:** Mercado / M&A
+- **Resumo:** A **CrowdStrike** firmou acordo definitivo para adquirir a **Zscaler** em uma transação integralmente em ações avaliada em **US$ 43,9 bilhões** (prêmio de ~34%), unindo segurança de endpoint/nuvem/identidade (Falcon) com arquitetura Zero Trust/SASE voltada à era de IA agêntica. A entidade combinada projeta receita recorrente anual (ARR) acima de US$ 10 bilhões, com Jay Chaudhry integrando o conselho e conclusão prevista entre o fim de 2027 e início de 2028.
+- **Fontes:** SecurityWeek (23/11/2026), CrowdStrike
 
 ## 2026-11-19 — Corma capta US$ 125 milhões e atinge US$ 1 bilhão para treinar modelos defensivos de IA
 - **Tipo:** Mercado / Investimento (Série A)

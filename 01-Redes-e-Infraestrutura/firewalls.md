@@ -1,10 +1,15 @@
 ---
 tecnologia: Firewalls
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-11-20
+ultima_atualizacao: 2026-11-24
 ---
 
 # Firewalls
+
+## 2026-11-24 — Servidores Check Point Security Management são comprometidos em campanha assistida por IA (GT13)
+- **Tipo:** Campanha Ativa / Ameaças com IA (GreyNoise Threat 13)
+- **Resumo:** A **GreyNoise** revelou uma campanha ativa (rastreada como **GT13**) entre outubro e início de novembro de 2026 que comprometeu servidores **Check Point Security Management** em 22 a 24 organizações globais (energia, finanças, governo, manufatura e transporte nos EUA, Reino Unido, Austrália, Europa e Ásia). Combinando frameworks agênticos de IA para descoberta/exploração rápida com operadores humanos, os atacantes forjaram cookies administrativos, obtiveram acesso SSH e exfiltraram dados por meio de ~99 IPs (VPNs comerciais e dispositivos comprometidos).
+- **Fontes:** SecurityWeek (24/11/2026), GreyNoise
 
 ## 2026-11-20 — SonicWall alerta que firewalls Gen 6 não receberão mais patches nem para falhas críticas
 - **Tipo:** Aviso de Fim de Suporte (EOS) / Risco Crítico

@@ -1,7 +1,7 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-21
+ultima_atualizacao: 2026-11-24
 ---
 
 # APTs e Espionagem
@@ -12,10 +12,10 @@ ultima_atualizacao: 2026-11-21
 - **Resumo:** Segundo a Amazon Threat Intelligence, supostos atacantes ligados à China usaram agentes de IA autônomos (orquestrados em servidor **Cairn** exposto) para descobrir e explorar, em cerca de 11 minutos, um zero-day de *directory traversal* via upload no servidor de imagens médicas **MONAI Label**, obtendo acesso `root` em um servidor universitário no Leste Asiático entre 8 e 10 de setembro de 2026.
 - **Fontes:** The Hacker News (21/11/2026), Amazon Threat Intelligence, VentureBeat
 
-## 2026-11-20 — Comissão Europeia confirma ciberataque assistido por IA (ARTEX) que paralisou serviços internos
-- **Tipo:** Incidente / Ameaças com IA
-- **Resumo:** A **Comissão Europeia** confirmou que um ciberataque detectado em 22 de outubro envolveu o uso indevido de ferramenta de IA (identificada como o framework **ARTEX**, segundo o CERT-EU) e manteve sistemas internos críticos fora do ar por mais de 10 dias, incluindo **Sysper** (RH/salários), **MyPMO** e sistemas de tradução. Não há evidência de vazamento amplo de dados de servidores nem pedido de resgate.
-- **Fontes:** SecurityWeek (20/11/2026)
+## 2026-11-20 — Comissão Europeia confirma ciberataque assistido por IA (ARTEX) e vazamento na plataforma EU Academy
+- **Tipo:** Incidente / Ameaças com IA / Violação de Dados
+- **Resumo:** A **Comissão Europeia** confirmou que um ciberataque detectado em 22 de outubro envolveu o framework de IA **ARTEX** (segundo o CERT-EU) e manteve sistemas internos críticos fora do ar por mais de 10 dias (**Sysper**, **MyPMO** e sistemas de tradução). Em atualização de 24/11, a investigação confirmou um **vazamento de dados** na plataforma de ensino **EU Academy**, expondo nomes e e-mails de usuários externos (acesso público suspenso e autoridade EDPS notificada).
+- **Fontes:** SecurityWeek (20 e 24/11/2026)
 
 ## 2026-11-19 — APT russo Star Blizzard se passa por funcionário de empresa invadida para atacar organização nos EUA
 - **Tipo:** APT / Espionagem Cibernética (Star Blizzard / FSB)

@@ -1,10 +1,25 @@
 ---
 tecnologia: Cibercrime e Operações
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-20
+ultima_atualizacao: 2026-11-24
 ---
 
 # Cibercrime e Operações
+
+## 2026-11-24 — Vazamento na estatal elétrica sul-coreana KEPCO afeta 1,52 milhão de pessoas
+- **Tipo:** Incidente / Violação de Dados (Infraestrutura Crítica)
+- **Resumo:** A estatal de energia da Coreia do Sul (**KEPCO**) revelou uma invasão detectada em 20 de novembro que atingiu o portal **KEPCO ON** (650.487 clientes — expondo nomes, documentos, contas bancárias e dados de cartões) e o sistema de compras **SRM** (869.761 representantes corporativos, funcionários e parceiros). A KEPCO bloqueou acessos externos, suspendeu os serviços afetados e acionou o serviço de inteligência nacional (NIS).
+- **Fontes:** SecurityWeek (24/11/2026), BleepingComputer
+
+## 2026-11-24 — Peninsula Energy suspende negociação de ações após incidente cibernético em mina de urânio nos EUA
+- **Tipo:** Incidente de Segurança (Setor de Mineração / Energia)
+- **Resumo:** A mineradora australiana **Peninsula Energy** solicitou a suspensão da negociação de suas ações na ASX após um incidente cibernético atingir o servidor e sistemas operacionais da mina de urânio **Lance** em Wyoming (EUA). Os sistemas administrativos corporativos nos EUA e na Austrália não foram comprometidos, mas a empresa alertou para interrupção temporária das operações durante o plano de recuperação.
+- **Fontes:** SecurityWeek (24/11/2026)
+
+## 2026-11-23 — Operação de fraude publicitária BadBox 3.0 (40 bilhões de requisições/dia) é desmantelada
+- **Tipo:** Cibercrime / Botnet (BadBox 3.0)
+- **Resumo:** A equipe Satori da **HUMAN Security** (com Google e Shadowserver) desmantelou a infraestrutura da **BadBox 3.0**, considerada a maior operação de fraude publicitária em volume já registrada (**40 bilhões** de requisições de lances por dia, >4% do tráfego de CTV). A botnet infectava TV boxes Android (AOSP) baratas e não certificadas para renderizar anúncios ocultos e transformar conexões domésticas em nós de proxy residencial (*proxyjacking*).
+- **Fontes:** SecurityWeek (23/11/2026), HUMAN Security
 
 ## 2026-11-20 — Vazamento no SBC Medical Group afeta 1,62 milhão de clientes e 20 mil funcionários
 - **Tipo:** Incidente / Violação de Dados
