@@ -1,10 +1,30 @@
 ---
 tecnologia: Cibercrime e Operações
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-24
+ultima_atualizacao: 2026-11-26
 ---
 
 # Cibercrime e Operações
+
+## 2026-11-26 — 1Password sofre invasão via conta GitHub de funcionário; código-fonte e metadados de clientes são roubados
+- **Tipo:** Incidente / Cadeia de Suprimentos (1Password)
+- **Resumo:** A **1Password** revelou que, em 19/11/2026, um atacante sequestrou a conta corporativa do GitHub de um funcionário, acessou repositórios privados e o ambiente CI/CD, roubou código-fonte e implantou código malicioso no backend para baixar registros administrativos de parte dos clientes (nomes, e-mails, IDs, chaves públicas, parâmetros SRP e tokens de links de convite/recuperação). **Cofres de senhas, senhas mestras e Secret Keys não foram comprometidos** (arquitetura *zero-knowledge*), mas usuários devem redobrar atenção contra *phishing* direcionado.
+- **Fontes:** The Hacker News (26/11/2026), 1Password, BleepingComputer
+
+## 2026-11-26 — FinCEN (Tesouro dos EUA) desconecta sistemas após invasão e estende prazos regulatórios
+- **Tipo:** Incidente de Segurança (Governo / Financeiro)
+- **Resumo:** A unidade de inteligência financeira do Tesouro dos EUA (**FinCEN**) confirmou acesso não autorizado a um subconjunto limitado de seus sistemas e desconectou preventivamente canais como o envio em lote **SDTM** (usado por bancos para relatórios da Lei de Sigilo Bancário), investigando o caso com FBI e CISA. Por meio da Ordem `FIN-2026-R002`, a agência prorrogou prazos de envio (incluindo relatórios BOI) até **30 de dezembro de 2026**.
+- **Fontes:** SecurityWeek (25/11/2026), The Hacker News (26/11/2026)
+
+## 2026-11-25 — ShinyHunters anuncia retorno enquanto novo grupo de extorsão Inception nega vínculos
+- **Tipo:** Cibercrime / Extorsão e Vishing
+- **Resumo:** Após prisões internacionais ligadas ao **ShinyHunters**, um site Tor anunciou o retorno do grupo usando chaves PGP anteriormente revogadas (gerando dúvidas sobre impostores). Paralelamente, o cluster de *vishing* **O-UNC-053** (antes associado ao fornecimento de vítimas ao ShinyHunters) lançou o novo site de extorsão **Inception**, rejeitando publicamente qualquer vínculo com o grupo anterior.
+- **Fontes:** SecurityWeek (25/11/2026)
+
+## 2026-11-25 — Turnitin investiga ciberataque em sistemas voltados a clientes
+- **Tipo:** Incidente de Segurança (EdTech)
+- **Resumo:** A plataforma de detecção de plágio **Turnitin** informou clientes em 23/11 que detectou atividade não autorizada em sistemas voltados a usuários, acionando especialistas forenses e autoridades. A empresa afirmou que os serviços seguem operacionais e que os sistemas afetados não armazenam documentos oficiais de identidade nem dados financeiros institucionais, sem confirmar ainda se houve extração de trabalhos ou credenciais.
+- **Fontes:** SecurityWeek (25/11/2026), BleepingComputer
 
 ## 2026-11-24 — Vazamento na estatal elétrica sul-coreana KEPCO afeta 1,52 milhão de pessoas
 - **Tipo:** Incidente / Violação de Dados (Infraestrutura Crítica)

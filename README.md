@@ -30,6 +30,11 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - **Azure API Management (Classic):** Bypass de autenticação explorado contra empresas de energia na Noruega; exige rotação manual de segredos e tokens. [Ver detalhes](./05-Plataformas-e-Cloud/microsoft-cloud.md)
 - **Check Point Security Management:** Campanha ativa assistida por IA (**GT13**) comprometendo servidores de gerenciamento em 22+ organizações. [Ver detalhes](./01-Redes-e-Infraestrutura/firewalls.md)
 - **VMware ESX / vCenter (`VMSA-2026-0011`):** Novas falhas críticas CVSS 9.8 (`CVE-2026-123903`, `CVE-2026-123910`, `CVE-2026-123911`). [Ver detalhes](./05-Plataformas-e-Cloud/vmware.md)
+- **Drupal (`CVE-2026-132165` Fail2Install e `CVE-2026-136716`):** Exploração ativa / CISA KEV para tomada total de sites; atualizar para `11.4.14` / `11.3.23` / `10.6.23` e rodar `update.php`. [Ver detalhes](./05-Plataformas-e-Cloud/drupal.md)
+- **Elixir / Hex.pm (`CVE-2026-129514`, CVSS 10.0):** RCE sem autenticação explorada em 6 servidores de produção; desenvolvedores devem rotacionar senhas, 2FA e chaves API. [Ver detalhes](./02-Linguagens-e-Runtimes/elixir-hex.md)
+- **GeoServer (`CVE-2026-129243` / `CVE-2026-120705`):** Sondagem/exploração ativa em cadeia de RCE sem autenticação; atualizar para `3.0.2` / `2.28.6` / `2.27.7`. [Ver detalhes](./05-Plataformas-e-Cloud/geoserver.md)
+- **Palo Alto Networks PAN-OS (`CVE-2026-46300` Fragnesia):** Falha de kernel encadeada com PHP2Shell para acesso `root` em firewalls (`PAN-SA-2026-0015`). [Ver detalhes](./01-Redes-e-Infraestrutura/firewalls.md)
+- **CISA KEV (26/11/2026 — 10 falhas ativas):** **Mitel MiCollab** (`CVE-2026-133323`, CVSS 10.0 + 4 CVEs), **Juniper Session Smart** (`CVE-2026-103406`, CVSS 9.8), **Vates Xen Orchestra** (`CVE-2026-133469`) e **Danfoss AK-SM 800A** (3 CVEs). [Mitel](./05-Plataformas-e-Cloud/mitel.md) | [Juniper](./01-Redes-e-Infraestrutura/juniper.md) | [Vates](./05-Plataformas-e-Cloud/vates-xen-orchestra.md) | [ICS/OT](./01-Redes-e-Infraestrutura/ics-ot.md)
 
 ---
 
@@ -46,6 +51,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [ICS e OT — Copeland (`ics-ot.md`)](./01-Redes-e-Infraestrutura/ics-ot.md)
 - [Linux KVM (`linux-kvm.md`)](./01-Redes-e-Infraestrutura/linux-kvm.md)
 - [GL.iNet (`gl-inet.md`)](./01-Redes-e-Infraestrutura/gl-inet.md)
+- [Juniper Networks (`juniper.md`)](./01-Redes-e-Infraestrutura/juniper.md)
 
 ### 02. Linguagens e Runtimes
 - [Java / OpenJDK (`java-openjdk.md`)](./02-Linguagens-e-Runtimes/java-openjdk.md)
@@ -56,6 +62,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [.NET / ASP.NET (`dotnet-aspnet.md`)](./02-Linguagens-e-Runtimes/dotnet-aspnet.md)
 - [Ghostscript (`ghostscript.md`)](./02-Linguagens-e-Runtimes/ghostscript.md)
 - [JavaScript / Node.js (`javascript-nodejs.md`)](./02-Linguagens-e-Runtimes/javascript-nodejs.md)
+- [Elixir / Erlang — Hex.pm (`elixir-hex.md`)](./02-Linguagens-e-Runtimes/elixir-hex.md)
 
 ### 03. Bancos de Dados
 - [Oracle (`oracle.md`)](./03-Bancos-de-Dados/oracle.md)
@@ -77,6 +84,10 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [VMware vCenter (`vmware.md`)](./05-Plataformas-e-Cloud/vmware.md)
 - [SAP NetWeaver (`sap.md`)](./05-Plataformas-e-Cloud/sap.md)
 - [WHMCS (`whmcs.md`)](./05-Plataformas-e-Cloud/whmcs.md)
+- [Drupal (`drupal.md`)](./05-Plataformas-e-Cloud/drupal.md)
+- [GeoServer (`geoserver.md`)](./05-Plataformas-e-Cloud/geoserver.md)
+- [Mitel MiCollab (`mitel.md`)](./05-Plataformas-e-Cloud/mitel.md)
+- [Vates Xen Orchestra (`vates-xen-orchestra.md`)](./05-Plataformas-e-Cloud/vates-xen-orchestra.md)
 
 ### 06. IA e Segurança
 - [Governança e Riscos de IA (`governanca-e-riscos-ia.md`)](./06-IA-e-Seguranca/governanca-e-riscos-ia.md)

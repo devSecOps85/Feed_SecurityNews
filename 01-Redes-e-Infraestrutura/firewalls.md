@@ -1,15 +1,23 @@
 ---
 tecnologia: Firewalls
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-11-24
+ultima_atualizacao: 2026-11-25
 ---
 
 # Firewalls
 
+## 2026-11-25 — Palo Alto Networks corrige falha Fragnesia encadeada com PHP2Shell para obter root em firewalls
+- **CVE / Severidade:** CVE-2026-46300 / PAN-SA-2026-0015 (Alta / Crítica em cadeia)
+- **Status:** Exploração ativa / Patch disponível
+- **Resumo:** A **Palo Alto Networks** corrigiu a falha de escalação local de privilégios no kernel Linux apelidada de **Fragnesia** (`CVE-2026-46300`), explorada ativamente em conjunto com o **PHP2Shell** (`CVE-2026-109618` / `CVE-2026-109619`) para comprometer interfaces de gerenciamento PAN-OS expostas na internet e escalar privilégios até `root`. Alvos incluíram ambientes ligados ao governo dos EUA, Japão, Taiwan e Coreia do Sul.
+- **Afetados / Correção:** Aplicar imediatamente as atualizações de kernel do **PAN-SA-2026-0015** nos ramos PAN-OS `10.2, 11.1, 11.2, 12.1, 12.2+` e nunca expor interfaces de gerenciamento à internet pública.
+- **Fontes:** SecurityWeek (25/11/2026), Palo Alto Networks
+- **Relacionado:** [PHP](./../02-Linguagens-e-Runtimes/php.md)
+
 ## 2026-11-24 — Servidores Check Point Security Management são comprometidos em campanha assistida por IA (GT13)
 - **Tipo:** Campanha Ativa / Ameaças com IA (GreyNoise Threat 13)
 - **Resumo:** A **GreyNoise** revelou uma campanha ativa (rastreada como **GT13**) entre outubro e início de novembro de 2026 que comprometeu servidores **Check Point Security Management** em 22 a 24 organizações globais (energia, finanças, governo, manufatura e transporte nos EUA, Reino Unido, Austrália, Europa e Ásia). Combinando frameworks agênticos de IA para descoberta/exploração rápida com operadores humanos, os atacantes forjaram cookies administrativos, obtiveram acesso SSH e exfiltraram dados por meio de ~99 IPs (VPNs comerciais e dispositivos comprometidos).
-- **Fontes:** SecurityWeek (24/11/2026), GreyNoise
+- **Fontes:** SecurityWeek (24/11/2026), The Hacker News (25/11/2026), GreyNoise
 
 ## 2026-11-20 — SonicWall alerta que firewalls Gen 6 não receberão mais patches nem para falhas críticas
 - **Tipo:** Aviso de Fim de Suporte (EOS) / Risco Crítico

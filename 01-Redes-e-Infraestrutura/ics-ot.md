@@ -1,10 +1,17 @@
 ---
 tecnologia: ICS e OT (Copeland)
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-11-24
+ultima_atualizacao: 2026-11-26
 ---
 
 # ICS e OT (Copeland)
+
+## 2026-11-26 — Três falhas em controladores industriais Danfoss AK-SM 800A entram no catálogo CISA KEV
+- **CVE / Severidade:** CVE-2023-25914 (Path Traversal), CVE-2023-25915 (Validação de Entrada) e CVE-2025-41450 (Autenticação Inadequada)
+- **Status:** Exploração ativa / CISA KEV (BOD 26-04)
+- **Resumo:** A CISA incluiu três vulnerabilidades nos controladores de refrigeração industrial **Danfoss AK-SM 800A Series** no catálogo KEV diante de relatos de ataques contra ambientes OT.
+- **Afetados / Correção:** Aplicar atualizações de firmware da Danfoss e isolar controladores OT da internet pública atrás de VPNs e redes segmentadas.
+- **Fontes:** The Hacker News (26/11/2026), CISA KEV
 
 ## 2026-11-24 — Falhas Bluetooth em controladores Elecbrakes expõem reboques a frenagem forçada remota
 - **Status:** Patch disponível para modelos EB2 e VM1 (ELBC 2000 sem patch)

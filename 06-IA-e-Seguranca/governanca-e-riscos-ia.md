@@ -1,10 +1,15 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-11-24
+ultima_atualizacao: 2026-11-25
 ---
 
 # Governança e Riscos de IA
+
+## 2026-11-25 — Ex-engenheiro da OpenAI acusado de instalar gravadores ocultos nos escritórios obtém fiança de US$ 1 milhão
+- **Tipo:** Ameaça Interna / Caso Judicial (OpenAI)
+- **Resumo:** Um juiz federal de San Francisco concedeu fiança de **US$ 1 milhão** (com tornozeleira eletrônica e restrição ao norte da Califórnia) ao ex-engenheiro de software da OpenAI **Abdulrahman Alfozan**, acusado de esconder um gravador de áudio USB em uma sala de reuniões da empresa em setembro de 2026 para gravar reuniões confidenciais com clientes e autoridades governamentais. O julgamento está previsto para janeiro.
+- **Fontes:** The Hacker News (25/11/2026), Business Insider
 
 ## 2026-11-24 — Anthropic lança Enterprise Frontier Safeguards (EFS) para detectar uso indevido mantendo custódia dos logs
 - **Tipo:** Governança / Produto de Segurança (Anthropic)

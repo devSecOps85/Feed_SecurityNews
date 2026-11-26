@@ -1,10 +1,20 @@
 ---
 tecnologia: CISO e Estratégia
 categoria: Gestão e Governança
-ultima_atualizacao: 2026-11-20
+ultima_atualizacao: 2026-11-25
 ---
 
 # CISO e Estratégia
+
+## 2026-11-25 — GitGuardian: mais de 64% dos segredos vazados em 2022 continuavam válidos em 2026
+- **Tipo:** Relatório / Gestão de Credenciais (*State of Secrets Sprawl 2026*)
+- **Resumo:** O relatório **State of Secrets Sprawl 2026** da GitGuardian apontou que mais de **64%** das credenciais válidas descobertas em 2022 seguiam ativas em janeiro de 2026, pois equipes evitam revogá-las por não saberem quais sistemas em produção podem quebrar. O estudo registrou alta de 34% em segredos expostos no GitHub público (28,65 milhões) e salto de **81%** em credenciais de serviços de IA vazadas.
+- **Fontes:** The Hacker News (25/11/2026), GitGuardian
+
+## 2026-11-25 — Ground Truth: CISO Matt Martin sobre construir um programa de segurança sem orçamento corporativo
+- **Tipo:** Liderança e Governança
+- **Resumo:** Em entrevista à SecurityWeek, **Matthew Martin** (CISO da Western Carolina University, ex-LPL Financial) aborda a transição do setor financeiro para o ensino superior e como restrições orçamentárias exigem criatividade, priorização e liderança orientada a serviço para sustentar uma postura de segurança resiliente.
+- **Fontes:** SecurityWeek (25/11/2026)
 
 ## 2026-11-20 — Debate sobre velocidade de patches com IA após onda de interrupções globais
 - **Tipo:** Análise / Governança e Resiliência
