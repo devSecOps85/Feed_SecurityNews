@@ -1,6 +1,0 @@
-# Estado efêmero do Obsidian (evita ruído no Git ao navegar no vault)
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/cache
-.DS_Store
-AGENTS.md
