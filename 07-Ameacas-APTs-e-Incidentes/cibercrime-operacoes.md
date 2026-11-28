@@ -1,10 +1,35 @@
 ---
 tecnologia: Cibercrime e Operações
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-26
+ultima_atualizacao: 2026-11-28
 ---
 
 # Cibercrime e Operações
+
+## 2026-11-28 — Gerenciador de senhas pCloud Pass sofre ciberataque com exposição de e-mails e logins suspeitos
+- **Tipo:** Incidente de Segurança (pCloud Pass)
+- **Resumo:** A **pCloud** confirmou um ciberataque contra o **pCloud Pass** após usuários relatarem alertas de conexão de um dispositivo desconhecido (`"pd"`) a partir de IPs em Luxemburgo, mesmo com 2FA ativo. A empresa informou que um número limitado de e-mails foi exposto e que os cofres permanecem seguros por criptografia *zero-knowledge*, recomendando atenção contra *phishing*, revisão de sessões e troca da senha mestra por precaução.
+- **Fontes:** The Hacker News (28/11/2026), BleepingComputer
+
+## 2026-11-28 — FIFA confirma ciberataque por engenharia social reivindicado pelo grupo HBHC
+- **Tipo:** Incidente / Violação de Dados (FIFA)
+- **Resumo:** A **FIFA** confirmou acesso não autorizado a um conjunto limitado de dados internos (<0,1% do total, sem atingir o projeto *FIFA Forward Enterprise*), reivindicado pelo grupo **Handsome Boy Hacking Club (HBHC)**, que alegou ter obtido >12 GB de documentos do ambiente Microsoft. Segundo relatos, a invasão ocorreu por **engenharia social** (personificação de funcionários), e não por falha técnica.
+- **Fontes:** SecurityWeek (28/11/2026), The Record
+
+## 2026-11-28 — Vazamento no app governamental myColorado afeta cerca de 100 mil usuários
+- **Tipo:** Incidente / Violação de Dados (Governo Estadual — EUA)
+- **Resumo:** O estado do Colorado tirou do ar o aplicativo **myColorado** após detectar em 18/11 acesso não autorizado à seção `myDocuments`, afetando cerca de **100 mil usuários** (expondo PDFs/fotos de passaportes, registros de veículos e seguros; dados de pagamento não foram comprometidos).
+- **Fontes:** SecurityWeek (28/11/2026)
+
+## 2026-11-27 — App da Microsoft Store ("Setup Assistant") distribui o trojan de acesso remoto Vinci RAT
+- **Tipo:** Malware / Abuso de Loja Oficial (Microsoft Store)
+- **Resumo:** A **eSentire** revelou campanha em que sites falsos (ex.: falso *Snipping Tool*) redirecionam vítimas para instalar o app **"Setup Assistant"** (Electron, publicado por *ETPS Ltd*) diretamente da **Microsoft Store**. O app monitora a pasta Downloads e baixa scripts PowerShell para implantar o **Vinci RAT**, capaz de executar shells reversos, DLLs e shellcode.
+- **Fontes:** The Hacker News (27/11/2026), eSentire
+
+## 2026-11-27 — Atacantes trojanizam instaladores oficiais do Q-Dir e DesktopOK no site da SoftwareOK
+- **Tipo:** Cadeia de Suprimentos / Malware (SoftwareOK)
+- **Resumo:** Pesquisadores da **AhnLab** descobriram que instaladores e atualizações automáticas do **Q-Dir** (`12.83.0.0–12.85.0.0`) e **DesktopOK** (`12.82.0.0` e `12.85.0.0`) distribuídos no site oficial da **SoftwareOK** foram adulterados para baixar um **RAT em Python** (`dsv2_py39_agent.7z`). Apenas desinstalar os apps não remove o RAT nem suas tarefas agendadas.
+- **Fontes:** The Hacker News (27/11/2026), AhnLab
 
 ## 2026-11-26 — 1Password sofre invasão via conta GitHub de funcionário; código-fonte e metadados de clientes são roubados
 - **Tipo:** Incidente / Cadeia de Suprimentos (1Password)

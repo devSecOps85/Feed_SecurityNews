@@ -35,6 +35,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - **GeoServer (`CVE-2026-129243` / `CVE-2026-120705`):** Sondagem/exploração ativa em cadeia de RCE sem autenticação; atualizar para `3.0.2` / `2.28.6` / `2.27.7`. [Ver detalhes](./05-Plataformas-e-Cloud/geoserver.md)
 - **Palo Alto Networks PAN-OS (`CVE-2026-46300` Fragnesia):** Falha de kernel encadeada com PHP2Shell para acesso `root` em firewalls (`PAN-SA-2026-0015`). [Ver detalhes](./01-Redes-e-Infraestrutura/firewalls.md)
 - **CISA KEV (26/11/2026 — 10 falhas ativas):** **Mitel MiCollab** (`CVE-2026-133323`, CVSS 10.0 + 4 CVEs), **Juniper Session Smart** (`CVE-2026-103406`, CVSS 9.8), **Vates Xen Orchestra** (`CVE-2026-133469`) e **Danfoss AK-SM 800A** (3 CVEs). [Mitel](./05-Plataformas-e-Cloud/mitel.md) | [Juniper](./01-Redes-e-Infraestrutura/juniper.md) | [Vates](./05-Plataformas-e-Cloud/vates-xen-orchestra.md) | [ICS/OT](./01-Redes-e-Infraestrutura/ics-ot.md)
+- **Cacti Core `1.2.31` (`4HTTP2ROOT`):** Zero-day sem patch com PoC pública permite RCE em 4 requisições HTTP se *Guest Access* estiver ativo. [Ver detalhes](./01-Redes-e-Infraestrutura/cacti.md)
 
 ---
 
@@ -52,6 +53,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Linux KVM (`linux-kvm.md`)](./01-Redes-e-Infraestrutura/linux-kvm.md)
 - [GL.iNet (`gl-inet.md`)](./01-Redes-e-Infraestrutura/gl-inet.md)
 - [Juniper Networks (`juniper.md`)](./01-Redes-e-Infraestrutura/juniper.md)
+- [Cacti (`cacti.md`)](./01-Redes-e-Infraestrutura/cacti.md)
 
 ### 02. Linguagens e Runtimes
 - [Java / OpenJDK (`java-openjdk.md`)](./02-Linguagens-e-Runtimes/java-openjdk.md)

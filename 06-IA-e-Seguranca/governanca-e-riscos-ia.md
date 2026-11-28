@@ -1,10 +1,15 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-11-25
+ultima_atualizacao: 2026-11-27
 ---
 
 # Governança e Riscos de IA
+
+## 2026-11-27 — Suíça confirma primeiros ciberataques assistidos por agentes de IA contra infraestrutura crítica
+- **Tipo:** Ameaças com IA / Infraestrutura Crítica (NCSC Suíça)
+- **Resumo:** O Centro Nacional de Cibersegurança da Suíça (**NCSC**) confirmou os primeiros ataques no país utilizando agentes de IA autônomos (capazes de varrer, escolher ferramentas e adaptar explorações), comprometendo sistemas em 4 de 5 ataques confirmados — incluindo operadores de energia, água e telecomunicações (sem blecautes públicos). O NCSC recomendou aplicar patches críticos em **até 24 horas** e reforçar MFA/passkeys.
+- **Fontes:** The Hacker News (27/11/2026), NCSC Suíça
 
 ## 2026-11-25 — Ex-engenheiro da OpenAI acusado de instalar gravadores ocultos nos escritórios obtém fiança de US$ 1 milhão
 - **Tipo:** Ameaça Interna / Caso Judicial (OpenAI)

@@ -1,10 +1,20 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-24
+ultima_atualizacao: 2026-11-28
 ---
 
 # APTs e Espionagem
+
+## 2026-11-28 — Grupo ligado ao Vietnã (WeaveLotus / RedOps) espiona governos do Sudeste Asiático
+- **Tipo:** APT / Espionagem Cibernética (WeaveLotus)
+- **Resumo:** Pesquisadores detalharam o conjunto de intrusão **WeaveLotus** (campanha **RedOps**), ligado ao Vietnã, mirando organizações militares, governamentais e legislativas na **Tailândia**, **Filipinas** e **Indonésia** em busca de inteligência sobre o **Mar da China Meridional**. Os invasores exploram falhas em apps open-source (GeoServer, JasperReports, osTicket, Laravel debug) e credenciais padrão, usando túneis SSH reversos para exfiltrar gigabytes de documentos.
+- **Fontes:** The Hacker News (28/11/2026), SOCRadar
+
+## 2026-11-27 — Campanha norte-coreana PolinRider envenena mais de 7.600 repositórios no GitHub com loader Python
+- **Tipo:** APT / Cadeia de Suprimentos (Coreia do Norte / PolinRider)
+- **Resumo:** A campanha **PolinRider** (ligada à Coreia do Norte / Lazarus) comprometeu mais de **7.600 repositórios no GitHub**, plantando um *loader* em **Python** (além de gatilhos em `.vscode/tasks.json` e componentes Node.js) que lê transações na blockchain Ethereum para obter instruções de C2 e entregar payloads de roubo de credenciais, usando *force-push* no Git para ocultar rastros.
+- **Fontes:** The Hacker News (27/11/2026)
 
 ## 2026-11-21 — Agentes de IA ligados à China descobrem zero-day no MONAI Label e obtêm acesso root em universidade
 - **CVE / Severidade:** CVE-2026-133968 (Crítica — MONAI Label `<= 0.8.5`)

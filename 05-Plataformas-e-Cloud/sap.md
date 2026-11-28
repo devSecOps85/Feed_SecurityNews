@@ -1,10 +1,15 @@
 ---
 tecnologia: SAP NetWeaver
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-11-21
+ultima_atualizacao: 2026-11-28
 ---
 
 # SAP NetWeaver
+
+## 2026-11-28 — SAP confirma incidente em ambiente GitHub ("Project Granite") com acesso a código-fonte
+- **Tipo:** Incidente de Segurança / Infraestrutura de Desenvolvimento
+- **Resumo:** A **SAP** confirmou estar investigando um incidente cibernético em seu ambiente **GitHub** (operação interna *Project Granite*), após invasores roubarem tokens de funcionários e acessarem repositórios com capacidade de copiar e alterar código-fonte. A empresa restringiu o GitHub, pausou pipelines CI/CD, rotacionou chaves de assinatura de código e afirmou não haver indícios de acesso a dados de clientes ou código adulterado em builds oficiais.
+- **Fontes:** SecurityWeek (28/11/2026), Der Spiegel, The Record
 
 ## 2026-11-21 — CISA inclui falha do SAP NetWeaver no catálogo KEV sob exploração ativa
 - **CVE / Severidade:** CVE-2025-42884 (Média / CVSS 6.5)
