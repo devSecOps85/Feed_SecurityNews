@@ -12,7 +12,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
-| 2026-11-27 | **Cacti Core `1.2.31`** (`4HTTP2ROOT`) | Zero-day sem patch com PoC pública permite RCE em 4 requisições HTTP se *Guest Access* estiver ativo. | [cacti.md](./01-Redes-e-Infraestrutura/cacti.md) |
+| 2026-11-27 | **Cacti Core `1.2.31`** (`4HTTP2ROOT`) | Zero-day sem patch com PoC pública permite RCE em 4 requisições HTTP se *Guest Access* estiver ativo. | [cacti.md](./05-Plataformas-e-Cloud/cacti.md) |
 | 2026-11-23 | **ASP.NET `Idunno.AntiCsrf`** (`CVE-2026-131914`, CVSS 9.3) | RCE sem autenticação sob exploração ativa e no CISA KEV; biblioteca descontinuada — remover dependência. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
 | 2026-11-20 | **Windows 11** (`FastUnlock`) | Zero-day físico sem patch na tela de bloqueio permite executar programas via Narrador. | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
 | 2026-11-19 | **Copeland XWEB EVO** (`CVE-2026-124010` / `CVE-2026-124014`) | RCE crítica como `root` em controladores de refrigeração (*End-of-Support*, sem patch) com sondagens ativas. | [ics-ot.md](./01-Redes-e-Infraestrutura/ics-ot.md) |
@@ -44,10 +44,8 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [UnrealIRCd (`unrealircd.md`)](./01-Redes-e-Infraestrutura/unrealircd.md)
 - [Tor (`tor.md`)](./01-Redes-e-Infraestrutura/tor.md)
 - [ICS e OT — Copeland (`ics-ot.md`)](./01-Redes-e-Infraestrutura/ics-ot.md)
-- [Linux KVM (`linux-kvm.md`)](./01-Redes-e-Infraestrutura/linux-kvm.md)
 - [GL.iNet (`gl-inet.md`)](./01-Redes-e-Infraestrutura/gl-inet.md)
 - [Juniper Networks (`juniper.md`)](./01-Redes-e-Infraestrutura/juniper.md)
-- [Cacti (`cacti.md`)](./01-Redes-e-Infraestrutura/cacti.md)
 
 ### 02. Linguagens e Runtimes
 - [Java / OpenJDK (`java-openjdk.md`)](./02-Linguagens-e-Runtimes/java-openjdk.md)
@@ -85,6 +83,8 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Mitel MiCollab (`mitel.md`)](./05-Plataformas-e-Cloud/mitel.md)
 - [Vates Xen Orchestra (`vates-xen-orchestra.md`)](./05-Plataformas-e-Cloud/vates-xen-orchestra.md)
 - [RabbitMQ (`rabbitmq.md`)](./05-Plataformas-e-Cloud/rabbitmq.md)
+- [Linux KVM (`linux-kvm.md`)](./05-Plataformas-e-Cloud/linux-kvm.md)
+- [Cacti (`cacti.md`)](./05-Plataformas-e-Cloud/cacti.md)
 
 ### 06. IA e Segurança
 - [Governança e Riscos de IA (`governanca-e-riscos-ia.md`)](./06-IA-e-Seguranca/governanca-e-riscos-ia.md)

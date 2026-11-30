@@ -1,6 +1,6 @@
 ---
 tecnologia: Linux KVM
-categoria: Redes e Infraestrutura
+categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-20
 ---
 
