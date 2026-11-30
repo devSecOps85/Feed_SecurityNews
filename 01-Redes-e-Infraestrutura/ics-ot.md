@@ -1,11 +1,11 @@
 ---
-tecnologia: ICS e OT (Copeland)
+tecnologia: ICS e OT
 categoria: Redes e Infraestrutura
 ultima_atualizacao: 2026-11-26
 tags: [redes-infra, cisa-kev, exploracao-ativa, sem-patch, ics-ot]
 ---
 
-# ICS e OT (Copeland)
+# ICS e OT
 
 ## 2026-11-26 — Três falhas em controladores industriais Danfoss AK-SM 800A entram no catálogo CISA KEV
 - **CVE / Severidade:** CVE-2023-25914 (Path Traversal), CVE-2023-25915 (Validação de Entrada) e CVE-2025-41450 (Autenticação Inadequada)

@@ -1,7 +1,7 @@
 ---
 tecnologia: Cisco
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-11-21
+ultima_atualizacao: 2026-11-19
 tags: [redes-infra, cisa-kev, exploracao-ativa]
 ---
 

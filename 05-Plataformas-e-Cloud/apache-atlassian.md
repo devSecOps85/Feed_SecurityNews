@@ -1,7 +1,7 @@
 ---
 tecnologia: Apache e Atlassian
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-11-21
+ultima_atualizacao: 2026-11-19
 tags: [plataformas-cloud, cisa-kev, exploracao-ativa, rce]
 ---
 
