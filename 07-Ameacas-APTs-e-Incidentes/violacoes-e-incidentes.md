@@ -1,10 +1,10 @@
 ---
-tecnologia: Cibercrime e Operações
+tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
 ultima_atualizacao: 2026-11-28
 ---
 
-# Cibercrime e Operações
+# Violações e Incidentes
 
 ## 2026-11-28 — Gerenciador de senhas pCloud Pass sofre ciberataque com exposição de e-mails e logins suspeitos
 - **Tipo:** Incidente de Segurança (pCloud Pass)
@@ -21,16 +21,6 @@ ultima_atualizacao: 2026-11-28
 - **Resumo:** O estado do Colorado tirou do ar o aplicativo **myColorado** após detectar em 18/11 acesso não autorizado à seção `myDocuments`, afetando cerca de **100 mil usuários** (expondo PDFs/fotos de passaportes, registros de veículos e seguros; dados de pagamento não foram comprometidos).
 - **Fontes:** SecurityWeek (28/11/2026)
 
-## 2026-11-27 — App da Microsoft Store ("Setup Assistant") distribui o trojan de acesso remoto Vinci RAT
-- **Tipo:** Malware / Abuso de Loja Oficial (Microsoft Store)
-- **Resumo:** A **eSentire** revelou campanha em que sites falsos (ex.: falso *Snipping Tool*) redirecionam vítimas para instalar o app **"Setup Assistant"** (Electron, publicado por *ETPS Ltd*) diretamente da **Microsoft Store**. O app monitora a pasta Downloads e baixa scripts PowerShell para implantar o **Vinci RAT**, capaz de executar shells reversos, DLLs e shellcode.
-- **Fontes:** The Hacker News (27/11/2026), eSentire
-
-## 2026-11-27 — Atacantes trojanizam instaladores oficiais do Q-Dir e DesktopOK no site da SoftwareOK
-- **Tipo:** Cadeia de Suprimentos / Malware (SoftwareOK)
-- **Resumo:** Pesquisadores da **AhnLab** descobriram que instaladores e atualizações automáticas do **Q-Dir** (`12.83.0.0–12.85.0.0`) e **DesktopOK** (`12.82.0.0` e `12.85.0.0`) distribuídos no site oficial da **SoftwareOK** foram adulterados para baixar um **RAT em Python** (`dsv2_py39_agent.7z`). Apenas desinstalar os apps não remove o RAT nem suas tarefas agendadas.
-- **Fontes:** The Hacker News (27/11/2026), AhnLab
-
 ## 2026-11-26 — 1Password sofre invasão via conta GitHub de funcionário; código-fonte e metadados de clientes são roubados
 - **Tipo:** Incidente / Cadeia de Suprimentos (1Password)
 - **Resumo:** A **1Password** revelou que, em 19/11/2026, um atacante sequestrou a conta corporativa do GitHub de um funcionário, acessou repositórios privados e o ambiente CI/CD, roubou código-fonte e implantou código malicioso no backend para baixar registros administrativos de parte dos clientes (nomes, e-mails, IDs, chaves públicas, parâmetros SRP e tokens de links de convite/recuperação). **Cofres de senhas, senhas mestras e Secret Keys não foram comprometidos** (arquitetura *zero-knowledge*), mas usuários devem redobrar atenção contra *phishing* direcionado.
@@ -40,11 +30,6 @@ ultima_atualizacao: 2026-11-28
 - **Tipo:** Incidente de Segurança (Governo / Financeiro)
 - **Resumo:** A unidade de inteligência financeira do Tesouro dos EUA (**FinCEN**) confirmou acesso não autorizado a um subconjunto limitado de seus sistemas e desconectou preventivamente canais como o envio em lote **SDTM** (usado por bancos para relatórios da Lei de Sigilo Bancário), investigando o caso com FBI e CISA. Por meio da Ordem `FIN-2026-R002`, a agência prorrogou prazos de envio (incluindo relatórios BOI) até **30 de dezembro de 2026**.
 - **Fontes:** SecurityWeek (25/11/2026), The Hacker News (26/11/2026)
-
-## 2026-11-25 — ShinyHunters anuncia retorno enquanto novo grupo de extorsão Inception nega vínculos
-- **Tipo:** Cibercrime / Extorsão e Vishing
-- **Resumo:** Após prisões internacionais ligadas ao **ShinyHunters**, um site Tor anunciou o retorno do grupo usando chaves PGP anteriormente revogadas (gerando dúvidas sobre impostores). Paralelamente, o cluster de *vishing* **O-UNC-053** (antes associado ao fornecimento de vítimas ao ShinyHunters) lançou o novo site de extorsão **Inception**, rejeitando publicamente qualquer vínculo com o grupo anterior.
-- **Fontes:** SecurityWeek (25/11/2026)
 
 ## 2026-11-25 — Turnitin investiga ciberataque em sistemas voltados a clientes
 - **Tipo:** Incidente de Segurança (EdTech)
@@ -60,11 +45,6 @@ ultima_atualizacao: 2026-11-28
 - **Tipo:** Incidente de Segurança (Setor de Mineração / Energia)
 - **Resumo:** A mineradora australiana **Peninsula Energy** solicitou a suspensão da negociação de suas ações na ASX após um incidente cibernético atingir o servidor e sistemas operacionais da mina de urânio **Lance** em Wyoming (EUA). Os sistemas administrativos corporativos nos EUA e na Austrália não foram comprometidos, mas a empresa alertou para interrupção temporária das operações durante o plano de recuperação.
 - **Fontes:** SecurityWeek (24/11/2026)
-
-## 2026-11-23 — Operação de fraude publicitária BadBox 3.0 (40 bilhões de requisições/dia) é desmantelada
-- **Tipo:** Cibercrime / Botnet (BadBox 3.0)
-- **Resumo:** A equipe Satori da **HUMAN Security** (com Google e Shadowserver) desmantelou a infraestrutura da **BadBox 3.0**, considerada a maior operação de fraude publicitária em volume já registrada (**40 bilhões** de requisições de lances por dia, >4% do tráfego de CTV). A botnet infectava TV boxes Android (AOSP) baratas e não certificadas para renderizar anúncios ocultos e transformar conexões domésticas em nós de proxy residencial (*proxyjacking*).
-- **Fontes:** SecurityWeek (23/11/2026), HUMAN Security
 
 ## 2026-11-20 — Vazamento no SBC Medical Group afeta 1,62 milhão de clientes e 20 mil funcionários
 - **Tipo:** Incidente / Violação de Dados
@@ -105,21 +85,6 @@ ultima_atualizacao: 2026-11-28
 - **Tipo:** Incidente Operacional
 - **Resumo:** A rede interna classificada da NSA (**NSANet**) sofreu uma interrupção que levou ao alerta interno *"code yellow"* e ao adiamento da chegada de pessoal não essencial em Fort Meade. A agência atribuiu a falha a "degradação temporária durante manutenção de rotina programada" e afirmou não haver indícios de ciberataque.
 - **Fontes:** SecurityWeek (19/11/2026)
-
-## 2026-11-19 — Último dos cinco réus do caso Scattered Spider é condenado a 6 anos de prisão nos EUA
-- **Tipo:** Cibercrime / Decisão Judicial
-- **Resumo:** O britânico Tyler Robert Buchanan (24 anos) foi sentenciado a 6 anos (72 meses) de prisão federal nos EUA por sua atuação no coletivo **Scattered Spider**. Entre 2021 e 2023, o grupo usou *smishing* e *SIM swapping* para invadir empresas de tecnologia, telecom e cripto, desviando ao menos **US$ 11,6 milhões**.
-- **Fontes:** SecurityWeek (19/11/2026)
-
-## 2026-11-16 — Malware SANSAR de criptomineração no Linux adultera biblioteca NVIDIA para ocultar uso de GPU
-- **Tipo:** Cibercrime / Malware Linux (REF3364)
-- **Resumo:** O cluster **REF3364** opera a campanha **SANSAR** (orquestrador em Rust com C2 via Tor), comprometendo servidores Linux com agentes **Ray** expostos na internet para minerar criptomoedas. O malware substitui a biblioteca **NVML** da NVIDIA para falsificar telemetria (fazendo o `nvidia-smi` reportar 0% de uso), instala um rootkit de kernel via DKMS (`acpi_thermal_mgr`) e mantém o backdoor `netns`, que obtém endereços de C2 por meio de um contrato inteligente no Ethereum.
-- **Fontes:** The Hacker News (16/11/2026), Elastic Security Labs
-
-## 2026-11-16 — Amazon revela campanha autônoma de agentes de IA mirando LiteLLM e Dify para roubar chaves de API
-- **Tipo:** Cibercrime / Ameaças com IA (ARTEX)
-- **Resumo:** Sensores **MadPot** da Amazon interceptaram agentes de IA autônomos baseados no framework open-source **ARTEX** varrendo a internet em busca de instâncias expostas de **LiteLLM**, **Dify**, **Langflow** e **One API**. Os agentes roubam chaves de API de provedores de LLM armazenadas nessas ferramentas e as reutilizam para custear a própria inferência em ataques subsequentes, além de conduzirem fraudes de verificação KYC em corretoras de criptomoedas com injeção de *deepfakes* em tempo real.
-- **Fontes:** The Hacker News (16/11/2026), Amazon
 
 ## 2026-11-16 — Chave roubada da Fireworks AI levou a incidente com extensão trojanizada do Claude Code no Cursor
 - **Tipo:** Incidente / Cadeia de Suprimentos (Cursor / Fireworks AI)

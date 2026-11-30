@@ -24,7 +24,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | 2026-11-26 | **CISA KEV (10 falhas ativas)** | **Mitel MiCollab** (`CVE-2026-133323`, CVSS 10.0 + 4 CVEs), **Juniper Session Smart** (`CVE-2026-103406`, CVSS 9.8), **Vates Xen Orchestra** (`CVE-2026-133469`) e **Danfoss AK-SM 800A** (3 CVEs). | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) · [juniper.md](./01-Redes-e-Infraestrutura/juniper.md) · [vates-xen-orchestra.md](./05-Plataformas-e-Cloud/vates-xen-orchestra.md) · [ics-ot.md](./01-Redes-e-Infraestrutura/ics-ot.md) |
 | 2026-11-26 | **Drupal** (`CVE-2026-136716`, `CVE-2026-132165`) | Exploração ativa / CISA KEV (*Fail2Install*) para tomada total de sites; atualizar para `11.4.14` / `11.3.23` / `10.6.23` e rodar `update.php`. | [drupal.md](./05-Plataformas-e-Cloud/drupal.md) |
 | 2026-11-26 | **GeoServer** (`CVE-2026-129243`, `CVE-2026-120705`) | Sondagem/exploração ativa em cadeia de RCE sem autenticação; atualizar para `3.0.2` / `2.28.6` / `2.27.7`. | [geoserver.md](./05-Plataformas-e-Cloud/geoserver.md) |
-| 2026-11-25 | **Elixir / Hex.pm** (`CVE-2026-129514`, CVSS 10.0) | RCE sem autenticação explorada em 6 servidores de produção; desenvolvedores devem rotacionar senhas, 2FA e chaves API. | [elixir-hex.md](./02-Linguagens-e-Runtimes/elixir-hex.md) |
+| 2026-11-25 | **Elixir / Hex.pm** (`CVE-2026-129514`, CVSS 10.0) | RCE sem autenticação explorada em 6 servidores de produção; desenvolvedores devem rotacionar senhas, 2FA e chaves API. | [erlang-elixir.md](./02-Linguagens-e-Runtimes/erlang-elixir.md) |
 | 2026-11-25 | **Palo Alto PAN-OS** (`CVE-2026-46300` *Fragnesia*) | Falha de kernel encadeada com PHP2Shell para acesso `root` em firewalls (`PAN-SA-2026-0015`). | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-11-24 | **Check Point Security Management** (*GT13*) | Campanha ativa assistida por IA comprometendo servidores de gerenciamento em 22+ organizações. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-11-24 | **Azure API Management (Classic)** | Bypass de autenticação explorado contra empresas de energia na Noruega; exige rotação manual de segredos e tokens. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
@@ -58,8 +58,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [.NET / ASP.NET (`dotnet-aspnet.md`)](./02-Linguagens-e-Runtimes/dotnet-aspnet.md)
 - [Ghostscript (`ghostscript.md`)](./02-Linguagens-e-Runtimes/ghostscript.md)
 - [JavaScript / Node.js (`javascript-nodejs.md`)](./02-Linguagens-e-Runtimes/javascript-nodejs.md)
-- [Elixir / Erlang — Hex.pm (`elixir-hex.md`)](./02-Linguagens-e-Runtimes/elixir-hex.md)
-- [Erlang/OTP (`erlang-otp.md`)](./02-Linguagens-e-Runtimes/erlang-otp.md)
+- [Erlang / Elixir (`erlang-elixir.md`)](./02-Linguagens-e-Runtimes/erlang-elixir.md)
 
 ### 03. Bancos de Dados
 - [Oracle (`oracle.md`)](./03-Bancos-de-Dados/oracle.md)
@@ -92,9 +91,11 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Mercado e Ferramentas (`mercado-e-ferramentas.md`)](./06-IA-e-Seguranca/mercado-e-ferramentas.md)
 
 ### 07. Ameaças, APTs e Incidentes
-- [Ransomware (`ransomware.md`)](./07-Ameacas-APTs-e-Incidentes/ransomware.md)
 - [APTs e Espionagem (`apts-espionagem.md`)](./07-Ameacas-APTs-e-Incidentes/apts-espionagem.md)
-- [Cibercrime e Operações (`cibercrime-operacoes.md`)](./07-Ameacas-APTs-e-Incidentes/cibercrime-operacoes.md)
+- [Cibercrime e Extorsão (`cibercrime-e-extorsao.md`)](./07-Ameacas-APTs-e-Incidentes/cibercrime-e-extorsao.md)
+- [Malware e Botnets (`malware-e-botnets.md`)](./07-Ameacas-APTs-e-Incidentes/malware-e-botnets.md)
+- [Ransomware (`ransomware.md`)](./07-Ameacas-APTs-e-Incidentes/ransomware.md)
+- [Violações e Incidentes (`violacoes-e-incidentes.md`)](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md)
 
 ### 08. Gestão e Governança
 - [CISO e Estratégia (`ciso-estrategia.md`)](./08-Gestao-e-Governanca/ciso-estrategia.md)
