@@ -2,6 +2,7 @@
 tecnologia: VMware vCenter
 categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-24
+tags: [plataformas-cloud, cisa-kev, zero-day, exploracao-ativa, rce, virtualizacao, apt]
 ---
 
 # VMware vCenter

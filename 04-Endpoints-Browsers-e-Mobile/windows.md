@@ -2,6 +2,7 @@
 tecnologia: Windows
 categoria: Endpoints, Browsers e Mobile
 ultima_atualizacao: 2026-11-24
+tags: [endpoints-mobile, zero-day, sem-patch]
 ---
 
 # Windows

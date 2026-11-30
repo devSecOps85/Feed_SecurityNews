@@ -2,6 +2,7 @@
 tecnologia: SAP NetWeaver
 categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-28
+tags: [plataformas-cloud, cisa-kev, exploracao-ativa]
 ---
 
 # SAP NetWeaver

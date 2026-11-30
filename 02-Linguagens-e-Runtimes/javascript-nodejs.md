@@ -2,6 +2,7 @@
 tecnologia: JavaScript / Node.js
 categoria: Linguagens e Runtimes
 ultima_atualizacao: 2026-11-24
+tags: [linguagens-runtimes, supply-chain]
 ---
 
 # JavaScript / Node.js

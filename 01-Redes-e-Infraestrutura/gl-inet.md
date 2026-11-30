@@ -2,6 +2,7 @@
 tecnologia: GL.iNet
 categoria: Redes e Infraestrutura
 ultima_atualizacao: 2026-11-23
+tags: [redes-infra, exploracao-ativa]
 ---
 
 # GL.iNet

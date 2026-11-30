@@ -2,6 +2,7 @@
 tecnologia: Apps Android
 categoria: Endpoints, Browsers e Mobile
 ultima_atualizacao: 2026-11-30
+tags: [endpoints-mobile, rce, ia]
 ---
 
 # Apps Android

@@ -2,6 +2,7 @@
 tecnologia: WHMCS
 categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-24
+tags: [plataformas-cloud]
 ---
 
 # WHMCS

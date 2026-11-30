@@ -2,6 +2,7 @@
 tecnologia: Erlang / Elixir (BEAM e Hex.pm)
 categoria: Linguagens e Runtimes
 ultima_atualizacao: 2026-11-30
+tags: [linguagens-runtimes, exploracao-ativa, rce, supply-chain]
 ---
 
 # Erlang / Elixir (BEAM e Hex.pm)

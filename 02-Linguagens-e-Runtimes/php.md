@@ -2,6 +2,7 @@
 tecnologia: PHP
 categoria: Linguagens e Runtimes
 ultima_atualizacao: 2026-11-20
+tags: [linguagens-runtimes, rce]
 ---
 
 # PHP

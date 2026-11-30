@@ -2,6 +2,7 @@
 tecnologia: Java / OpenJDK
 categoria: Linguagens e Runtimes
 ultima_atualizacao: 2026-11-19
+tags: [linguagens-runtimes, exploracao-ativa, rce, vazamento]
 ---
 
 # Java / OpenJDK

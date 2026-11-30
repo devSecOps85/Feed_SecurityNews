@@ -2,6 +2,7 @@
 tecnologia: Ghostscript
 categoria: Linguagens e Runtimes
 ultima_atualizacao: 2026-11-23
+tags: [linguagens-runtimes, rce]
 ---
 
 # Ghostscript

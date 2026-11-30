@@ -2,6 +2,7 @@
 tecnologia: Linux KVM
 categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-20
+tags: [plataformas-cloud, virtualizacao]
 ---
 
 # Linux KVM

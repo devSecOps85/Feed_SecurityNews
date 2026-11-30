@@ -2,6 +2,7 @@
 tecnologia: CISO e Estratégia
 categoria: Gestão e Governança
 ultima_atualizacao: 2026-11-25
+tags: [gestao-governanca, exploracao-ativa, sem-patch, ia]
 ---
 
 # CISO e Estratégia

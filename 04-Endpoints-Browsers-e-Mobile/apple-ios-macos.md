@@ -2,6 +2,7 @@
 tecnologia: Apple (iOS / iPadOS / macOS)
 categoria: Endpoints, Browsers e Mobile
 ultima_atualizacao: 2026-11-17
+tags: [endpoints-mobile, ia]
 ---
 
 # Apple (iOS / iPadOS / macOS)

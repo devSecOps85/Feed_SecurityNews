@@ -2,6 +2,7 @@
 tecnologia: Cacti
 categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-27
+tags: [plataformas-cloud, zero-day, sem-patch, rce]
 ---
 
 # Cacti

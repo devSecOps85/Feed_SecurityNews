@@ -2,6 +2,7 @@
 tecnologia: UnrealIRCd
 categoria: Redes e Infraestrutura
 ultima_atualizacao: 2026-11-16
+tags: [redes-infra, cisa-kev, exploracao-ativa]
 ---
 
 # UnrealIRCd

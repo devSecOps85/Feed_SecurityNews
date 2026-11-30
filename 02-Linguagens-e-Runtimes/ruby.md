@@ -2,6 +2,7 @@
 tecnologia: Ruby
 categoria: Linguagens e Runtimes
 ultima_atualizacao: 2026-11-30
+tags: [linguagens-runtimes, rce, supply-chain]
 ---
 
 # Ruby

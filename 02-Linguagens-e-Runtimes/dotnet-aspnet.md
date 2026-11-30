@@ -2,6 +2,7 @@
 tecnologia: .NET / ASP.NET
 categoria: Linguagens e Runtimes
 ultima_atualizacao: 2026-11-26
+tags: [linguagens-runtimes, cisa-kev, exploracao-ativa, sem-patch, rce, supply-chain, apt]
 ---
 
 # .NET / ASP.NET

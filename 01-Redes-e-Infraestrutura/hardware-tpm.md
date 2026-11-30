@@ -2,6 +2,7 @@
 tecnologia: Hardware e TPM
 categoria: Redes e Infraestrutura
 ultima_atualizacao: 2026-11-18
+tags: [redes-infra]
 ---
 
 # Hardware e TPM

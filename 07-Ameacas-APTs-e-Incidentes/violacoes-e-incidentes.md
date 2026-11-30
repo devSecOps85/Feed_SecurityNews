@@ -2,6 +2,7 @@
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
 ultima_atualizacao: 2026-11-28
+tags: [ameacas-incidentes, supply-chain, ia, vazamento]
 ---
 
 # Violações e Incidentes

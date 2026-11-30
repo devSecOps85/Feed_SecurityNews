@@ -2,6 +2,7 @@
 tecnologia: Mitel MiCollab
 categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-26
+tags: [plataformas-cloud, cisa-kev, exploracao-ativa, ransomware]
 ---
 
 # Mitel MiCollab

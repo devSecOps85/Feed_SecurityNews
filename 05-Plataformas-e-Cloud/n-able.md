@@ -2,6 +2,7 @@
 tecnologia: N-able
 categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-23
+tags: [plataformas-cloud, cisa-kev, zero-day, exploracao-ativa, rce]
 ---
 
 # N-able

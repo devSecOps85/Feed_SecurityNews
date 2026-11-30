@@ -2,6 +2,7 @@
 tecnologia: Microsoft Cloud e Segurança
 categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-24
+tags: [plataformas-cloud, exploracao-ativa]
 ---
 
 # Microsoft Cloud e Segurança

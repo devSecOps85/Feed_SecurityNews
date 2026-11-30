@@ -2,6 +2,7 @@
 tecnologia: Firewalls
 categoria: Redes e Infraestrutura
 ultima_atualizacao: 2026-11-25
+tags: [redes-infra, zero-day, exploracao-ativa, sem-patch, rce, ia]
 ---
 
 # Firewalls

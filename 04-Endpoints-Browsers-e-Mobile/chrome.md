@@ -2,6 +2,7 @@
 tecnologia: Google Chrome
 categoria: Endpoints, Browsers e Mobile
 ultima_atualizacao: 2026-11-19
+tags: [endpoints-mobile]
 ---
 
 # Google Chrome

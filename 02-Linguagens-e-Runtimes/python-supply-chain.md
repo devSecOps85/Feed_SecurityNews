@@ -2,6 +2,7 @@
 tecnologia: Python / Supply Chain (PyPI)
 categoria: Linguagens e Runtimes
 ultima_atualizacao: 2026-11-18
+tags: [linguagens-runtimes, supply-chain]
 ---
 
 # Python / Supply Chain (PyPI)

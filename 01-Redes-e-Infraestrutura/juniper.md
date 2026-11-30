@@ -2,6 +2,7 @@
 tecnologia: Juniper Networks
 categoria: Redes e Infraestrutura
 ultima_atualizacao: 2026-11-26
+tags: [redes-infra, cisa-kev, exploracao-ativa]
 ---
 
 # Juniper Networks

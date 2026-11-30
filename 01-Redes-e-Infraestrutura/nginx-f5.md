@@ -2,6 +2,7 @@
 tecnologia: NGINX e F5
 categoria: Redes e Infraestrutura
 ultima_atualizacao: 2026-11-19
+tags: [redes-infra]
 ---
 
 # NGINX e F5

@@ -2,6 +2,7 @@
 tecnologia: Ransomware
 categoria: Ameaças, APTs e Incidentes
 ultima_atualizacao: 2026-11-19
+tags: [ameacas-incidentes, ransomware, vazamento]
 ---
 
 # Ransomware

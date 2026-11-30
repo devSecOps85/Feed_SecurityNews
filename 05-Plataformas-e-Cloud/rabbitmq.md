@@ -2,6 +2,7 @@
 tecnologia: RabbitMQ
 categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-30
+tags: [plataformas-cloud]
 ---
 
 # RabbitMQ

@@ -2,6 +2,7 @@
 tecnologia: GnuPG / GPGME
 categoria: Linguagens e Runtimes
 ultima_atualizacao: 2026-11-21
+tags: [linguagens-runtimes, rce, vazamento]
 ---
 
 # GnuPG / GPGME

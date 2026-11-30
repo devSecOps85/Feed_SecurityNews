@@ -2,6 +2,7 @@
 tecnologia: Tor
 categoria: Redes e Infraestrutura
 ultima_atualizacao: 2026-11-19
+tags: [redes-infra]
 ---
 
 # Tor

@@ -2,6 +2,7 @@
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
 ultima_atualizacao: 2026-11-30
+tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Mercado e Ferramentas de IA e Segurança

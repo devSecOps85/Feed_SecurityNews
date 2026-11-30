@@ -2,6 +2,7 @@
 tecnologia: Cibercrime e Extorsão
 categoria: Ameaças, APTs e Incidentes
 ultima_atualizacao: 2026-11-25
+tags: [ameacas-incidentes]
 ---
 
 # Cibercrime e Extorsão

@@ -2,6 +2,7 @@
 tecnologia: GeoServer
 categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-26
+tags: [plataformas-cloud, exploracao-ativa, rce]
 ---
 
 # GeoServer

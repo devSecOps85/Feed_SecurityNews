@@ -2,6 +2,7 @@
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
 ultima_atualizacao: 2026-11-28
+tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento]
 ---
 
 # APTs e Espionagem

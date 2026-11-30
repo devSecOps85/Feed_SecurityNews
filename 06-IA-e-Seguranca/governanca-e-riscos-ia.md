@@ -2,6 +2,7 @@
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
 ultima_atualizacao: 2026-11-27
+tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA

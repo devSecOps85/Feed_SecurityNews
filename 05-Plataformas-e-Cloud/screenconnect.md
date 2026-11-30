@@ -2,6 +2,7 @@
 tecnologia: ConnectWise ScreenConnect
 categoria: Plataformas Corporativas e Cloud
 ultima_atualizacao: 2026-11-19
+tags: [plataformas-cloud, exploracao-ativa]
 ---
 
 # ConnectWise ScreenConnect

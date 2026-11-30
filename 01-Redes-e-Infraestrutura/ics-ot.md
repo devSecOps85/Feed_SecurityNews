@@ -2,6 +2,7 @@
 tecnologia: ICS e OT (Copeland)
 categoria: Redes e Infraestrutura
 ultima_atualizacao: 2026-11-26
+tags: [redes-infra, cisa-kev, exploracao-ativa, sem-patch, ics-ot]
 ---
 
 # ICS e OT (Copeland)
