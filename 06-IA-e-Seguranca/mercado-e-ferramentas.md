@@ -1,10 +1,15 @@
 ---
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
-ultima_atualizacao: 2026-11-24
+ultima_atualizacao: 2026-11-30
 ---
 
 # Mercado e Ferramentas de IA e Segurança
+
+## 2026-11-30 — ThreatBook encerra versão open-source do CyberStrikeAI após abuso em ataques automatizados
+- **Tipo:** Mercado / Ferramentas de IA Ofensiva (ThreatBook / CyberStrikeAI)
+- **Resumo:** A empresa chinesa **ThreatBook** descontinuou imediatamente e removeu do GitHub a versão *open-source* da plataforma de pentest baseada em IA **CyberStrikeAI** (adquirida em setembro de 2026, com mais de 7.400 estrelas e 1.300 forks) após o framework ser amplamente abusado por atacantes para automatizar invasões. Agências da Itália (CSIRT Italia) e Suíça (NCSC) alertaram recentemente sobre campanhas autônomas usando frameworks ofensivos agênticos (como CyberStrikeAI, ARTEX, CAIRN, PentAGI e DeepSeek Harness), e a Kaspersky documentou seu uso em pós-exploração contra o setor educacional na África e América Latina; forks independentes, porém, seguem disponíveis.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html), ThreatBook
 
 ## 2026-11-24 — OpenAI e Cisco lançam Shirudo, ferramenta open-source em eBPF para blindar Linux antes do patch
 - **Tipo:** Ferramenta Open-Source / Segurança com IA (OpenAI / Cisco)

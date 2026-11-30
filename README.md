@@ -65,6 +65,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Ghostscript (`ghostscript.md`)](./02-Linguagens-e-Runtimes/ghostscript.md)
 - [JavaScript / Node.js (`javascript-nodejs.md`)](./02-Linguagens-e-Runtimes/javascript-nodejs.md)
 - [Elixir / Erlang — Hex.pm (`elixir-hex.md`)](./02-Linguagens-e-Runtimes/elixir-hex.md)
+- [Erlang/OTP (`erlang-otp.md`)](./02-Linguagens-e-Runtimes/erlang-otp.md)
 
 ### 03. Bancos de Dados
 - [Oracle (`oracle.md`)](./03-Bancos-de-Dados/oracle.md)
@@ -90,6 +91,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [GeoServer (`geoserver.md`)](./05-Plataformas-e-Cloud/geoserver.md)
 - [Mitel MiCollab (`mitel.md`)](./05-Plataformas-e-Cloud/mitel.md)
 - [Vates Xen Orchestra (`vates-xen-orchestra.md`)](./05-Plataformas-e-Cloud/vates-xen-orchestra.md)
+- [RabbitMQ (`rabbitmq.md`)](./05-Plataformas-e-Cloud/rabbitmq.md)
 
 ### 06. IA e Segurança
 - [Governança e Riscos de IA (`governanca-e-riscos-ia.md`)](./06-IA-e-Seguranca/governanca-e-riscos-ia.md)

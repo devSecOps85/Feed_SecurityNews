@@ -1,10 +1,15 @@
 ---
 tecnologia: Apps Android
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-11-21
+ultima_atualizacao: 2026-11-30
 ---
 
 # Apps Android
+
+## 2026-11-30 — Malware Android Godfather Tech mira 182 bancos e usa IA para priorizar vítimas com maior saldo
+- **Tipo:** Malware Mobile / Trojan Bancário (Godfather Tech)
+- **Resumo:** Pesquisadores da **CloudSEK** detalharam o **Godfather Tech** (教父科技), um kit comercial de malware bancário e de criptomoedas para Android vendido no Telegram (distinto do trojan *GodFather* de 2022) que personifica **182 bancos** em 56 países/territórios (incluindo Itaú, Santander, JPMorgan Chase e HSBC) e **38 plataformas cripto** (como Binance e Bybit). Abusando de permissões de Acessibilidade, SMS e administrador do dispositivo, o malware realiza streaming de tela, sobreposições falsas, OCR em fotos de documentos/cartões, captura de vídeo para burlar prova de vida facial e envia mensagens SMS das vítimas a um **LLM** para estimar sua situação financeira e priorizar alvos mais ricos.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html), [CloudSEK](https://www.cloudsek.com/blog/182-banks-38-crypto-platforms-one-toolkit-the-godfather-tech-android-fraud-arsenal)
 
 ## 2026-11-21 — Signal bloqueia capturas de tela por padrão para impedir leitura de chats por agentes de IA
 - **Tipo:** Privacidade / Segurança Mobile (Signal)
