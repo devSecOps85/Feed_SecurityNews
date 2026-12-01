@@ -1,11 +1,16 @@
 ---
 tecnologia: Cibercrime e Extorsão
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-25
-tags: [ameacas-incidentes]
+ultima_atualizacao: 2026-12-01
+tags: [ameacas-incidentes, exploracao-ativa, rce, ia, vazamento]
 ---
 
 # Cibercrime e Extorsão
+
+## 2026-12-01 — Campanha React2Keys rouba mais de 50 mil credenciais explorando React2Shell (CVE-2025-55182)
+- **Tipo:** Campanha Ativa / Roubo de Credenciais (CloudSEK)
+- **Resumo:** A campanha automatizada e assistida por IA **React2Keys** varreu mais de 19 mil hosts em 400+ organizações em 10 dias explorando o **React2Shell** (`CVE-2025-55182`, CVSS 10.0 em React Server Components / Next.js). Os invasores roubaram **mais de 50 mil credenciais** (AWS, Azure, GCP, OpenAI, Anthropic, bancos de dados e chaves cripto) e testaram automaticamente sua validade; apenas aplicar o patch não basta, sendo obrigatória a rotação de segredos.
+- **Fontes:** SecurityWeek (01/12/2026), CloudSEK
 
 ## 2026-11-25 — ShinyHunters anuncia retorno enquanto novo grupo de extorsão Inception nega vínculos
 - **Tipo:** Cibercrime / Extorsão e Vishing

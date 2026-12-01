@@ -1,16 +1,41 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-28
+ultima_atualizacao: 2026-12-01
 tags: [ameacas-incidentes, supply-chain, ia, vazamento]
 ---
 
 # Violações e Incidentes
 
+## 2026-12-01 — College Board (SAT / CSS Profile) sofre invasão em ataque assistido por IA
+- **Tipo:** Incidente / Violação de Dados (Educação — EUA)
+- **Resumo:** O **College Board** (administrador do SAT e do *CSS Profile*) confirmou uma invasão atribuída a ferramentas sofisticadas de IA durante o feriado de Ação de Graças, afetando sistemas de criação de contas, o *CSS Profile* e um fornecedor terceirizado. Nomes, e-mails e redefinições de senha foram expostos, mas **notas e conteúdos de provas não foram acessados**.
+- **Fontes:** SecurityWeek (01/12/2026), BleepingComputer
+
+## 2026-12-01 — Departamento de Trabalho e Pensões do Reino Unido (DWP) confirma ciberataque
+- **Tipo:** Incidente de Segurança (Governo — Reino Unido)
+- **Resumo:** O **DWP**, maior departamento em volume de gastos do governo britânico, confirmou uma tentativa de acesso não autorizado aos seus sistemas e tirou serviços online do ar preventivamente. Segundo o órgão (apoiado pelo NCSC), não há evidência de comprometimento de dados pessoais e os pagamentos de pensões e benefícios seguiram normalmente.
+- **Fontes:** SecurityWeek (01/12/2026)
+
+## 2026-12-01 — Vazamento na Boston Scientific por ataque de vishing expõe 177 mil pessoas
+- **Tipo:** Incidente / Vishing (Boston Scientific)
+- **Resumo:** A **Boston Scientific** divulgou que um ataque de *vishing* (em maio de 2026) enganou um funcionário para obter credenciais de aplicativos corporativos na nuvem, expondo dados de cerca de **177 mil pessoas** (nomes, datas de nascimento, números de série de dispositivos médicos e, em parte dos casos, SSNs e dados financeiros). Dispositivos médicos conectados e sistemas clínicos não foram afetados.
+- **Fontes:** SecurityWeek (01/12/2026), BleepingComputer
+
+## 2026-12-01 — Invasão na registradora canadense easyDNS expõe ~100 mil usuários, chaves AWS e hashes SHA-256
+- **Tipo:** Incidente / Violação de Dados (easyDNS)
+- **Resumo:** A **easyDNS** confirmou invasão em 25/11 via ferramenta interna de monitoramento, notificando cerca de **100 mil usuários**. Foram expostos dados cadastrais, últimos 4 dígitos de cartões, ~550–600 chaves AWS BYOK (*easyRoute53*, algumas exploradas antes da contenção) e **28.941 hashes SHA-256 sem salt** de contas *easyMail* (senhas do painel principal e API REST não foram afetadas).
+- **Fontes:** SecurityWeek (01/12/2026), BleepingComputer
+
+## 2026-12-01 — Gigante elétrica japonesa JERA sofre exfiltração de 428 itens de informação
+- **Tipo:** Incidente / Violação de Dados (Setor de Energia — Japão)
+- **Resumo:** A **JERA** (maior geradora de energia do Japão, ~30% da eletricidade do país) confirmou acesso não autorizado descoberto em 28/11, com exfiltração de **428 itens** (incluindo e-mails e dados de parceiros comerciais). A empresa afirmou que não houve impacto nas usinas, no fornecimento de energia nem exposição de dados de cartões.
+- **Fontes:** SecurityWeek (01/12/2026), BleepingComputer
+
 ## 2026-11-28 — Gerenciador de senhas pCloud Pass sofre ciberataque com exposição de e-mails e logins suspeitos
 - **Tipo:** Incidente de Segurança (pCloud Pass)
 - **Resumo:** A **pCloud** confirmou um ciberataque contra o **pCloud Pass** após usuários relatarem alertas de conexão de um dispositivo desconhecido (`"pd"`) a partir de IPs em Luxemburgo, mesmo com 2FA ativo. A empresa informou que um número limitado de e-mails foi exposto e que os cofres permanecem seguros por criptografia *zero-knowledge*, recomendando atenção contra *phishing*, revisão de sessões e troca da senha mestra por precaução.
-- **Fontes:** The Hacker News (28/11/2026), BleepingComputer
+- **Fontes:** The Hacker News (28/11/2026), SecurityWeek (01/12/2026), BleepingComputer
 
 ## 2026-11-28 — FIFA confirma ciberataque por engenharia social reivindicado pelo grupo HBHC
 - **Tipo:** Incidente / Violação de Dados (FIFA)

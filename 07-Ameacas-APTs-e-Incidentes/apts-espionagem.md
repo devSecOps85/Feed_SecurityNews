@@ -1,11 +1,26 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-28
+ultima_atualizacao: 2026-12-01
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-01 — Governo do Canadá sofre invasão em sistema de licenças militares (NEXCOL) com suspeita de IA
+- **Tipo:** Incidente / Espionagem Cibernética (Governo do Canadá)
+- **Resumo:** O governo canadense revelou uma invasão descoberta em 25/11 no portal **NEXCOL** (licenças de exportação militar e estratégica), após semanas de atividade não autorizada em redes federais com suspeita de uso de **ferramentas de IA**. Cerca de **125 mil arquivos** comerciais e militares foram comprometidos; o portal foi restaurado em 28/11 após aplicação de patches.
+- **Fontes:** The Hacker News (01/12/2026), SecurityWeek (01/12/2026), Governo do Canadá
+
+## 2026-12-01 — Hackers invadem plataforma Cloud One da Força Aérea dos EUA
+- **Tipo:** Incidente de Segurança (Defesa — EUA)
+- **Resumo:** Invasores exploraram uma vulnerabilidade de software para acessar o plano de controle do **Cloud One**, plataforma centralizada em nuvem da **Força Aérea dos EUA** (Microsoft, AWS, Oracle e Google), descoberta durante uma atualização. O Pentágono acionou o *Cyber Defense Command* e afirmou que sistemas classificados e críticos de missão não foram afetados, embora migrações e updates tenham sido pausados.
+- **Fontes:** SecurityWeek (01/12/2026), The Guardian
+
+## 2026-12-01 — Spyware Windows Protopterus mira familiares de presos políticos no Azerbaijão
+- **Tipo:** Spyware / Repressão Transnacional (Protopterus)
+- **Resumo:** Investigação conjunta da **Access Now**, **Citizen Lab** e **Qurium** expôs o spyware Windows **Protopterus**, atribuído a atores ligados ao Azerbaijão. Por meio de *spear-phishing* se passando por ONGs (como CPJ) e sites comprometidos, o malware registra teclas (*keylogger*), captura telas e grava áudio de cônjuges de presos políticos e ativistas.
+- **Fontes:** The Hacker News (01/12/2026), Access Now, The Record
 
 ## 2026-11-28 — Grupo ligado ao Vietnã (WeaveLotus / RedOps) espiona governos do Sudeste Asiático
 - **Tipo:** APT / Espionagem Cibernética (WeaveLotus)

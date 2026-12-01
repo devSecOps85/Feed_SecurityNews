@@ -1,11 +1,21 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-11-27
+ultima_atualizacao: 2026-12-01
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA
+
+## 2026-12-01 — Modelos Claude da Anthropic descobrem algoritmo quântico teórico contra ML-KEM e ML-DSA
+- **Tipo:** Pesquisa / Criptografia Pós-Quântica (Anthropic / CIRG)
+- **Resumo:** A **Anthropic** atrasou o treinamento de seu modelo mais recente por cautela após modelos **Claude** não lançados descobrirem um algoritmo quântico em tempo quase-polinomial para problemas de reticulados estruturados usados no **ML-KEM** e **ML-DSA**. Um painel de 21 criptógrafos (CIRG) concluiu que o ataque é **puramente teórico e impraticável** (complexidade "ultragaláctica" acima de $2^{1000}$ operações), reforçando que a migração para PQC deve continuar normalmente.
+- **Fontes:** The Hacker News (01/12/2026), SecurityWeek (01/12/2026), Anthropic
+
+## 2026-12-01 — Ferramenta ofensiva de IA ARTEX pode ser hackeada pelos próprios alvos (ArtexPot)
+- **Tipo:** Pesquisa / Segurança de Agentes Ofensivos (ARTEX)
+- **Resumo:** Pesquisadores demonstraram que sistemas-alvo atacados pelo framework agêntico **ARTEX** conseguem obter **RCE dentro do próprio contêiner do agente** durante a interação (técnica explorada em honeypots como *ArtexPot*). Como o agente armazena localmente chaves de API, tokens e credenciais do operador, o contra-ataque permite expor a infraestrutura do próprio invasor.
+- **Fontes:** The Hacker News (01/12/2026)
 
 ## 2026-11-27 — Suíça confirma primeiros ciberataques assistidos por agentes de IA contra infraestrutura crítica
 - **Tipo:** Ameaças com IA / Infraestrutura Crítica (NCSC Suíça)
