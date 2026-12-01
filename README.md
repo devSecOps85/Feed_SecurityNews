@@ -1,6 +1,6 @@
 # Base de Conhecimento — Notícias de Cibersegurança
 
-Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo. Consulte [AGENTS.md](./AGENTS.md) para as regras de curadoria.
+Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
 ---
 
