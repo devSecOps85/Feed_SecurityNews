@@ -1,11 +1,16 @@
 ---
 tecnologia: Ransomware
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-03
+ultima_atualizacao: 2026-12-04
 tags: [ameacas-incidentes, ransomware, vazamento]
 ---
 
 # Ransomware
+
+## 2026-12-04 — Reino Unido proibirá hospitais, escolas e infraestrutura crítica de pagar resgates de ransomware
+- **Tipo:** Regulação / Política Pública (Reino Unido)
+- **Resumo:** O governo britânico anunciou planos para proibir legalmente órgãos públicos e operadores de infraestrutura nacional crítica (hospitais, escolas, conselhos locais, energia e transportes) de pagar resgates de ransomware ou extorsão de dados. Empresas privadas médias e grandes terão notificação obrigatória em **72 horas** (relatório completo em 28 dias), com fundo de £ 90 milhões para PMEs.
+- **Fontes:** The Hacker News (04/12/2026), SecurityWeek (04/12/2026)
 
 ## 2026-12-03 — Foxconn confirma invasão de servidores em tentativa de extorsão de US$ 15 milhões (WhiteArmor)
 - **Tipo:** Extorsão de Dados / Incidente (Foxconn / WhiteArmor)

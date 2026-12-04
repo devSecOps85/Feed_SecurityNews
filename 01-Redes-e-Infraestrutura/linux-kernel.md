@@ -1,10 +1,17 @@
 ---
 tecnologia: Linux Kernel
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-01
+ultima_atualizacao: 2026-12-04
 ---
 
 # Linux Kernel
+
+## 2026-12-04 — Falha de 21 anos no Netfilter do kernel Linux permite burlar firewalls com pacotes IPv6
+- **CVE / Severidade:** CVE-2026-139281 (Crítica / CVSS 9.1)
+- **Status:** Patch disponível
+- **Resumo:** Uma falha introduzida em 2006 (kernel `2.6.15`) na função `find_prev_fhdr()` do subsistema `nf_conntrack` (Netfilter) trunca um ponteiro `int` em um inteiro de 8 bits (`u8`) ao processar cadeias longas de cabeçalhos de extensão IPv6 fragmentados. Atacantes remotos sem autenticação podem enviar fragmentos IPv6 manipulados para burlar regras de firewalls *stateful* e alcançar serviços internos bloqueados.
+- **Afetados / Correção:** Atualizar o kernel Linux nos ramos estáveis corrigidos (`5.10, 5.15, 6.1, 6.6, 6.12, 6.18+`). Mitigação temporária: desabilitar IPv6 onde não for necessário.
+- **Fontes:** The Hacker News (04/12/2026), Red Hat
 
 ## 2026-12-01 — USB2Shell: falha no kernel Linux permite acesso root via dispositivo USB sem login
 - **CVE / Severidade:** CVE-2026-98232 (Alta / CVSS 8.4)

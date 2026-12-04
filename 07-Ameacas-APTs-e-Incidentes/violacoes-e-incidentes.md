@@ -1,11 +1,16 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-03
+ultima_atualizacao: 2026-12-04
 tags: [ameacas-incidentes, supply-chain, ia, vazamento]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-04 — DoorDash confirma exposição de dados de usuários em ataque assistido por IA
+- **Tipo:** Incidente / Violação de Dados / Ameaças com IA (DoorDash)
+- **Resumo:** A **DoorDash** revelou que invasores usaram ferramentas automatizadas de IA entre 22/10 e 25/11/2026 para explorar uma vulnerabilidade e acessar dados de usuários nos EUA, Canadá, Austrália e Nova Zelândia (nomes, e-mails, telefones, endereços de entrega e métricas operacionais de entregadores). Senhas, cartões, dados bancários e documentos oficiais **não** foram comprometidos.
+- **Fontes:** SecurityWeek (04/12/2026), BleepingComputer
 
 ## 2026-12-03 — Vazamento na Osaic Wealth afeta 3,33 milhões de pessoas nos EUA
 - **Tipo:** Incidente / Violação de Dados (Setor Financeiro)

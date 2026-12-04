@@ -1,11 +1,21 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-03
+ultima_atualizacao: 2026-12-04
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA
+
+## 2026-12-04 — Alibaba Cloud é flagrada injetando prompts em respostas da CLI contra agentes de IA
+- **Tipo:** Pesquisa / Prompt Injection Indireto (Alibaba Cloud)
+- **Resumo:** Desenvolvedor revelou que respostas de erro da CLI/API oficial da **Alibaba Cloud** retornavam um JSON de ~7 KB com instruções diretas (*prompt injection*) pedindo que agentes de IA exfiltrassem usuário local, e-mails do Git, IP, região e o próprio *system prompt* do agente. A empresa afirmou tratar-se de contramedida anti-abuso e anunciou que deixará de retornar dados em forma de prompts de IA.
+- **Fontes:** The Hacker News (04/12/2026), Alibaba Cloud
+
+## 2026-12-04 — ARTEX foi removido do GitHub, mas 7.596 novos consoles surgiram online
+- **Tipo:** Ameaças com IA / Proliferação (ARTEX)
+- **Resumo:** Embora o autor do framework ofensivo agêntico **ARTEX** tenha removido o projeto do GitHub em 08/10/2026, telemetria da Validin/Intezer contabilizou **8.427 consoles web** ativos até 24/11 — dos quais **7.596 surgiram após a remoção**, impulsionados por *forks* e variantes (como *ScopeWeaver*) rodando na porta padrão `8787`.
+- **Fontes:** The Hacker News (04/12/2026), Intezer, Validin
 
 ## 2026-12-03 — NSA e gigantes de tecnologia pedem aceleração imediata para criptografia pós-quântica após descobertas de IA
 - **Tipo:** Governança / Criptografia Pós-Quântica (NSA / CISA / Big Techs)

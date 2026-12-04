@@ -1,11 +1,16 @@
 ---
 tecnologia: Drupal
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-11-26
-tags: [plataformas-cloud, cisa-kev, exploracao-ativa]
+ultima_atualizacao: 2026-12-04
+tags: [plataformas-cloud, cisa-kev, exploracao-ativa, vazamento]
 ---
 
 # Drupal
+
+## 2026-12-04 — Invasão na Acquia (nuvem Drupal) coloca credenciais e segredos de clientes em risco
+- **Tipo:** Incidente / Violação de Dados (Acquia)
+- **Resumo:** A **Acquia** (plataforma em nuvem para Drupal) confirmou acesso não autorizado entre 19 e 22/11/2026, levando à suspensão temporária de painéis de gestão (Cloud UI, Code Studio, Content Hub). Invasores podem ter copiado variáveis de ambiente, chaves de API, senhas de banco/SMTP, chaves SSH e segredos de CI/CD; a empresa revogou chaves do *Code Studio* e exige que clientes rotacionem todos os segredos e atualizem o módulo Acquia DAM (`1.1.21`).
+- **Fontes:** SecurityWeek (04/12/2026)
 
 ## 2026-11-26 — Nova falha altamente crítica no Drupal Core permite tomada total de sites sob exploração ativa
 - **CVE / Severidade:** CVE-2026-136716 / SA-CORE-2026-019 (Altamente Crítica)

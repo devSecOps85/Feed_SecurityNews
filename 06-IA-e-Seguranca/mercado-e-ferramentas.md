@@ -1,11 +1,16 @@
 ---
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-03
+ultima_atualizacao: 2026-12-04
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Mercado e Ferramentas de IA e Segurança
+
+## 2026-12-04 — F5 anuncia aquisição da Zenity por US$ 700 milhões para segurança de agentes de IA
+- **Tipo:** Mercado / M&A (F5 / Zenity)
+- **Resumo:** A **F5** firmou acordo definitivo para adquirir a plataforma de segurança e governança de agentes de IA **Zenity** por cerca de **US$ 700 milhões** em dinheiro (além de ações de retenção), integrando controle de intenção comportamental de agentes em SaaS, nuvem e endpoints ao controle de tráfego da F5. Conclusão prevista para o 2º trimestre fiscal de 2027.
+- **Fontes:** SecurityWeek (04/12/2026), F5
 
 ## 2026-12-03 — Aikido Security capta US$ 370 milhões e atinge valuation de US$ 4 bilhões
 - **Tipo:** Mercado / Investimento (Série C)

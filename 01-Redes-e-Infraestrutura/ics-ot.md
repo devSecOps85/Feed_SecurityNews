@@ -1,11 +1,18 @@
 ---
 tecnologia: ICS e OT
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-11-26
-tags: [redes-infra, cisa-kev, exploracao-ativa, sem-patch, ics-ot]
+ultima_atualizacao: 2026-12-04
+tags: [redes-infra, cisa-kev, exploracao-ativa, sem-patch, ics-ot, rce]
 ---
 
 # ICS e OT
+
+## 2026-12-04 — PLC2Shell: cerca de 40 falhas no runtime CODESYS permitem RCE sem senha em CLPs
+- **CVE / Severidade:** CVE-2026-127148 (Crítica / CVSS 9.8 — escrita fora dos limites no CODESYS Control) + ~40 falhas
+- **Status:** Pesquisa pública (Limes Security) / Atualizações por fabricante
+- **Resumo:** A pesquisa **PLC2Shell** (*Limes Security*) revelou ~40 vulnerabilidades no runtime **CODESYS Control** e ferramentas de engenharia, destacando a `CVE-2026-127148` (RCE sem autenticação e sem interação do usuário em rede adjacente). Afeta milhões de controladores lógicos programáveis (CLPs) de fabricantes como WAGO, Beckhoff e Schneider Electric.
+- **Afetados / Correção:** Aplicar atualizações de firmware baseadas em CODESYS disponibilizadas pelos respectivos fabricantes e segmentar redes OT.
+- **Fontes:** SecurityWeek (04/12/2026), The Hacker News, Limes Security
 
 ## 2026-11-26 — Três falhas em controladores industriais Danfoss AK-SM 800A entram no catálogo CISA KEV
 - **CVE / Severidade:** CVE-2023-25914 (Path Traversal), CVE-2023-25915 (Validação de Entrada) e CVE-2025-41450 (Autenticação Inadequada)
