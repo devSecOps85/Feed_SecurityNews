@@ -1,11 +1,21 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-01
+ultima_atualizacao: 2026-12-03
 tags: [ameacas-incidentes, supply-chain, ia, vazamento]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-03 — Vazamento na Osaic Wealth afeta 3,33 milhões de pessoas nos EUA
+- **Tipo:** Incidente / Violação de Dados (Setor Financeiro)
+- **Resumo:** A corretora **Osaic Wealth** notificou reguladores sobre uma invasão ocorrida entre 1 e 9 de novembro de 2026 que afetou **3.336.120 pessoas**, expondo nomes, SSNs, números de contas financeiras, dados de cartões e contatos (credenciais de login não foram comprometidas).
+- **Fontes:** SecurityWeek (03/12/2026), BleepingComputer
+
+## 2026-12-03 — Vazamento na Omni Insurance Company afeta 1,49 milhão de pessoas
+- **Tipo:** Incidente / Violação de Dados (Setor de Seguros)
+- **Resumo:** A **Omni Insurance Company** reportou ao Departamento de Justiça do Oregon um incidente cibernético ocorrido entre 8 e 11 de outubro de 2026 que impactou **1.491.437 pessoas**, sem detalhar ainda o vetor ou as categorias exatas de dados comprometidos.
+- **Fontes:** SecurityWeek (03/12/2026)
 
 ## 2026-12-01 — College Board (SAT / CSS Profile) sofre invasão em ataque assistido por IA
 - **Tipo:** Incidente / Violação de Dados (Educação — EUA)

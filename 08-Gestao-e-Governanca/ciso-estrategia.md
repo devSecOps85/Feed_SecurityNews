@@ -1,11 +1,21 @@
 ---
 tecnologia: CISO e Estratégia
 categoria: Gestão e Governança
-ultima_atualizacao: 2026-11-25
+ultima_atualizacao: 2026-12-03
 tags: [gestao-governanca, exploracao-ativa, sem-patch, ia]
 ---
 
 # CISO e Estratégia
+
+## 2026-12-03 — Relatório Salarial de CISOs 2026: porte da empresa pesa mais que IA na remuneração
+- **Tipo:** Mercado / Carreira (SecurityWeek)
+- **Resumo:** O *2026 CISO Salary Report* aponta que o tamanho da organização continua sendo o principal fator na remuneração de CISOs, superando o impacto direto da adoção de IA nos salários.
+- **Fontes:** SecurityWeek (03/12/2026)
+
+## 2026-12-03 — CISO Conversations: Pascal Andrei explica por que a Airbus tem um CSO e não um CISO
+- **Tipo:** Liderança e Governança (Airbus)
+- **Resumo:** Em entrevista à SecurityWeek, **Pascal Andrei** (SVP e CSO da Airbus) explica que o setor aeroespacial exige unificar cibersegurança, segurança física, gestão de crises e continuidade de negócios sob um **CSO**, pois falhas digitais em aeronaves, satélites e sistemas de defesa têm impacto físico imediato.
+- **Fontes:** SecurityWeek (03/12/2026)
 
 ## 2026-11-25 — GitGuardian: mais de 64% dos segredos vazados em 2022 continuavam válidos em 2026
 - **Tipo:** Relatório / Gestão de Credenciais (*State of Secrets Sprawl 2026*)

@@ -1,11 +1,23 @@
 ---
 tecnologia: Apps Android
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-11-30
+ultima_atualizacao: 2026-12-03
 tags: [endpoints-mobile, rce, ia]
 ---
 
 # Apps Android
+
+## 2026-12-03 — Android 17 QPR2 (dezembro/2026) corrige 85 falhas, incluindo 2 RCEs zero-click
+- **CVE / Severidade:** CVE-2026-59024 (CVSS 9.8 — decodificador MPEG-2), CVE-2026-59039 (Alta — IMS), CVE-2026-49928 e CVE-2026-45530 (Crítica local)
+- **Status:** Patch disponível (sem indícios de exploração ativa)
+- **Resumo:** O boletim de segurança do Android de dezembro/2026 corrigiu 85 vulnerabilidades no **Android 17 QPR2**, destacando duas falhas de RCE *zero-click* (sem interação do usuário) no decodificador de vídeo MPEG-2 e na pilha IMS de operadoras.
+- **Afetados / Correção:** Aplicar o nível de patch de segurança **2026-12-01** ou posterior.
+- **Fontes:** The Hacker News (03/12/2026), SecurityWeek (03/12/2026)
+
+## 2026-12-02 — WhatsApp e Telegram alertam usuários para atualizar iPhones antigos contra malware via web
+- **Tipo:** Alerta de Segurança Mobile (iOS / WhatsApp / Telegram)
+- **Resumo:** **WhatsApp** e **Telegram** passaram a exibir alertas urgentes para que usuários com **iPhones antigos** atualizem o iOS imediatamente, após a descoberta de ataques com malware baseado em sites mirando versões desatualizadas do sistema operacional da Apple.
+- **Fontes:** The Hacker News (02/12/2026), SecurityWeek (03/12/2026)
 
 ## 2026-11-30 — Malware Android Godfather Tech mira 182 bancos e usa IA para priorizar vítimas com maior saldo
 - **Tipo:** Malware Mobile / Trojan Bancário (Godfather Tech)

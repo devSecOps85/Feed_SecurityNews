@@ -1,11 +1,26 @@
 ---
 tecnologia: Ransomware
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-11-19
+ultima_atualizacao: 2026-12-03
 tags: [ameacas-incidentes, ransomware, vazamento]
 ---
 
 # Ransomware
+
+## 2026-12-03 — Foxconn confirma invasão de servidores em tentativa de extorsão de US$ 15 milhões (WhiteArmor)
+- **Tipo:** Extorsão de Dados / Incidente (Foxconn / WhiteArmor)
+- **Resumo:** A **Foxconn** confirmou que servidores foram comprometidos após o grupo **WhiteArmor** exigir **US$ 15 milhões** em Bitcoin (prazo até 19/12), alegando ter roubado ~55 GB (>30 mil arquivos, incluindo >205 mil registros de candidatos, crachás e fornecedores). A empresa afirmou que não houve criptografia de sistemas nem impacto operacional ou financeiro relevante.
+- **Fontes:** SecurityWeek (03/12/2026), BleepingComputer
+
+## 2026-12-03 — Accenture responde a alegação de roubo de 35 GB pelo grupo INC Ransom
+- **Tipo:** Ransomware / Extorsão de Dados (INC Ransom)
+- **Resumo:** O grupo **INC Ransom** listou a **Accenture** em 02/12 alegando ter exfiltrado **35 GB** de dados internos e de clientes. A Accenture afirmou que a investigação preliminar não aponta impacto amplo em sistemas centrais ou clientes, indicando restrição a um ambiente isolado de entrega de serviços.
+- **Fontes:** SecurityWeek (03/12/2026)
+
+## 2026-12-03 — Ataque reivindicado pelo Payouts King contra Proliance Surgeons expõe 1,69 milhão de pessoas
+- **Tipo:** Ransomware / Violação de Dados (Payouts King)
+- **Resumo:** A rede cirúrgica **Proliance Surgeons** notificou que invasores acessaram sua rede entre julho e setembro de 2026, expondo dados clínicos, demográficos e SSNs de **1.689.801 pessoas**. O grupo **Payouts King** (ligado a ex-afiliados do BlackBasta) reivindicou o roubo de >6 TB de dados.
+- **Fontes:** SecurityWeek (03/12/2026)
 
 ## 2026-11-19 — Ataque reivindicado pelo grupo Worldleaks contra a Access Dental Management expõe 341 mil pessoas
 - **Tipo:** Ransomware / Extorsão de Dados (Worldleaks)

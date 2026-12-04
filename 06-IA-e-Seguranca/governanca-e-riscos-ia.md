@@ -1,11 +1,16 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-01
+ultima_atualizacao: 2026-12-03
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA
+
+## 2026-12-03 — NSA e gigantes de tecnologia pedem aceleração imediata para criptografia pós-quântica após descobertas de IA
+- **Tipo:** Governança / Criptografia Pós-Quântica (NSA / CISA / Big Techs)
+- **Resumo:** A **NSA** (junto a CISA, ONCD e oito gigantes de tecnologia — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle) pediu que operadores de sistemas críticos acelerem imediatamente a migração para **criptografia pós-quântica (PQC / CNSA 2.0)** após empresas de IA divulgarem avanços criptoanalíticos descobertos por modelos de fronteira. Embora não haja risco imediato de quebra em produção hoje, o alerta reforça o perigo de *"harvest now, decrypt later"* e a necessidade de *crypto-agility*.
+- **Fontes:** The Hacker News (03/12/2026), SecurityWeek (03/12/2026), NSA
 
 ## 2026-12-01 — Modelos Claude da Anthropic descobrem algoritmo quântico teórico contra ML-KEM e ML-DSA
 - **Tipo:** Pesquisa / Criptografia Pós-Quântica (Anthropic / CIRG)

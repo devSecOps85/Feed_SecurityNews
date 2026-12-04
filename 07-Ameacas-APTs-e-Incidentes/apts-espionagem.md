@@ -1,11 +1,16 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-01
+ultima_atualizacao: 2026-12-03
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-03 — Histórico público do GitHub expõe dois anos de ordens de espionagem chinesa (Bronze Sandcastle)
+- **Tipo:** APT / Espionagem Cibernética (Bronze Sandcastle / Operation ShadowCloud)
+- **Resumo:** A **Apiiro** analisou o histórico de commits de dois repositórios públicos do GitHub usados pelo backdoor **GitDoor** (campanha *Operation ShadowCloud* / *Bronze Sandcastle*), decodificando **mais de 80 mil comandos** emitidos ao longo de dois anos contra organizações em 23 países na Ásia e África. Embora os atacantes apagassem os comandos horas depois, o histórico do Git preservou todas as ordens.
+- **Fontes:** SecurityWeek (03/12/2026), Apiiro
 
 ## 2026-12-01 — Governo do Canadá sofre invasão em sistema de licenças militares (NEXCOL) com suspeita de IA
 - **Tipo:** Incidente / Espionagem Cibernética (Governo do Canadá)

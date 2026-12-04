@@ -12,6 +12,10 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-03 | **vBulletin** (`CVE-2026-137330`, CVSS 9.8) | PoC pública de RCE sem autenticação via desserialização PHP; atualizar para `6.2.2/6.2.3/6.2.4 PL1+`. | [vbulletin.md](./05-Plataformas-e-Cloud/vbulletin.md) |
+| 2026-12-03 | **HPE Central On-Premises** (`CVE-2026-137285`/`86`, CVSS 10.0) | Credenciais *hardcoded* permitem SSH/controle total sem autenticação; atualizar para `2.5.8.13+`. | [hpe.md](./01-Redes-e-Infraestrutura/hpe.md) |
+| 2026-12-03 | **JetBrains TeamCity** (`CVE-2026-136858`, CVSS 9.1) | Bypass de autenticação permite sequestrar agentes de build; atualizar para `2026.1.7` / `2026.2.3` / `2026.3+`. | [jetbrains.md](./05-Plataformas-e-Cloud/jetbrains.md) |
+| 2026-12-03 | **Django4Shell** (`CVE-2026-124827`, CVSS ~8.8) | Escrita arbitrária de arquivos e RCE no GeoDjango `RasterField`; atualizar para `6.1.4` / `6.0.11` / `5.2.20`. | [python-supply-chain.md](./02-Linguagens-e-Runtimes/python-supply-chain.md) |
 | 2026-12-01 | **WordPress WP Rocket** (`CVE-2026-125812`, CVSS 9.8) | Exploração ativa em massa de RCE sem autenticação; atualizar para `3.24.2+`. | [wordpress.md](./05-Plataformas-e-Cloud/wordpress.md) |
 | 2026-12-01 | **TYPO3 CMS** (`CVE-2026-125160`) | Falha no `ext:form` sob exploração ativa e incluída no **CISA KEV**. | [typo3.md](./05-Plataformas-e-Cloud/typo3.md) |
 | 2026-12-01 | **Linux Kernel** (`CVE-2026-98232` *USB2Shell*, CVSS 8.4) | Dispositivos USB maliciosos executam comandos como `root` sem login em kernels `>= 6.5`; atualizar kernel ou bloquear `usb-storage`/`uas`. | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
@@ -25,6 +29,10 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-03 | **vBulletin** (`CVE-2026-137330`, CVSS 9.8) | PoC pública de RCE sem autenticação via desserialização PHP; atualizar para `6.2.2/6.2.3/6.2.4 PL1+`. | [vbulletin.md](./05-Plataformas-e-Cloud/vbulletin.md) |
+| 2026-12-03 | **HPE Central On-Premises** (`CVE-2026-137285`/`86`, CVSS 10.0) | Credenciais *hardcoded* permitem SSH/controle total sem autenticação; atualizar para `2.5.8.13+`. | [hpe.md](./01-Redes-e-Infraestrutura/hpe.md) |
+| 2026-12-03 | **JetBrains TeamCity** (`CVE-2026-136858`, CVSS 9.1) | Bypass de autenticação permite sequestrar agentes de build; atualizar para `2026.1.7` / `2026.2.3` / `2026.3+`. | [jetbrains.md](./05-Plataformas-e-Cloud/jetbrains.md) |
+| 2026-12-03 | **Django4Shell** (`CVE-2026-124827`, CVSS ~8.8) | Escrita arbitrária de arquivos e RCE no GeoDjango `RasterField`; atualizar para `6.1.4` / `6.0.11` / `5.2.20`. | [python-supply-chain.md](./02-Linguagens-e-Runtimes/python-supply-chain.md) |
 | 2026-12-01 | **WordPress WP Rocket** (`CVE-2026-125812`, CVSS 9.8) | Exploração ativa em massa de RCE sem autenticação; atualizar para `3.24.2+`. | [wordpress.md](./05-Plataformas-e-Cloud/wordpress.md) |
 | 2026-12-01 | **TYPO3 CMS** (`CVE-2026-125160`) | Falha no `ext:form` sob exploração ativa e incluída no **CISA KEV**. | [typo3.md](./05-Plataformas-e-Cloud/typo3.md) |
 | 2026-12-01 | **Linux Kernel** (`CVE-2026-98232` *USB2Shell*, CVSS 8.4) | Dispositivos USB maliciosos executam comandos como `root` sem login em kernels `>= 6.5`; atualizar kernel ou bloquear `usb-storage`/`uas`. | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
@@ -48,6 +56,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Firewalls (`firewalls.md`)](./01-Redes-e-Infraestrutura/firewalls.md)
 - [GL.iNet (`gl-inet.md`)](./01-Redes-e-Infraestrutura/gl-inet.md)
 - [Hardware e TPM (`hardware-tpm.md`)](./01-Redes-e-Infraestrutura/hardware-tpm.md)
+- [HPE Networking Central (`hpe.md`)](./01-Redes-e-Infraestrutura/hpe.md)
 - [ICS e OT (`ics-ot.md`)](./01-Redes-e-Infraestrutura/ics-ot.md)
 - [Juniper Networks (`juniper.md`)](./01-Redes-e-Infraestrutura/juniper.md)
 - [Linux Kernel (`linux-kernel.md`)](./01-Redes-e-Infraestrutura/linux-kernel.md)
@@ -83,7 +92,9 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Cacti (`cacti.md`)](./05-Plataformas-e-Cloud/cacti.md)
 - [ConnectWise ScreenConnect (`screenconnect.md`)](./05-Plataformas-e-Cloud/screenconnect.md)
 - [Drupal (`drupal.md`)](./05-Plataformas-e-Cloud/drupal.md)
+- [Docker Sandboxes (`docker.md`)](./05-Plataformas-e-Cloud/docker.md)
 - [GeoServer (`geoserver.md`)](./05-Plataformas-e-Cloud/geoserver.md)
+- [JetBrains TeamCity (`jetbrains.md`)](./05-Plataformas-e-Cloud/jetbrains.md)
 - [Linux KVM (`linux-kvm.md`)](./05-Plataformas-e-Cloud/linux-kvm.md)
 - [Microsoft Cloud e Segurança (`microsoft-cloud.md`)](./05-Plataformas-e-Cloud/microsoft-cloud.md)
 - [Mitel MiCollab (`mitel.md`)](./05-Plataformas-e-Cloud/mitel.md)
@@ -94,6 +105,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Vates Xen Orchestra (`vates-xen-orchestra.md`)](./05-Plataformas-e-Cloud/vates-xen-orchestra.md)
 - [WordPress — WP Rocket (`wordpress.md`)](./05-Plataformas-e-Cloud/wordpress.md)
 - [TYPO3 CMS (`typo3.md`)](./05-Plataformas-e-Cloud/typo3.md)
+- [vBulletin (`vbulletin.md`)](./05-Plataformas-e-Cloud/vbulletin.md)
 - [VMware (vCenter / ESX) (`vmware.md`)](./05-Plataformas-e-Cloud/vmware.md)
 - [WHMCS (`whmcs.md`)](./05-Plataformas-e-Cloud/whmcs.md)
 

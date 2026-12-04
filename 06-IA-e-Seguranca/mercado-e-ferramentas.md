@@ -1,11 +1,26 @@
 ---
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
-ultima_atualizacao: 2026-11-30
+ultima_atualizacao: 2026-12-03
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Mercado e Ferramentas de IA e Segurança
+
+## 2026-12-03 — Aikido Security capta US$ 370 milhões e atinge valuation de US$ 4 bilhões
+- **Tipo:** Mercado / Investimento (Série C)
+- **Resumo:** A startup belga **Aikido Security** levantou **US$ 370 milhões** em rodada Série C liderada pela PSG Equity (com ADIA, TVG, Headline e Macquarie), alcançando *valuation* de **US$ 4 bilhões** — tornando-se a empresa privada de cibersegurança mais valiosa da Europa — para escalar defesa autônoma e remediação automatizada de código diante de exploits gerados por IA.
+- **Fontes:** SecurityWeek (03/12/2026)
+
+## 2026-12-03 — Mint Security capta US$ 35 milhões para proteger agentes de IA corporativos
+- **Tipo:** Mercado / Investimento (Seed + Série A)
+- **Resumo:** A startup israelense **Mint Security** saiu do modo *stealth* com **US$ 35 milhões** (incluindo Série A de US$ 27M liderada por Accel, Dell Technologies Capital e Picture Capital) para descobrir, monitorar e conter riscos de *shadow AI* e agentes autônomos em nuvem, SaaS e endpoints.
+- **Fontes:** SecurityWeek (03/12/2026)
+
+## 2026-12-03 — Rival Security lança plataforma de agentes SecOps com US$ 10 milhões e cobrança por resultado
+- **Tipo:** Mercado / Investimento (Seed)
+- **Resumo:** Fundada por ex-integrantes de unidades cibernéticas de elite de Israel, a **Rival Security** captou **US$ 10 milhões** (liderados pela CRV) para sua plataforma de agentes SecOps (*Conductor*, com >100 templates) adotando modelo de cobrança *pay-for-results* (o cliente só paga quando o agente conclui a tarefa com alta confiança).
+- **Fontes:** SecurityWeek (03/12/2026)
 
 ## 2026-11-30 — ThreatBook encerra versão open-source do CyberStrikeAI após abuso em ataques automatizados
 - **Tipo:** Mercado / Ferramentas de IA Ofensiva (ThreatBook / CyberStrikeAI)
