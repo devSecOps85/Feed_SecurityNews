@@ -12,6 +12,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-05 | **OpenEMR** (`CVE-2026-24849`, CVSS 9.9 + 4 CVEs) | Exploração ativa automatizada para roubo de credenciais e backdoors; atualizar para `8.5.0+`. | [openemr.md](./05-Plataformas-e-Cloud/openemr.md) |
 | 2026-12-03 | **vBulletin** (`CVE-2026-137330`, CVSS 9.8) | PoC pública de RCE sem autenticação via desserialização PHP; atualizar para `6.2.2/6.2.3/6.2.4 PL1+`. | [vbulletin.md](./05-Plataformas-e-Cloud/vbulletin.md) |
 | 2026-12-03 | **HPE Central On-Premises** (`CVE-2026-137285`/`86`, CVSS 10.0) | Credenciais *hardcoded* permitem SSH/controle total sem autenticação; atualizar para `2.5.8.13+`. | [hpe.md](./01-Redes-e-Infraestrutura/hpe.md) |
 | 2026-12-04 | **Acronis Backup Plugin** (`CVE-2026-87887`) | Zero-day no plugin cPanel/WHM e Plesk sob exploração ativa e no **CISA KEV**. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
@@ -33,6 +34,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-05 | **OpenEMR** (`CVE-2026-24849`, CVSS 9.9 + 4 CVEs) | Exploração ativa automatizada para roubo de credenciais e backdoors; atualizar para `8.5.0+`. | [openemr.md](./05-Plataformas-e-Cloud/openemr.md) |
 | 2026-12-03 | **vBulletin** (`CVE-2026-137330`, CVSS 9.8) | PoC pública de RCE sem autenticação via desserialização PHP; atualizar para `6.2.2/6.2.3/6.2.4 PL1+`. | [vbulletin.md](./05-Plataformas-e-Cloud/vbulletin.md) |
 | 2026-12-03 | **HPE Central On-Premises** (`CVE-2026-137285`/`86`, CVSS 10.0) | Credenciais *hardcoded* permitem SSH/controle total sem autenticação; atualizar para `2.5.8.13+`. | [hpe.md](./01-Redes-e-Infraestrutura/hpe.md) |
 | 2026-12-04 | **Acronis Backup Plugin** (`CVE-2026-87887`) | Zero-day no plugin cPanel/WHM e Plesk sob exploração ativa e no **CISA KEV**. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
@@ -107,6 +109,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Microsoft Cloud e Segurança (`microsoft-cloud.md`)](./05-Plataformas-e-Cloud/microsoft-cloud.md)
 - [Mitel MiCollab (`mitel.md`)](./05-Plataformas-e-Cloud/mitel.md)
 - [N-able (`n-able.md`)](./05-Plataformas-e-Cloud/n-able.md)
+- [OpenEMR (`openemr.md`)](./05-Plataformas-e-Cloud/openemr.md)
 - [RabbitMQ (`rabbitmq.md`)](./05-Plataformas-e-Cloud/rabbitmq.md)
 - [SAP NetWeaver (`sap.md`)](./05-Plataformas-e-Cloud/sap.md)
 - [Splunk (`splunk.md`)](./05-Plataformas-e-Cloud/splunk.md)

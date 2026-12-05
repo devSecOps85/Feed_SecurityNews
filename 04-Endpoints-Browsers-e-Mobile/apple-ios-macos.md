@@ -1,11 +1,16 @@
 ---
 tecnologia: Apple (iOS / iPadOS / macOS)
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-11-17
+ultima_atualizacao: 2026-12-05
 tags: [endpoints-mobile, ia]
 ---
 
 # Apple (iOS / iPadOS / macOS)
+
+## 2026-12-05 — Spyware comercial UltraMob (Robco) ficou 6 meses sem detecção na App Store do iPhone
+- **Tipo:** Spyware Mobile / Abuso de Loja Oficial (iOS / UltraMob)
+- **Resumo:** O grupo italiano de direitos digitais *Osservatorio Nessuno* revelou que a fornecedora de spyware **Robco SpA** conseguiu manter o aplicativo **"MySupport"** na **App Store** por cerca de seis meses (desde abril de 2026, <5.000 downloads) disfarçado de ferramenta de diagnóstico de rede. Ativado por códigos e *Apple Shortcuts*, o **UltraMob** gravava áudio, rastreava localização, coletava fotos/contatos e acessava bancos locais do WhatsApp via falha `bad_query`; a Apple removeu o app em outubro após notificação.
+- **Fontes:** The Hacker News (05/12/2026), Osservatorio Nessuno
 
 ## 2026-11-17 — Apple restringe permissões de apps no macOS diante de riscos de agentes de IA
 - **Tipo:** Segurança de Plataforma / Privacidade (macOS 27.3 beta)

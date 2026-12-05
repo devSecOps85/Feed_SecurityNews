@@ -1,11 +1,16 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-03
+ultima_atualizacao: 2026-12-05
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-05 — Atacantes miram Rússia e Belarus com backdoor EAGERBEE e plugin espião HiveMind de 52 comandos
+- **Tipo:** APT / Espionagem Cibernética (EAGERBEE / HiveMind)
+- **Resumo:** A **Kaspersky** detalhou o uso do backdoor **EAGERBEE** (operado por atores de língua chinesa como *CoughingDown*) contra órgãos governamentais, instituições científicas e empresas na **Rússia e Belarus** desde 2022. Desde julho de 2024, os invasores implantam o plugin modular **HiveMind** totalmente em memória dentro do `svchost.exe`, oferecendo **52 comandos** para exfiltração lenta, proxy SOCKS, captura de certificados Windows e execução de shell.
+- **Fontes:** The Hacker News (05/12/2026), Kaspersky / Securelist, The Record
 
 ## 2026-12-03 — Histórico público do GitHub expõe dois anos de ordens de espionagem chinesa (Bronze Sandcastle)
 - **Tipo:** APT / Espionagem Cibernética (Bronze Sandcastle / Operation ShadowCloud)
