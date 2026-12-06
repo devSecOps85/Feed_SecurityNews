@@ -2,6 +2,8 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
+> Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas dos termos e siglas usados nas notas.
+
 ---
 
 ## Atenção Imediata
