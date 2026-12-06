@@ -1,0 +1,72 @@
+---
+tecnologia: Registro Histórico de CVEs
+categoria: Base de Conhecimento
+ultima_atualizacao: 2026-12-06
+tags: [cves, historico, referencia]
+---
+
+# Registro Histórico de CVEs
+
+Índice cronológico consolidado de todas as CVEs registradas neste repositório.
+
+| Data | CVE(s) | Tecnologia | Status | Nota |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-05 | `CVE-2026-24849, CVE-2026-124469, CVE-2026-124490, CVE-2026-124450, CVE-2026-32238` | OpenEMR | ** Exploração ativa / Patch disponível | [openemr.md](./05-Plataformas-e-Cloud/openemr.md) |
+| 2026-12-04 | `CVE-2026-127148` | ICS e OT | ** Pesquisa pública (Limes Security) / Atualizações por fabricante | [ics-ot.md](./01-Redes-e-Infraestrutura/ics-ot.md) |
+| 2026-12-04 | `CVE-2026-139281` | Linux Kernel | ** Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
+| 2026-12-04 | `CVE-2026-87887` | Acronis e Veeam (Backup) | ** Exploração ativa / CISA KEV / Patch disponível | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
+| 2026-12-04 | `CVE-2026-58072, CVE-2026-58073` | Acronis e Veeam (Backup) | ** Exploração ativa / Patch disponível (agosto/2026) | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
+| 2026-12-04 | `CVE-2026-137843` | Zimbra Collaboration Suite | ** Detalhes públicos (Rapid7) / Sem patch oficial | [zimbra.md](./05-Plataformas-e-Cloud/zimbra.md) |
+| 2026-12-03 | `CVE-2026-137285, CVE-2026-137286, CVE-2026-137287, CVE-2026-137288, CVE-2026-137289, CVE-2026-137290` | HPE Networking Central On-Premises | ** Patch disponível (sem indícios de exploração ativa) | [hpe.md](./01-Redes-e-Infraestrutura/hpe.md) |
+| 2026-12-03 | `CVE-2026-124827` | Python / Supply Chain (PyPI) | ** Patch disponível | [python-supply-chain.md](./02-Linguagens-e-Runtimes/python-supply-chain.md) |
+| 2026-12-03 | `CVE-2026-59024, CVE-2026-59039, CVE-2026-49928, CVE-2026-45530` | Apps Android | ** Patch disponível (sem indícios de exploração ativa) | [android-apps.md](./04-Endpoints-Browsers-e-Mobile/android-apps.md) |
+| 2026-12-03 | `CVE-2026-141751, CVE-2026-141729, CVE-2026-141857` | Google Chrome | ** Patch disponível (sem indícios de exploração ativa) | [chrome.md](./04-Endpoints-Browsers-e-Mobile/chrome.md) |
+| 2026-12-03 | `CVE-2026-136858` | JetBrains TeamCity | ** Exploração ativa (iniciada 1 dia após divulgação) / Patch disponível | [jetbrains.md](./05-Plataformas-e-Cloud/jetbrains.md) |
+| 2026-12-03 | `CVE-2026-137330` | vBulletin | ** PoC pública / Patch disponível | [vbulletin.md](./05-Plataformas-e-Cloud/vbulletin.md) |
+| 2026-12-02 | `CVE-2026-97631` | Hardware e TPM | ** Patch no código-fonte TianoCore (aguardando distribuição pelos fabricantes) | [hardware-tpm.md](./01-Redes-e-Infraestrutura/hardware-tpm.md) |
+| 2026-12-02 | `CVE-2026-136998` | Docker Sandboxes | ** Patch disponível | [docker.md](./05-Plataformas-e-Cloud/docker.md) |
+| 2026-12-01 | `CVE-2026-98232` | Linux Kernel | ** PoC pública / Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
+| 2026-12-01 | `CVE-2026-125160` | TYPO3 CMS | ** Exploração ativa / CISA KEV / Patch disponível | [typo3.md](./05-Plataformas-e-Cloud/typo3.md) |
+| 2026-12-01 | `CVE-2026-125812` | WordPress (WP Rocket) | ** Exploração ativa em massa / Patch disponível | [wordpress.md](./05-Plataformas-e-Cloud/wordpress.md) |
+| 2026-12-01 | `CVE-2025-55182` | Cibercrime e Extorsão | - | [cibercrime-e-extorsao.md](./07-Ameacas-APTs-e-Incidentes/cibercrime-e-extorsao.md) |
+| 2026-11-30 | `CVE-2026-124286` | Erlang / Elixir (BEAM e Hex.pm) | ** Patch disponível | [erlang-elixir.md](./02-Linguagens-e-Runtimes/erlang-elixir.md) |
+| 2026-11-26 | `CVE-2023-25914, CVE-2023-25915, CVE-2025-41450` | ICS e OT | ** Exploração ativa / CISA KEV (BOD 26-04) | [ics-ot.md](./01-Redes-e-Infraestrutura/ics-ot.md) |
+| 2026-11-26 | `CVE-2026-103406` | Juniper Networks | ** Exploração ativa / CISA KEV (BOD 26-04) / Patch disponível | [juniper.md](./01-Redes-e-Infraestrutura/juniper.md) |
+| 2026-11-26 | `CVE-2026-136716` | Drupal | ** Exploração ativa / Patch disponível | [drupal.md](./05-Plataformas-e-Cloud/drupal.md) |
+| 2026-11-26 | `CVE-2026-129243, CVE-2026-120705` | GeoServer | ** Exploração / Sondagem ativa / Patch disponível | [geoserver.md](./05-Plataformas-e-Cloud/geoserver.md) |
+| 2026-11-26 | `CVE-2026-133323, CVE-2026-133303, CVE-2026-133311, CVE-2026-133275, CVE-2026-133324` | Mitel MiCollab | ** Exploração ativa (incluindo ransomware) / CISA KEV (BOD 26-04) / Patch disponível | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
+| 2026-11-26 | `CVE-2026-133469` | Vates Xen Orchestra | ** Exploração ativa / CISA KEV (BOD 26-04) / Patch disponível | [vates-xen-orchestra.md](./05-Plataformas-e-Cloud/vates-xen-orchestra.md) |
+| 2026-11-25 | `CVE-2026-46300` | Firewalls | ** Exploração ativa / Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
+| 2026-11-25 | `CVE-2026-129514` | Erlang / Elixir (BEAM e Hex.pm) | ** Exploração ativa / Patch aplicado no serviço | [erlang-elixir.md](./02-Linguagens-e-Runtimes/erlang-elixir.md) |
+| 2026-11-25 | `CVE-2026-132165` | Drupal | ** Exploração ativa / CISA KEV (prazo 27/11/2026) / Patch disponível | [drupal.md](./05-Plataformas-e-Cloud/drupal.md) |
+| 2026-11-24 | `CVE-2026-134814` | JavaScript / Node.js | ** Patch disponível | [javascript-nodejs.md](./02-Linguagens-e-Runtimes/javascript-nodejs.md) |
+| 2026-11-24 | `CVE-2026-108398, CVE-2026-87268` | Windows | ** Patch disponível (outubro e setembro de 2026) | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
+| 2026-11-24 | `CVE-2026-123903, CVE-2026-123910, CVE-2026-123911, CVE-2026-123912` | VMware vCenter | ** Patch disponível | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
+| 2026-11-24 | `CVE-2026-82981, CVE-2026-82979, CVE-2026-93700` | WHMCS | ** Patch disponível | [whmcs.md](./05-Plataformas-e-Cloud/whmcs.md) |
+| 2026-11-23 | `CVE-2026-131914` | .NET / ASP.NET | ** Exploração ativa / CISA KEV / Sem patch (biblioteca descontinuada) | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
+| 2026-11-23 | `CVE-2026-125396` | Ghostscript | ** PoC pública / Patch disponível | [ghostscript.md](./02-Linguagens-e-Runtimes/ghostscript.md) |
+| 2026-11-23 | `CVE-2026-134624` | N-able | ** Exploração ativa / CISA KEV / Patch disponível | [n-able.md](./05-Plataformas-e-Cloud/n-able.md) |
+| 2026-11-21 | `CVE-2026-129975` | GnuPG / GPGME | ** Patch disponível (sem indícios de exploração ativa) | [gnupg-gpgme.md](./02-Linguagens-e-Runtimes/gnupg-gpgme.md) |
+| 2026-11-21 | `CVE-2025-42884` | SAP NetWeaver | ** Exploração ativa / CISA KEV (BOD 26-04 — prazo 23/11/2026) | [sap.md](./05-Plataformas-e-Cloud/sap.md) |
+| 2026-11-21 | `CVE-2026-133968` | APTs e Espionagem | ** Exploração ativa (zero-day) / Correção mesclada no repositório (sem pacote formal lançado) | [apts-espionagem.md](./07-Ameacas-APTs-e-Incidentes/apts-espionagem.md) |
+| 2026-11-20 | `CVE-2026-126714` | PHP | ** Patch disponível (detalhes técnicos públicos) | [php.md](./02-Linguagens-e-Runtimes/php.md) |
+| 2026-11-20 | `CVE-2026-23871` | Apps Android | ** Exploração em campanha de golpes / Patch disponível | [android-apps.md](./04-Endpoints-Browsers-e-Mobile/android-apps.md) |
+| 2026-11-20 | `CVE-2026-99312` | Linux KVM | ** PoC / Demonstração pública / Patch disponível | [linux-kvm.md](./05-Plataformas-e-Cloud/linux-kvm.md) |
+| 2026-11-20 | `CVE-2026-123890` | VMware vCenter | ** Exploração ativa (zero-day desde set/2026) / CISA KEV (BOD 26-04 — prazo 23/11/2026) / Patch disponível | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
+| 2026-11-19 | `CVE-2026-76466` | Cisco | ** Exploração ativa / CISA KEV (BOD 26-04 — prazo 23/11/2026) / PoC no GitHub | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
+| 2026-11-19 | `CVE-2026-109618, CVE-2026-109619` | Firewalls | ** Exploração ativa confirmada | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
+| 2026-11-19 | `CVE-2026-124010, CVE-2026-124014` | ICS e OT | ** Sondagem/Exploração ativa / Sem patch (End-of-Support) | [ics-ot.md](./01-Redes-e-Infraestrutura/ics-ot.md) |
+| 2026-11-19 | `CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425` | NGINX e F5 | ** Patch disponível / Provas de conceito (PoCs) públicas | [nginx-f5.md](./01-Redes-e-Infraestrutura/nginx-f5.md) |
+| 2026-11-19 | `CVE-2026-115731, CVE-2026-115732` | Perforce Puppet | ** Exploração ativa / Adicionada ao catálogo KEV da CISA | [puppet.md](./01-Redes-e-Infraestrutura/puppet.md) |
+| 2026-11-19 | `CVE-2026-114938` | Java / OpenJDK | ** Exploração ativa / Varreduras em andamento / Alerta de patch imediato da CISA | [java-openjdk.md](./02-Linguagens-e-Runtimes/java-openjdk.md) |
+| 2026-11-19 | `CVE-2026-115560, CVE-2026-129289` | PHP | ** Patch disponível | [php.md](./02-Linguagens-e-Runtimes/php.md) |
+| 2026-11-19 | `CVE-2026-132825` | Ruby | ** Patch disponível / 5 falhas com PoC de RCE | [ruby.md](./02-Linguagens-e-Runtimes/ruby.md) |
+| 2026-11-19 | `CVE-2026-101786` | MySQL | ** Patch disponível / Sem exploração ativa conhecida | [mysql.md](./03-Bancos-de-Dados/mysql.md) |
+| 2026-11-19 | `CVE-2026-114938` | Oracle | ** Patch disponível | [oracle.md](./03-Bancos-de-Dados/oracle.md) |
+| 2026-11-19 | `CVE-2026-116331` | PostgreSQL | ** Patch disponível / Sem exploração ativa conhecida | [postgresql.md](./03-Bancos-de-Dados/postgresql.md) |
+| 2026-11-19 | `CVE-2026-129448, CVE-2026-82384, CVE-2026-90436` | Apache e Atlassian | ** Exploração ativa confirmada / CISA KEV (`CVE-2026-129448`, BOD 26-04 — prazo 23/11/2026) | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
+| 2026-11-19 | `CVE-2026-84869, CVE-2026-127603` | ConnectWise ScreenConnect | ** Exploração ativa / Patch disponível | [screenconnect.md](./05-Plataformas-e-Cloud/screenconnect.md) |
+| 2026-11-19 | `CVE-2026-76536, CVE-2026-76535, CVE-2026-131202, CVE-2026-131253, CVE-2026-131287` | Splunk | ** Patch disponível | [splunk.md](./05-Plataformas-e-Cloud/splunk.md) |
+| 2026-11-17 | `CVE-2026-65339` | Apple (iOS / iPadOS / macOS) | ** Patch disponível (sem indícios de exploração ativa) | [apple-ios-macos.md](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md) |
+| 2026-11-16 | `CVE-2026-114713` | UnrealIRCd | ** Exploração ativa / CISA KEV / Patch disponível | [unrealircd.md](./01-Redes-e-Infraestrutura/unrealircd.md) |
+| 2026-11-16 | `CVE-2021-44228` | APTs e Espionagem | - | [apts-espionagem.md](./07-Ameacas-APTs-e-Incidentes/apts-espionagem.md) |
