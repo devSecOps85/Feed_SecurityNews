@@ -1,11 +1,18 @@
 ---
 tecnologia: Apache e Atlassian
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-11-19
-tags: [plataformas-cloud, cisa-kev, exploracao-ativa, rce]
+ultima_atualizacao: 2026-12-07
+tags: [plataformas-cloud, cisa-kev, exploracao-ativa, rce, zero-day, ia]
 ---
 
 # Apache e Atlassian
+
+## 2026-12-07 — Apache alerta para falha crítica no Apache Submarine (CVE-2026-129817) sem patch planejado
+- **CVE / Severidade:** CVE-2026-129817 (Crítica / CVSS 9.8)
+- **Status:** Sem patch planejado (projeto aposentado no Apache Attic)
+- **Resumo:** A Apache Software Foundation divulgou uma falha crítica de autenticação inadequada (CWE-287) na plataforma de machine learning **Apache Submarine** (todas as versões), permitindo que atacantes remotos sem autenticação burlem restrições de acesso à API e executem operações não autorizadas. Como o projeto foi aposentado em meados de 2024, não haverá correção oficial.
+- **Afetados / Correção:** Isolar imediatamente instâncias expostas na rede (restringir via VPN/segmentação), monitorar logs de API e migrar para alternativas mantidas (Kubeflow, MLflow, Ray ou KServe).
+- **Fontes:** The Hacker News (07/12/2026), Apache Software Foundation
 
 ## 2026-11-19 — Falhas críticas no Apache Roller e Apache Axis exploradas em ataques
 - **CVE / Severidade:** CVE-2026-129448 (Crítica / CVSS 9.8 — Apache Roller), CVE-2026-82384 (Roller 6.1.5) e CVE-2026-90436 (Apache Axis)

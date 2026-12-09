@@ -1,11 +1,26 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-04
+ultima_atualizacao: 2026-12-07
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA
+
+## 2026-12-07 — OpenAI e Anthropic confirmam falhas criptográficas descobertas por modelos de IA
+- **Tipo:** Pesquisa / Criptografia e IA (OpenAI / Anthropic)
+- **Resumo:** Em comunicado conjunto, **OpenAI** e **Anthropic** confirmaram que modelos de IA ainda não lançados descobriram independentemente fraquezas matemáticas em algoritmos criptográficos atuais da internet — motivando o alerta recente da NSA. As empresas não divulgaram detalhes técnicos para evitar exploração, restringiram acesso aos modelos e anteciparam sua própria migração para **criptografia pós-quântica (PQC)** para o primeiro semestre de **2027**.
+- **Fontes:** Anthropic (07/12/2026), The Hacker News (07/12/2026), SecurityWeek (07/12/2026)
+
+## 2026-12-07 — FBI alerta que hackers usam frameworks de IA autônoma contra governos e infraestrutura crítica
+- **Tipo:** Ameaças com IA / Alerta Governamental (FBI / CISA)
+- **Resumo:** O **FBI** alertou que cibercriminosos e atores avançados estão utilizando frameworks agênticos de **IA autônoma** (como variantes do **ARTEX**) para conduzir ataques em velocidade de máquina contra governos, forças policiais e infraestrutura crítica, reduzindo o tempo entre reconhecimento inicial e acesso privilegiado para **menos de 3 horas**. O órgão recomenda resposta automatizada a incidentes e tokens de acesso de curta duração.
+- **Fontes:** FBI / IC3 (07/12/2026), The Hacker News (07/12/2026)
+
+## 2026-12-07 — DOJ detalha como promotores avaliarão salvaguardas corporativas de IA
+- **Tipo:** Governança / Regulação de IA (DOJ)
+- **Resumo:** O Departamento de Justiça dos EUA (**DOJ**) publicou diretrizes explicando como promotores avaliarão a eficácia dos controles e salvaguardas de segurança em sistemas corporativos de IA durante investigações e processos de conformidade.
+- **Fontes:** SecurityWeek (07/12/2026)
 
 ## 2026-12-04 — Alibaba Cloud é flagrada injetando prompts em respostas da CLI contra agentes de IA
 - **Tipo:** Pesquisa / Prompt Injection Indireto (Alibaba Cloud)

@@ -1,11 +1,25 @@
 ---
 tecnologia: Microsoft Cloud e Segurança
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-11-24
-tags: [plataformas-cloud, exploracao-ativa]
+ultima_atualizacao: 2026-12-07
+tags: [plataformas-cloud, zero-day, exploracao-ativa, cisa-kev]
 ---
 
 # Microsoft Cloud e Segurança
+
+## 2026-12-07 — Zero-day no Microsoft Exchange Server (CVE-2026-145693) sob ataque ativo sem patch permanente
+- **CVE / Severidade:** CVE-2026-145693 (Crítica / CVSS 9.3)
+- **Status:** Zero-day sem patch permanente / Exploração ativa
+- **Resumo:** A Microsoft alertou que atacantes estão explorando ativamente uma falha zero-day de XSS/spoofing no **Outlook Web Access (OWA)** do **Exchange Server on-premises** (`Subscription Edition`). Um e-mail especialmente elaborado permite executar JavaScript arbitrário na sessão do usuário ao abrir a mensagem, possibilitando leitura e envio de e-mails como a vítima. O Exchange Online não é afetado.
+- **Afetados / Correção:** Aplicar imediatamente as mitigações temporárias via **Exchange Emergency Mitigation (EM) Service** ou **Exchange On-premises Mitigation Tool (EOMT)** (mesma proteção da `CVE-2026-42897`); servidores Exchange 2016/2019 sem suporte devem ser isolados.
+- **Fontes:** Microsoft Exchange Team (06/12/2026), The Hacker News (07/12/2026), SecurityWeek (07/12/2026)
+
+## 2026-12-07 — CISA inclui falha explorada no Azure API Management (CVE-2026-139934) no catálogo KEV
+- **CVE / Severidade:** CVE-2026-139934 (Crítica / CVSS 9.8)
+- **Status:** Exploração ativa / CISA KEV
+- **Resumo:** A CISA adicionou ao catálogo KEV a vulnerabilidade de autorização incorreta nos tiers **Classic** do **Azure API Management (APIM)**, explorada ativamente contra empresas de energia na Noruega para roubar segredos, chaves de assinatura, client secrets OIDC e tokens administrativos.
+- **Afetados / Correção:** Embora a Microsoft tenha corrigido o serviço em novembro, é obrigatório **rotacionar todos os segredos, tokens e chaves** potencialmente expostos e realizar triagem forense.
+- **Fontes:** CISA (07/12/2026), SecurityWeek (07/12/2026), BleepingComputer
 
 ## 2026-11-24 — Falha no Azure API Management Classic explorada para roubar segredos de empresas de energia na Noruega
 - **Status:** Exploração ativa / Mitigação aplicada pela Microsoft em 19/11/2026

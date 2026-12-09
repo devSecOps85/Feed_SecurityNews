@@ -1,11 +1,21 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-05
+ultima_atualizacao: 2026-12-07
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-07 — Primeiro-ministro da Polônia revela que NSO Group tinha acesso total aos dados coletados via Pegasus
+- **Tipo:** Espionagem Estatal / Spyware (NSO Group / Pegasus)
+- **Resumo:** O primeiro-ministro polonês **Donald Tusk** revelou que análises forenses da agência de segurança interna (ABW) comprovaram que a **NSO Group** tinha acesso completo aos dados privados coletados pelo governo anterior da Polônia (~600 alvos entre 2017 e 2022) por meio do spyware **Pegasus**, com tráfego roteado por servidores estrangeiros controlados pela fabricante — contradizendo alegações da empresa de que não possuía visibilidade sobre os dados dos clientes.
+- **Fontes:** The Hacker News (07/12/2026), The Record
+
+## 2026-12-07 — Grupo APT Patchwork ataca 123 organizações em campanhas de espionagem com backdoor BADNEWS
+- **Tipo:** APT / Espionagem Cibernética (Patchwork / Dropping Elephant)
+- **Resumo:** A **Group-IB** descobriu workspaces operacionais expostos do grupo APT **Patchwork** (nexo indiano), revelando ataques contra **123 organizações** no Paquistão (governo e telecom/ISPs), China (academia, aeroespacial e energia) e Sri Lanka (militar). As invasões usavam *spear-phishing* a partir de contas comprometidas com arquivos RAR protegidos por senha e `.LNK` maliciosos, implantando o backdoor **BADNEWS** via *DLL side-loading*.
+- **Fontes:** The Hacker News (07/12/2026), Group-IB
 
 ## 2026-12-05 — Atacantes miram Rússia e Belarus com backdoor EAGERBEE e plugin espião HiveMind de 52 comandos
 - **Tipo:** APT / Espionagem Cibernética (EAGERBEE / HiveMind)

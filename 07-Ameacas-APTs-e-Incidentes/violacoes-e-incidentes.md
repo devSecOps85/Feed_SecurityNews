@@ -1,11 +1,21 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-04
-tags: [ameacas-incidentes, supply-chain, ia, vazamento]
+ultima_atualizacao: 2026-12-07
+tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-07 — Gigante de energia dos EUA NRG Energy revela roubo de dados de clientes
+- **Tipo:** Vazamento de Dados / Incidente (NRG Energy)
+- **Resumo:** Em comunicado à SEC, a **NRG Energy** revelou que um terceiro não autorizado obteve dados corporativos, incluindo informações pessoais limitadas de clientes atuais e potenciais (nomes, endereços e datas de nascimento). O incidente ocorreu após o grupo de ransomware **LockBit** listar a subsidiária Direct Energy em seu site de vazamentos; usinas e dados financeiros não foram afetados.
+- **Fontes:** SecurityWeek (07/12/2026), BleepingComputer
+
+## 2026-12-07 — Mixpanel força reset em massa de credenciais após ataque cibernético
+- **Tipo:** Incidente / Supply Chain (Mixpanel)
+- **Resumo:** A plataforma de analytics **Mixpanel** sofreu um ataque a partir de 26/11/2026 explorando uma vulnerabilidade em software de terceiros *open-source* ligado ao endpoint de upload de mídia, contido em 01/12. Em resposta, a empresa desconectou todos os usuários, rotacionou credenciais internas e **revogou todos os segredos de API, contas de serviço e tokens OAuth** anteriores ao incidente.
+- **Fontes:** SecurityWeek (07/12/2026)
 
 ## 2026-12-04 — DoorDash confirma exposição de dados de usuários em ataque assistido por IA
 - **Tipo:** Incidente / Violação de Dados / Ameaças com IA (DoorDash)

@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-06
+ultima_atualizacao: 2026-12-07
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,10 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-07 | `CVE-2026-145693` | Microsoft Cloud e Exchange | Zero-day sem patch permanente / Exploração ativa | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
+| 2026-12-07 | `CVE-2026-139934` | Microsoft Cloud e Exchange | Exploração ativa / CISA KEV | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
+| 2026-12-07 | `CVE-2026-129817` | Apache e Atlassian | Sem patch planejado (projeto aposentado no Apache Attic) | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
+| 2026-12-07 | `CVE-2026-80325, CVE-2026-80326` | Ping Identity (PingIDM) | Exploração ativa / CISA KEV | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
 | 2026-12-05 | `CVE-2026-24849, CVE-2026-124469, CVE-2026-124490, CVE-2026-124450, CVE-2026-32238` | OpenEMR | ** Exploração ativa / Patch disponível | [openemr.md](./05-Plataformas-e-Cloud/openemr.md) |
 | 2026-12-04 | `CVE-2026-127148` | ICS e OT | ** Pesquisa pública (Limes Security) / Atualizações por fabricante | [ics-ot.md](./01-Redes-e-Infraestrutura/ics-ot.md) |
 | 2026-12-04 | `CVE-2026-139281` | Linux Kernel | ** Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |

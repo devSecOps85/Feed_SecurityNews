@@ -14,6 +14,8 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-07 | **Microsoft Exchange Server** (`CVE-2026-145693`, CVSS 9.3) | Zero-day de XSS/spoofing no OWA sob ataque ativo sem patch permanente; aplicar mitigação EM/EOMT. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
+| 2026-12-07 | **Apache Submarine** (`CVE-2026-129817`, CVSS 9.8) | Bypass de autenticação na API sem patch planejado (projeto aposentado); isolar rede e migrar. | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
 | 2026-12-04 | **Zimbra Collaboration Suite** (`CVE-2026-137843`) | Rota legada de delegação `loginAs` sem patch permite manter acesso ao e-mail mesmo após troca de senha. | [zimbra.md](./05-Plataformas-e-Cloud/zimbra.md) |
 | 2026-11-27 | **Cacti Core `1.2.31`** (`4HTTP2ROOT`) | Zero-day sem patch com PoC pública permite RCE em 4 requisições HTTP se *Guest Access* estiver ativo. | [cacti.md](./05-Plataformas-e-Cloud/cacti.md) |
 | 2026-11-23 | **ASP.NET `Idunno.AntiCsrf`** (`CVE-2026-131914`, CVSS 9.3) | RCE sem autenticação sob exploração ativa e no CISA KEV; biblioteca descontinuada — remover dependência. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
@@ -24,6 +26,8 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-07 | **PingIDM** (`CVE-2026-80325`, `CVE-2026-80326`, CVSS 9.3) | Execução de scripts e escalonamento de privilégios sob exploração ativa e no **CISA KEV**; atualizar e aplicar config obrigatória. | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
+| 2026-12-07 | **Azure API Management (Classic)** (`CVE-2026-139934`, CVSS 9.8) | Bypass de autorização incluído no **CISA KEV**; exige rotação de todos os segredos, chaves e tokens OIDC. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
 | 2026-12-05 | **OpenEMR** (`CVE-2026-24849`, CVSS 9.9 + 4 CVEs) | Exploração ativa automatizada para roubo de credenciais e backdoors; atualizar para `8.5.0+`. | [openemr.md](./05-Plataformas-e-Cloud/openemr.md) |
 | 2026-12-04 | **Acronis Backup Plugin** (`CVE-2026-87887`) | Zero-day no plugin cPanel/WHM e Plesk sob exploração ativa e no **CISA KEV**. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
 | 2026-12-04 | **Veeam VSPC** (`CVE-2026-58072`/`73`) | Encadeamento de bypass de autenticação e RCE sob exploração ativa em consoles de backup. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
