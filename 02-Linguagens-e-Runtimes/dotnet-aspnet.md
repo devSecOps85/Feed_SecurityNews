@@ -1,11 +1,18 @@
 ---
 tecnologia: .NET / ASP.NET
 categoria: Linguagens e Runtimes
-ultima_atualizacao: 2026-11-26
+ultima_atualizacao: 2026-12-09
 tags: [linguagens-runtimes, cisa-kev, exploracao-ativa, sem-patch, rce, supply-chain, apt]
 ---
 
 # .NET / ASP.NET
+
+## 2026-12-09 — Falha crítica NemesIIS no ASP.NET (CVE-2026-142748, CVSS 9.8) sofre exploração ativa horas após divulgação
+- **CVE / Severidade:** CVE-2026-142748 (Crítica / CVSS 9.8)
+- **Status:** Exploração ativa / PoC pública / Patch disponível
+- **Resumo:** Uma falha crítica de injeção de código no pipeline de compilação dinâmica do **ASP.NET clássico** (.NET Framework) em servidores **IIS** permite **RCE sem autenticação via uma única requisição HTTP**, mesmo sem aplicações customizadas instaladas (usando arquivos `.aspx` padrão). Menos de 24 horas após a divulgação, pesquisadores (Huntress, Trend Micro, Palo Alto) observaram varreduras e tentativas ativas de exploração disparando `vbc.exe` para reconhecimento.
+- **Afetados / Correção:** Afeta .NET Framework `3.5` e `4.6.2`–`4.8.1` no Windows/IIS. Aplicar imediatamente os patches de dezembro/2026, reiniciar o servidor e auditar execuções anômalas de `vbc.exe`.
+- **Fontes:** The Hacker News (09/12/2026), SecurityWeek (09/12/2026), Huntress
 
 ## 2026-11-26 — Campanha usa 13 pacotes NuGet maliciosos em testes falsos de emprego para infectar devs .NET
 - **Tipo:** Cadeia de Suprimentos / Malware (NuGet / Socket)

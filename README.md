@@ -26,6 +26,8 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-09 | **ASP.NET NemesIIS** (`CVE-2026-142748`, CVSS 9.8) | RCE sem autenticação em IIS via 1 requisição HTTP sob exploração ativa; aplicar patch dez/2026 do .NET. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
+| 2026-12-09 | **Ivanti Neurons for ITSM** (`CVE-2026-126124`, CVSS 10.0) | Desserialização insegura com RCE sem login sob ataque ativo; aplicar *Nov 2026 Security Patch*. | [ivanti.md](./05-Plataformas-e-Cloud/ivanti.md) |
 | 2026-12-07 | **PingIDM** (`CVE-2026-80325`, `CVE-2026-80326`, CVSS 9.3) | Execução de scripts e escalonamento de privilégios sob exploração ativa e no **CISA KEV**; atualizar e aplicar config obrigatória. | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
 | 2026-12-07 | **Azure API Management (Classic)** (`CVE-2026-139934`, CVSS 9.8) | Bypass de autorização incluído no **CISA KEV**; exige rotação de todos os segredos, chaves e tokens OIDC. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
 | 2026-12-05 | **OpenEMR** (`CVE-2026-24849`, CVSS 9.9 + 4 CVEs) | Exploração ativa automatizada para roubo de credenciais e backdoors; atualizar para `8.5.0+`. | [openemr.md](./05-Plataformas-e-Cloud/openemr.md) |

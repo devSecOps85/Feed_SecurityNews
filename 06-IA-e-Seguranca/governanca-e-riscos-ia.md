@@ -1,11 +1,16 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-07
+ultima_atualizacao: 2026-12-09
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA
+
+## 2026-12-09 — Anthropic proíbe uso do Claude AI para desenvolver novos ataques contra criptografia
+- **Tipo:** Governança / Política de Uso de IA (Anthropic)
+- **Resumo:** A **Anthropic** atualizou sua política de uso e implementou novas salvaguardas nos modelos **Claude** (incluindo Opus 5.5, Fable 5.2 e Mythos 5.2) proibindo seu uso para criar ou aprimorar métodos de quebra de algoritmos criptográficos padrão e pós-quânticos. A medida responde às recentes descobertas criptoanalíticas feitas por modelos de fronteira e não bloqueia práticas defensivas comuns.
+- **Fontes:** Anthropic (09/12/2026), The Hacker News (09/12/2026)
 
 ## 2026-12-07 — OpenAI e Anthropic confirmam falhas criptográficas descobertas por modelos de IA
 - **Tipo:** Pesquisa / Criptografia e IA (OpenAI / Anthropic)

@@ -1,11 +1,18 @@
 ---
 tecnologia: Firewalls
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-11-25
+ultima_atualizacao: 2026-12-09
 tags: [redes-infra, zero-day, exploracao-ativa, sem-patch, rce, ia]
 ---
 
 # Firewalls
+
+## 2026-12-09 — WatchGuard corrige falhas críticas em Fireware OS, Endpoint Security e System Manager
+- **CVE / Severidade:** CVE-2026-137823 (escalonamento de privilégios em driver), CVE-2026-103632 (*type confusion* em módulos SIP/H.323)
+- **Status:** Patch disponível
+- **Resumo:** A **WatchGuard** publicou atualizações de segurança para **Fireware OS**, **Endpoint Security** e **System Manager**, corrigindo falhas de escalonamento local de privilégios em drivers de kernel, vazamento de memória e negação de serviço em proxies SIP/H.323.
+- **Afetados / Correção:** Atualizar os appliances Firebox e clientes Endpoint Security para as versões corrigidas de dezembro/2026 no portal da WatchGuard.
+- **Fontes:** The Hacker News (09/12/2026), WatchGuard
 
 ## 2026-11-25 — Palo Alto Networks corrige falha Fragnesia encadeada com PHP2Shell para obter root em firewalls
 - **CVE / Severidade:** CVE-2026-46300 / PAN-SA-2026-0015 (Alta / Crítica em cadeia)

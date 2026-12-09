@@ -1,11 +1,16 @@
 ---
 tecnologia: Cibercrime e Extorsão
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-01
+ultima_atualizacao: 2026-12-09
 tags: [ameacas-incidentes, exploracao-ativa, rce, ia, vazamento]
 ---
 
 # Cibercrime e Extorsão
+
+## 2026-12-09 — Fortra revoga todas as licenças do Cobalt Strike após incidente de segurança assistido por IA
+- **Tipo:** Incidente / Cadeia de Suprimentos (Fortra / Cobalt Strike)
+- **Resumo:** Após detectar um ataque com componente assistido por IA em 30/11/2026 e retirar servidores de download do ar, a **Fortra** revogou **todas as chaves de licença existentes do Cobalt Strike** e lançou emergencialmente a versão **4.13.1**, que rejeita chaves antigas. A empresa afirmou não haver evidência de comprometimento dos pacotes ou dados de clientes, e iniciou a reemissão de novas licenças.
+- **Fontes:** SecurityWeek (09/12/2026), Help Net Security
 
 ## 2026-12-01 — Campanha React2Keys rouba mais de 50 mil credenciais explorando React2Shell (CVE-2025-55182)
 - **Tipo:** Campanha Ativa / Roubo de Credenciais (CloudSEK)

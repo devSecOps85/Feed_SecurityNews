@@ -1,11 +1,21 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-08
+ultima_atualizacao: 2026-12-09
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-09 — Vazamento de dados no Australia Post atinge 5,3 milhões de pessoas
+- **Tipo:** Vazamento de Dados / Incidente (Australia Post)
+- **Resumo:** O serviço postal estatal **Australia Post** revelou uma violação descoberta em 04/12 que expôs dados de **5 milhões de clientes** (nomes, endereços postais e e-mails) e **335 mil funcionários atuais e antigos** (incluindo telefones, datas de nascimento e dados salariais). Dados bancários, cartões e documentos de identidade não foram comprometidos.
+- **Fontes:** SecurityWeek (09/12/2026), Infosecurity Magazine
+
+## 2026-12-09 — Ataques cibernéticos atingem empresas do grupo Munich Re
+- **Tipo:** Incidente / Seguros (Munich Re / ERGO / MEAG)
+- **Resumo:** A resseguradora global **Munich Re** e subsidiárias como **ERGO** e **MEAG** sofreram ataques cibernéticos, levando o grupo a retirar preventivamente todos os sistemas expostos à internet do ar e iniciar uma restauração controlada com apoio da polícia criminal da Baviera.
+- **Fontes:** SecurityWeek (09/12/2026), The Record
 
 ## 2026-12-08 — Nestlé investiga suposto ataque após grupos reivindicarem roubo de 51 GB de dados
 - **Tipo:** Incidente / Ransomware (Nestlé)

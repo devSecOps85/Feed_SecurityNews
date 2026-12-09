@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-08
+ultima_atualizacao: 2026-12-09
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,10 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-09 | `CVE-2026-142748` | .NET / ASP.NET (NemesIIS) | Exploração ativa / PoC pública / Patch disponível | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
+| 2026-12-09 | `CVE-2026-145705` | Windows (IIS2Bleed / HTTP.sys) | Patch disponível (dezembro/2026) | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
+| 2026-12-09 | `CVE-2026-126124, CVE-2026-141275, CVE-2026-126125, CVE-2026-126126, CVE-2026-126127` | Ivanti (ITSM / vTM) | Exploração ativa / Patch disponível | [ivanti.md](./05-Plataformas-e-Cloud/ivanti.md) |
+| 2026-12-09 | `CVE-2026-137823, CVE-2026-103632` | Firewalls (WatchGuard) | Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-08 | `CVE-2026-125690` | TeamViewer | Patch disponível (sem indícios de exploração ativa) | [teamviewer.md](./05-Plataformas-e-Cloud/teamviewer.md) |
 | 2026-12-08 | `CVE-2026-143532` | Linux Kernel | Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-08 | `CVE-2026-135312, CVE-2026-20961` | Windows | Patch disponível (exceto Exchange `CVE-2026-145693`) | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
