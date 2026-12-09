@@ -1,11 +1,31 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-07
+ultima_atualizacao: 2026-12-08
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-08 — Nestlé investiga suposto ataque após grupos reivindicarem roubo de 51 GB de dados
+- **Tipo:** Incidente / Ransomware (Nestlé)
+- **Resumo:** A **Nestlé** confirmou estar investigando um incidente cibernético após os grupos **Emperador** e **The Cabal** reivindicarem o roubo de ~51 GB (~360 mil arquivos do Azure AD, incluindo registros de funcionários, parceiros e pagamentos), com pedido de resgate de US$ 80 milhões. A empresa afirma que suas operações seguem normais.
+- **Fontes:** SecurityWeek (08/12/2026), The Guardian
+
+## 2026-12-08 — Operadora portuária da África do Sul (Transnet) restaura terminais após ataque cibernético
+- **Tipo:** Incidente / Infraestrutura Crítica (Transnet)
+- **Resumo:** A estatal sul-africana **Transnet Port Terminals (TPT)** iniciou a restauração gradual de cinco terminais de contêineres em Durban após um ataque cibernético no fim de semana (5–6/12) que tirou do ar o sistema operacional **NAVIS** e levou à declaração de *força maior*.
+- **Fontes:** SecurityWeek (08/12/2026), The Record
+
+## 2026-12-08 — Fabricante de baterias LG Energy Solution retoma produção após ataque cibernético
+- **Tipo:** Incidente / Indústria (LG Energy Solution)
+- **Resumo:** A sul-coreana **LG Energy Solution** (fornecedora da Tesla e GM) retomou gradualmente a produção em suas 15 fábricas globais após interromper operações e desconectar sistemas em 06/12 por precaução diante de um ataque cibernético externo.
+- **Fontes:** SecurityWeek (08/12/2026), The Straits Times
+
+## 2026-12-08 — DoorDash: vazamento de dados pode ter atingido 274 milhões de e-mails
+- **Tipo:** Atualização de Incidente / Vazamento de Dados (DoorDash)
+- **Resumo:** Atualizando o incidente divulgado em 04/12, o serviço *Have I Been Pwned* recebeu um conjunto de dados com cerca de **273,9 milhões de endereços de e-mail únicos** atribuídos ao ataque à **DoorDash**, reivindicado pelo grupo **The Cabal** (que explorou uma falha usando ferramentas de IA). Senhas, cartões e documentos não foram afetados.
+- **Fontes:** SecurityWeek (08/12/2026), BleepingComputer
 
 ## 2026-12-07 — Gigante de energia dos EUA NRG Energy revela roubo de dados de clientes
 - **Tipo:** Vazamento de Dados / Incidente (NRG Energy)

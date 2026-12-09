@@ -1,11 +1,21 @@
 ---
 tecnologia: Apps Android
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-03
+ultima_atualizacao: 2026-12-08
 tags: [endpoints-mobile, rce, ia]
 ---
 
 # Apps Android
+
+## 2026-12-08 — Google lança Android 18 Beta 1 com proteção contra ataques de relay NFC e codec PNG em Rust
+- **Tipo:** Plataforma / Segurança Mobile (Android 18 Beta 1)
+- **Resumo:** O Google apresentou o **Android 18 Beta 1** com proteções nativas contra ataques de *relay* NFC em pagamentos por aproximação e a substituição do decodificador PNG da biblioteca gráfica **Skia 2D** por uma implementação segura em memória escrita em **Rust**.
+- **Fontes:** The Hacker News (08/12/2026)
+
+## 2026-12-08 — WhatsApp lança detecção local de golpes ("Scam Alert") preservando criptografia ponta a ponta
+- **Tipo:** Privacidade / Segurança Mobile (WhatsApp)
+- **Resumo:** O **WhatsApp** iniciou a liberação do **Scam Alert**, recurso opcional que analisa mensagens suspeitas de contatos desconhecidos diretamente no dispositivo (*on-device*), alertando o usuário sobre possíveis golpes sem quebrar a criptografia ponta a ponta.
+- **Fontes:** The Hacker News (08/12/2026)
 
 ## 2026-12-03 — Android 17 QPR2 (dezembro/2026) corrige 85 falhas, incluindo 2 RCEs zero-click
 - **CVE / Severidade:** CVE-2026-59024 (CVSS 9.8 — decodificador MPEG-2), CVE-2026-59039 (Alta — IMS), CVE-2026-49928 e CVE-2026-45530 (Crítica local)

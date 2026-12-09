@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-07
+ultima_atualizacao: 2026-12-08
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,10 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-08 | `CVE-2026-125690` | TeamViewer | Patch disponível (sem indícios de exploração ativa) | [teamviewer.md](./05-Plataformas-e-Cloud/teamviewer.md) |
+| 2026-12-08 | `CVE-2026-143532` | Linux Kernel | Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
+| 2026-12-08 | `CVE-2026-135312, CVE-2026-20961` | Windows | Patch disponível (exceto Exchange `CVE-2026-145693`) | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
+| 2026-12-08 | `CVE-2026-120171, CVE-2026-120164, CVE-2026-109795, CVE-2026-40477, CVE-2026-120166, CVE-2026-120172` | SAP NetWeaver | Patch disponível | [sap.md](./05-Plataformas-e-Cloud/sap.md) |
 | 2026-12-07 | `CVE-2026-145693` | Microsoft Cloud e Exchange | Zero-day sem patch permanente / Exploração ativa | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
 | 2026-12-07 | `CVE-2026-139934` | Microsoft Cloud e Exchange | Exploração ativa / CISA KEV | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
 | 2026-12-07 | `CVE-2026-129817` | Apache e Atlassian | Sem patch planejado (projeto aposentado no Apache Attic) | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |

@@ -1,10 +1,17 @@
 ---
 tecnologia: Linux Kernel
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-04
+ultima_atualizacao: 2026-12-08
 ---
 
 # Linux Kernel
+
+## 2026-12-08 — Kernel Linux emite 2.300+ CVEs em 2 semanas e corrige falha de 9 anos de sequestro de porta TCP (CVE-2026-143532)
+- **CVE / Severidade:** CVE-2026-143532 (Alta / CVSS 7.8)
+- **Status:** Patch disponível
+- **Resumo:** Em meio a uma onda de mais de 2.300 avisos de CVE publicados em duas semanas, foi corrigida uma falha de 9 anos (introduzida no kernel `4.11`) no cache de *port-binding* TCP. Um usuário local sem privilégios ou processo em sandbox pode sequestrar uma porta TCP já em uso por outro serviço (ex.: escutando em `0.0.0.0` sem IPv6), desviando novas conexões para o atacante.
+- **Afetados / Correção:** Afeta kernels `4.11` até `7.4-rc3`; atualizar para versões estáveis corrigidas (`6.1.194`, `6.6.164`, `6.12.121`, `6.18.67`, `7.3.8` ou `7.4-rc4+`).
+- **Fontes:** The Hacker News (08/12/2026), Openwall
 
 ## 2026-12-04 — Falha de 21 anos no Netfilter do kernel Linux permite burlar firewalls com pacotes IPv6
 - **CVE / Severidade:** CVE-2026-139281 (Crítica / CVSS 9.1)

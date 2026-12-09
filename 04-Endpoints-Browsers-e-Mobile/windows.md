@@ -1,11 +1,18 @@
 ---
 tecnologia: Windows
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-11-24
+ultima_atualizacao: 2026-12-08
 tags: [endpoints-mobile, zero-day, sem-patch]
 ---
 
 # Windows
+
+## 2026-12-08 — Patch Tuesday de dezembro/2026 corrige ~1.300 falhas (sem patch para o zero-day do Exchange)
+- **CVE / Severidade:** ~1.300 CVEs (100+ Críticas, incluindo `CVE-2026-135312` no Narrador e `CVE-2026-20961` no Entra Connect)
+- **Status:** Patch disponível (exceto Exchange `CVE-2026-145693`, que segue com mitigação temporária)
+- **Resumo:** A Microsoft liberou o último Patch Tuesday de 2026 corrigindo cerca de 1.300 vulnerabilidades (800+ no Windows, além de Office, SQL Server e ferramentas de desenvolvimento), incluindo a falha pública de bypass na tela de bloqueio via Narrador (`CVE-2026-135312`) e escalonamento de privilégios no Entra Connect (`CVE-2026-20961`). O zero-day do Exchange Server (`CVE-2026-145693`) ainda não recebeu patch permanente.
+- **Afetados / Correção:** Aplicar as atualizações cumulativas de dezembro/2026 via Windows Update / WSUS.
+- **Fontes:** SecurityWeek (08/12/2026), BleepingComputer
 
 ## 2026-11-24 — Alteração de 1 bit em arquivos .NET burlou o Windows Code Integrity (Project Zero)
 - **CVE / Severidade:** CVE-2026-108398 (Windows Code Integrity / UMCI) e CVE-2026-87268 (Oracle VirtualBox)
