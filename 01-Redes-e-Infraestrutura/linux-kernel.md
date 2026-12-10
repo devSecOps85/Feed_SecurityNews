@@ -1,10 +1,17 @@
 ---
 tecnologia: Linux Kernel
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-08
+ultima_atualizacao: 2026-12-10
 ---
 
 # Linux Kernel
+
+## 2026-12-10 — Falha de 26 anos na glibc (CVE-2026-136270) permite escalonamento local de privilégios no Ubuntu e Debian
+- **CVE / Severidade:** CVE-2026-136270 (Alta / CVSS 7.8)
+- **Status:** Patch disponível
+- **Resumo:** Mantenedores da **GNU C Library (glibc)** divulgaram uma falha introduzida em novembro de 2000 (versões `2.2` a `2.44`) na sanitização da variável de ambiente `OUTPUT_CHARSET` em modo `AT_SECURE` (binários `setuid`), permitindo que atacantes locais escalem privilégios em distribuições como Ubuntu e Debian (sistemas baseados em `musl`, como Alpine, não são afetados).
+- **Afetados / Correção:** Executar `apt update && apt upgrade` para atualizar o pacote `libc6` / `glibc` nas versões corrigidas do Ubuntu (`22.04` a `26.10`) e Debian (`12` e `13`).
+- **Fontes:** The Hacker News (10/12/2026)
 
 ## 2026-12-08 — Kernel Linux emite 2.300+ CVEs em 2 semanas e corrige falha de 9 anos de sequestro de porta TCP (CVE-2026-143532)
 - **CVE / Severidade:** CVE-2026-143532 (Alta / CVSS 7.8)

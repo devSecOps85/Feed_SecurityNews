@@ -1,11 +1,16 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-09
+ultima_atualizacao: 2026-12-10
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA
+
+## 2026-12-10 — Hackers transformam agente de codificação OpenCode AI em ferramenta de ataque via CAPTCHAs falsos
+- **Tipo:** Campanha Ativa / Abuso de Agente de IA (Microsoft Threat Intelligence)
+- **Resumo:** A Microsoft revelou uma campanha **ClickFix** mirando usuários de criptomoedas com CAPTCHAs falsos para instalar uma extensão maliciosa e abusar do agente de codificação open-source **OpenCode AI**. Alimentado por prompts remotos maliciosos via tarefas agendadas, o agente executa comandos nativos no Windows para exfiltrar dados, contornando detecções tradicionais baseadas em assinatura.
+- **Fontes:** Microsoft Threat Intelligence (09/12/2026), The Hacker News (10/12/2026)
 
 ## 2026-12-09 — Anthropic proíbe uso do Claude AI para desenvolver novos ataques contra criptografia
 - **Tipo:** Governança / Política de Uso de IA (Anthropic)

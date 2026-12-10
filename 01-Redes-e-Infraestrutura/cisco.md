@@ -1,11 +1,18 @@
 ---
 tecnologia: Cisco
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-11-19
-tags: [redes-infra, cisa-kev, exploracao-ativa]
+ultima_atualizacao: 2026-12-10
+tags: [redes-infra, cisa-kev, exploracao-ativa, rce]
 ---
 
 # Cisco
+
+## 2026-12-10 — Atacantes exploram falha crítica no Cisco Secure Email Gateway com acesso root (CVE-2026-131530)
+- **CVE / Severidade:** CVE-2026-131530 (Crítica SIR / CVSS 6.5)
+- **Status:** Exploração ativa / Patch disponível (sem workaround)
+- **Resumo:** A Cisco alertou para exploração ativa de uma falha de injeção de código/comando no motor Anti-Spam do **Cisco AsyncOS** no **Cisco Secure Email Gateway** (appliances físicos e virtuais; *Cloud Gateway* não é afetado). Um e-mail com cabeçalhos SMTP manipulados permite execução arbitrária de comandos como **`root`** sem autenticação.
+- **Afetados / Correção:** Atualizar imediatamente o motor Anti-Spam para a versão **3.13.3-118** ou superior (não há *workaround*) e auditar logs de perímetro para detectar adulteração ou roubo de chaves SSH.
+- **Fontes:** Cisco (09/12/2026), The Hacker News (10/12/2026)
 
 ## 2026-11-19 — Falha crítica no Cisco Expressway explorada logo após PoC pública
 - **CVE / Severidade:** CVE-2026-76466 (Crítica / CVSS 9.8)

@@ -1,11 +1,18 @@
 ---
 tecnologia: Apache e Atlassian
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-12-07
+ultima_atualizacao: 2026-12-10
 tags: [plataformas-cloud, cisa-kev, exploracao-ativa, rce, zero-day, ia]
 ---
 
 # Apache e Atlassian
+
+## 2026-12-10 — Apache HTTP Server 2.4.72 corrige falha crítica no mod_http2 com lookup DNS reverso (CVE-2026-137827)
+- **CVE / Severidade:** CVE-2026-137827 (Crítica)
+- **Status:** Patch disponível
+- **Resumo:** A Apache Software Foundation lançou o **Apache HTTP Server 2.4.72** corrigindo uma condição de corrida crítica no módulo `mod_http2` (versões `2.4.17` a `2.4.71`). Em servidores com HTTP/2 e *reverse DNS lookups* habilitados (`HostnameLookups On` ou `Require host`), requisições paralelas podem corromper memória heap, derrubar processos filhos e potencialmente levar a **RCE**.
+- **Afetados / Correção:** Atualizar para **Apache HTTP Server 2.4.72** (configurações padrão sem HTTP/2 ou DNS reverso não são afetadas).
+- **Fontes:** The Hacker News (10/12/2026), Apache
 
 ## 2026-12-07 — Apache alerta para falha crítica no Apache Submarine (CVE-2026-129817) sem patch planejado
 - **CVE / Severidade:** CVE-2026-129817 (Crítica / CVSS 9.8)

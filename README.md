@@ -26,6 +26,8 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-10 | **Cisco Secure Email Gateway** (`CVE-2026-131530`, SIR Crítica) | Injeção de comandos no motor Anti-Spam dá acesso `root` remoto; atualizar para `3.13.3-118+`. | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
+| 2026-12-10 | **F5 BIG-IP APM / AI Guardrails** (`CVE-2026-145717`, `CVE-2026-144435`) | RCE no BIG-IP APM e SSRF no **CISA KEV** sob exploração ativa; aplicar boletim `K000163962`. | [nginx-f5.md](./01-Redes-e-Infraestrutura/nginx-f5.md) |
 | 2026-12-09 | **ASP.NET NemesIIS** (`CVE-2026-142748`, CVSS 9.8) | RCE sem autenticação em IIS via 1 requisição HTTP sob exploração ativa; aplicar patch dez/2026 do .NET. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
 | 2026-12-09 | **Ivanti Neurons for ITSM** (`CVE-2026-126124`, CVSS 10.0) | Desserialização insegura com RCE sem login sob ataque ativo; aplicar *Nov 2026 Security Patch*. | [ivanti.md](./05-Plataformas-e-Cloud/ivanti.md) |
 | 2026-12-07 | **PingIDM** (`CVE-2026-80325`, `CVE-2026-80326`, CVSS 9.3) | Execução de scripts e escalonamento de privilégios sob exploração ativa e no **CISA KEV**; atualizar e aplicar config obrigatória. | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |

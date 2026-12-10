@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-09
+ultima_atualizacao: 2026-12-10
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,10 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-10 | `CVE-2026-131530` | Cisco (Secure Email Gateway) | Exploração ativa / Patch disponível (sem workaround) | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
+| 2026-12-10 | `CVE-2026-145717, CVE-2026-144435` | NGINX e F5 (BIG-IP APM / AI Guardrails) | Exploração ativa / CISA KEV / Patch disponível | [nginx-f5.md](./01-Redes-e-Infraestrutura/nginx-f5.md) |
+| 2026-12-10 | `CVE-2026-137827` | Apache e Atlassian (HTTP Server 2.4.72) | Patch disponível | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
+| 2026-12-10 | `CVE-2026-136270` | Linux Kernel (glibc) | Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-09 | `CVE-2026-142748` | .NET / ASP.NET (NemesIIS) | Exploração ativa / PoC pública / Patch disponível | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
 | 2026-12-09 | `CVE-2026-145705` | Windows (IIS2Bleed / HTTP.sys) | Patch disponível (dezembro/2026) | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
 | 2026-12-09 | `CVE-2026-126124, CVE-2026-141275, CVE-2026-126125, CVE-2026-126126, CVE-2026-126127` | Ivanti (ITSM / vTM) | Exploração ativa / Patch disponível | [ivanti.md](./05-Plataformas-e-Cloud/ivanti.md) |
