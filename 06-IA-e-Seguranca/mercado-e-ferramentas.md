@@ -1,11 +1,16 @@
 ---
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-04
+ultima_atualizacao: 2026-12-10
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Mercado e Ferramentas de IA e Segurança
+
+## 2026-12-10 — Xage Security capta US$ 65 milhões para expandir Zero Trust a agentes autônomos de IA
+- **Tipo:** Mercado / Investimento (Série C)
+- **Resumo:** A **Xage Security** levantou **US$ 65 milhões** (liderados pela GI Partners, totalizando US$ 155M captados) para expandir sua plataforma Zero Trust — originalmente focada em OT e infraestrutura crítica — para ambientes corporativos de TI, nuvem e **agentes autônomos de IA** (*Agent Sentry* e *Resource Gateway*).
+- **Fontes:** SecurityWeek (10/12/2026)
 
 ## 2026-12-04 — F5 anuncia aquisição da Zenity por US$ 700 milhões para segurança de agentes de IA
 - **Tipo:** Mercado / M&A (F5 / Zenity)

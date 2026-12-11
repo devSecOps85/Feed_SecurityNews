@@ -11,6 +11,8 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-10 | `CVE-2026-147577` | Firewalls (FortiManager / FortiAnalyzer) | Exploração ativa / CISA KEV / Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
+| 2026-12-10 | `CVE-2026-52910` | Linux Kernel (BPF reuseport) | Exploração ativa / CISA KEV (BOD 26-04) / Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-10 | `CVE-2026-131530` | Cisco (Secure Email Gateway) | Exploração ativa / Patch disponível (sem workaround) | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
 | 2026-12-10 | `CVE-2026-145717, CVE-2026-144435` | NGINX e F5 (BIG-IP APM / AI Guardrails) | Exploração ativa / CISA KEV / Patch disponível | [nginx-f5.md](./01-Redes-e-Infraestrutura/nginx-f5.md) |
 | 2026-12-10 | `CVE-2026-137827` | Apache e Atlassian (HTTP Server 2.4.72) | Patch disponível | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |

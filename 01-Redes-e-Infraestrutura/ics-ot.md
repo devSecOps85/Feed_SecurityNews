@@ -1,11 +1,17 @@
 ---
 tecnologia: ICS e OT
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-04
-tags: [redes-infra, cisa-kev, exploracao-ativa, sem-patch, ics-ot, rce]
+ultima_atualizacao: 2026-12-10
+tags: [redes-infra, cisa-kev, exploracao-ativa, sem-patch, ics-ot, rce, ia]
 ---
 
 # ICS e OT
+
+## 2026-12-10 — Turntag: 10º malware ICS conhecido atingiu centenas de CLPs Rockwell Automation (STRUVITE)
+- **Tipo:** Malware ICS / Infraestrutura Crítica (Dragos / STRUVITE)
+- **Resumo:** A **Dragos** revelou o **TURNTAG** (10º malware ICS catalogado na história), operado pelo grupo **STRUVITE** (com apoio de LLMs para reconhecimento e geração de ferramentas). Em julho de 2026, os invasores atingiram ~2.000 controladores Rockwell MicroLogix em 100+ empresas de água/saneamento e implantaram o TURNTAG (em Python/Pylogic) contra ~300 **CompactLogix** expostos diretamente na porta TCP `44818` (EtherNet/IP/CIP), alterando limites de segurança, alarmes e temporizadores sem precisar de exploits.
+- **Afetados / Correção:** Remover imediatamente CLPs da internet pública, aplicar segmentação OT estrita e manter backups validados das configurações dos controladores.
+- **Fontes:** SecurityWeek (10/12/2026), Dragos, BleepingComputer
 
 ## 2026-12-04 — PLC2Shell: cerca de 40 falhas no runtime CODESYS permitem RCE sem senha em CLPs
 - **CVE / Severidade:** CVE-2026-127148 (Crítica / CVSS 9.8 — escrita fora dos limites no CODESYS Control) + ~40 falhas

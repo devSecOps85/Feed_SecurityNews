@@ -1,11 +1,21 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-09
+ultima_atualizacao: 2026-12-10
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-10 — Ataques com IA atingem sistemas de seguro-desemprego em 17 estados dos EUA
+- **Tipo:** Incidente / Ameaças com IA (Governo — EUA)
+- **Resumo:** Ataques automatizados em velocidade atribuída a ferramentas de **IA** atingiram sistemas de seguro-desemprego em **ao menos 17 estados dos EUA** desde 04/12, levando 7 a 9 estados (como Kansas, Maryland, Nova Jersey e Pensilvânia) a tirar portais do ar. Os invasores enviaram picos de solicitações fraudulentas usando identidades de pessoas falecidas e alteraram dados bancários e e-mails de beneficiários legítimos; o Departamento do Trabalho abriu investigação federal.
+- **Fontes:** SecurityWeek (10/12/2026), Associated Press, CNN
+
+## 2026-12-10 — Nestlé confirma acesso não autorizado a dados de funcionários, consumidores e parceiros
+- **Tipo:** Atualização de Incidente / Vazamento de Dados (Nestlé)
+- **Resumo:** Atualizando a investigação de 08/12, a **Nestlé** confirmou oficialmente que invasores acessaram sistemas corporativos contendo dados de funcionários, consumidores e parceiros de negócios (os grupos **Emperador** e **The Cabal** reivindicaram ~51 GB / ~988 mil registros ligados ao Microsoft Entra ID). A empresa acionou especialistas externos e autoridades, mantendo fábricas e cadeia de suprimentos operando normalmente.
+- **Fontes:** SecurityWeek (10/12/2026), Nestlé
 
 ## 2026-12-09 — Vazamento de dados no Australia Post atinge 5,3 milhões de pessoas
 - **Tipo:** Vazamento de Dados / Incidente (Australia Post)

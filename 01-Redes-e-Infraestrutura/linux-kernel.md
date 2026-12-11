@@ -6,6 +6,13 @@ ultima_atualizacao: 2026-12-10
 
 # Linux Kernel
 
+## 2026-12-10 — Falha no kernel Linux (CVE-2026-52910) explorada em ataques assistidos por LLMs entra no CISA KEV
+- **CVE / Severidade:** CVE-2026-52910 (Alta / Escalonamento local para root)
+- **Status:** Exploração ativa / CISA KEV (BOD 26-04) / Patch disponível
+- **Resumo:** A CISA incluiu no catálogo **KEV** (em 09/12/2026) uma condição de corrida (*use-after-free*) na implementação `BPF reuseport` do kernel Linux ao desanexar programas cBPF com leitores ativos, permitindo escalonamento local de privilégios para `root`. A falha tem sido visada em intrusões com agentes guiados por **LLMs** para automatizar a exploração.
+- **Afetados / Correção:** Aplicar imediatamente as atualizações do kernel Linux distribuídas pelos respectivos fornecedores conforme diretriz CISA BOD 26-04.
+- **Fontes:** CISA KEV (09/12/2026), SecurityWeek (10/12/2026), The Hacker News
+
 ## 2026-12-10 — Falha de 26 anos na glibc (CVE-2026-136270) permite escalonamento local de privilégios no Ubuntu e Debian
 - **CVE / Severidade:** CVE-2026-136270 (Alta / CVSS 7.8)
 - **Status:** Patch disponível

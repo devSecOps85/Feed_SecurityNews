@@ -26,6 +26,8 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-10 | **Fortinet FortiManager / FortiAnalyzer** (`CVE-2026-147577`, CVSS 9.6–9.8) | Bypass de autenticação HTTP/HTTPS sob exploração ativa e no **CISA KEV**; atualizar para `8.0.3+` / `7.6.9+`. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
+| 2026-12-10 | **Linux Kernel** (`CVE-2026-52910`) | *Race condition* no `BPF reuseport` explorada com auxílio de LLMs e incluída no **CISA KEV**; atualizar kernel. | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-10 | **Cisco Secure Email Gateway** (`CVE-2026-131530`, SIR Crítica) | Injeção de comandos no motor Anti-Spam dá acesso `root` remoto; atualizar para `3.13.3-118+`. | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
 | 2026-12-10 | **F5 BIG-IP APM / AI Guardrails** (`CVE-2026-145717`, `CVE-2026-144435`) | RCE no BIG-IP APM e SSRF no **CISA KEV** sob exploração ativa; aplicar boletim `K000163962`. | [nginx-f5.md](./01-Redes-e-Infraestrutura/nginx-f5.md) |
 | 2026-12-09 | **ASP.NET NemesIIS** (`CVE-2026-142748`, CVSS 9.8) | RCE sem autenticação em IIS via 1 requisição HTTP sob exploração ativa; aplicar patch dez/2026 do .NET. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |

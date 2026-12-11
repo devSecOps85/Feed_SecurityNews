@@ -1,11 +1,18 @@
 ---
 tecnologia: Firewalls
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-09
-tags: [redes-infra, zero-day, exploracao-ativa, sem-patch, rce, ia]
+ultima_atualizacao: 2026-12-10
+tags: [redes-infra, zero-day, exploracao-ativa, sem-patch, rce, ia, cisa-kev]
 ---
 
 # Firewalls
+
+## 2026-12-10 — Fortinet alerta para bypass de autenticação no FortiManager e FortiAnalyzer sob exploração ativa (CVE-2026-147577)
+- **CVE / Severidade:** CVE-2026-147577 (Crítica / CVSS 9.6–9.8)
+- **Status:** Exploração ativa / CISA KEV / Patch disponível
+- **Resumo:** A **Fortinet** alertou para exploração ativa de um bypass de autenticação (`CWE-287`) na interface HTTP/HTTPS administrativa do **FortiManager** e **FortiAnalyzer** (`8.0.1–8.0.2` e `7.6.8`; ramos `7.4` e `7.2` não são afetados), permitindo execução remota de código sem autenticação. A CISA incluiu a falha no catálogo **KEV**; um IoC observado é `/tmp/a_auth_keys.bak`.
+- **Afetados / Correção:** Atualizar imediatamente para **8.0.3+** ou **7.6.9+**. Como mitigação temporária, restringir acesso HTTP/HTTPS administrativo apenas a IPs confiáveis ou desabilitá-lo.
+- **Fontes:** Fortinet (10/12/2026), SecurityWeek (10/12/2026), The Hacker News, BleepingComputer, CISA KEV
 
 ## 2026-12-09 — WatchGuard corrige falhas críticas em Fireware OS, Endpoint Security e System Manager
 - **CVE / Severidade:** CVE-2026-137823 (escalonamento de privilégios em driver), CVE-2026-103632 (*type confusion* em módulos SIP/H.323)
