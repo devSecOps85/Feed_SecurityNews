@@ -1,11 +1,16 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-10
+ultima_atualizacao: 2026-12-11
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-11 — GitHub confirma exposição de dados de clientes corporativos após invasão via ataque à cadeia de suprimentos
+- **Tipo:** Incidente / Vazamento de Dados / Supply Chain (GitHub)
+- **Resumo:** O **GitHub** confirmou que um ataque à cadeia de suprimentos ocorrido em maio de 2026 — originado pelo comprometimento da extensão legítima do VS Code **Nx Console** para roubar o token OAuth de CLI de um funcionário — resultou no acesso a cerca de **4.300 repositórios internos** (acima dos ~3.800 estimados inicialmente). Embora dados hospedados nos repositórios e ambientes dos clientes **não** tenham sido afetados, parte dos arquivos internos continha informações administrativas e operacionais fornecidas por clientes *Enterprise* (detalhes de configuração de conta, interações de suporte, nomes e contatos comerciais); a empresa iniciou a notificação direta dos contatos de segurança das organizações impactadas.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
 
 ## 2026-12-10 — Ataques com IA atingem sistemas de seguro-desemprego em 17 estados dos EUA
 - **Tipo:** Incidente / Ameaças com IA (Governo — EUA)

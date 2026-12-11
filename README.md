@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-10 23:35 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-11 10:58 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -38,14 +38,6 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | 2026-12-04 | **Acronis Backup Plugin** (`CVE-2026-87887`) | Zero-day no plugin cPanel/WHM e Plesk sob exploração ativa e no **CISA KEV**. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
 | 2026-12-04 | **Veeam VSPC** (`CVE-2026-58072`/`73`) | Encadeamento de bypass de autenticação e RCE sob exploração ativa em consoles de backup. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
 | 2026-12-04 | **Linux Kernel Netfilter** (`CVE-2026-139281`, CVSS 9.1) | Falha de 21 anos permite burlar firewalls *stateful* com fragmentos IPv6. | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
-| 2026-12-03 | **vBulletin** (`CVE-2026-137330`, CVSS 9.8) | PoC pública de RCE sem autenticação via desserialização PHP; atualizar para `6.2.2/6.2.3/6.2.4 PL1+`. | [vbulletin.md](./05-Plataformas-e-Cloud/vbulletin.md) |
-| 2026-12-03 | **HPE Central On-Premises** (`CVE-2026-137285`/`86`, CVSS 10.0) | Credenciais *hardcoded* permitem SSH/controle total sem autenticação; atualizar para `2.5.8.13+`. | [hpe.md](./01-Redes-e-Infraestrutura/hpe.md) |
-| 2026-12-03 | **JetBrains TeamCity** (`CVE-2026-136858`, CVSS 9.1) | Bypass de autenticação sob exploração ativa permite sequestrar agentes de build; atualizar para `2026.1.7` / `2026.2.3` / `2026.3+`. | [jetbrains.md](./05-Plataformas-e-Cloud/jetbrains.md) |
-| 2026-12-03 | **Django4Shell** (`CVE-2026-124827`, CVSS ~8.8) | Escrita arbitrária de arquivos e RCE no GeoDjango `RasterField`; atualizar para `6.1.4` / `6.0.11` / `5.2.20`. | [python-supply-chain.md](./02-Linguagens-e-Runtimes/python-supply-chain.md) |
-| 2026-12-01 | **WordPress WP Rocket** (`CVE-2026-125812`, CVSS 9.8) | Exploração ativa em massa de RCE sem autenticação; atualizar para `3.24.2+`. | [wordpress.md](./05-Plataformas-e-Cloud/wordpress.md) |
-| 2026-12-01 | **TYPO3 CMS** (`CVE-2026-125160`) | Falha no `ext:form` sob exploração ativa e incluída no **CISA KEV**. | [typo3.md](./05-Plataformas-e-Cloud/typo3.md) |
-| 2026-12-01 | **Linux Kernel** (`CVE-2026-98232` *USB2Shell*, CVSS 8.4) | Dispositivos USB maliciosos executam comandos como `root` sem login em kernels `>= 6.5`; atualizar kernel ou bloquear `usb-storage`/`uas`. | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
-| 2026-12-01 | **React2Keys** (`CVE-2025-55182` *React2Shell*) | Campanha automatizada com IA roubou >50 mil credenciais em 400+ organizações; exige rotação de segredos além do patch. | [cibercrime-e-extorsao.md](./07-Ameacas-APTs-e-Incidentes/cibercrime-e-extorsao.md) |
 
 ---
 
