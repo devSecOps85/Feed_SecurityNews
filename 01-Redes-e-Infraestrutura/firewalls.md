@@ -1,11 +1,18 @@
 ---
 tecnologia: Firewalls
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-10
+ultima_atualizacao: 2026-12-12
 tags: [redes-infra, zero-day, exploracao-ativa, sem-patch, rce, ia, cisa-kev]
 ---
 
 # Firewalls
+
+## 2026-12-12 — Palo Alto Networks corrige falha SAML no PAN-OS sob tentativas de exploração ativa (CVE-2026-0342)
+- **CVE / Severidade:** CVE-2026-0342 (Alta / CVSS 4.0: 8.3 — CWE-347)
+- **Status:** Exploração ativa / Patch disponível
+- **Resumo:** A **Palo Alto Networks** corrigiu uma falha de verificação inadequada de assinatura criptográfica na implementação **SAML** do **PAN-OS** (PA-Series, VM-Series e Panorama). Um invasor remoto não autenticado pode enviar uma resposta SAML malformada para causar negação de serviço (forçando reinicialização e entrada em modo de manutenção) ou realizar requisições não autorizadas a serviços internos; há tentativas ativas de exploração em campo.
+- **Afetados / Correção:** Afeta versões do PAN-OS `10.2`, `11.1`, `11.2`, `12.1` e `12.2` anteriores aos hotfixes publicados (Cloud NGFW não é afetado). Aplicar os patches imediatamente, restringir acesso de gerenciamento e Captive Portal a IPs confiáveis ou usar perfis não-SAML como mitigação temporária.
+- **Fontes:** Palo Alto Networks, SecurityWeek (12/12/2026), CIS
 
 ## 2026-12-10 — Fortinet alerta para bypass de autenticação no FortiManager e FortiAnalyzer sob exploração ativa (CVE-2026-147577)
 - **CVE / Severidade:** CVE-2026-147577 (Crítica / CVSS 9.6–9.8)

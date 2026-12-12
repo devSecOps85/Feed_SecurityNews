@@ -1,11 +1,23 @@
 ---
 tecnologia: Hardware e TPM
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-02
-tags: [redes-infra, ia, rce]
+ultima_atualizacao: 2026-12-12
+tags: [redes-infra, ia, rce, virtualizacao]
 ---
 
 # Hardware e TPM
+
+## 2026-12-12 — Ledger alerta usuários para moverem fundos após falha de assinatura expor chaves privadas em 8 apps cripto
+- **Tipo:** Vulnerabilidade / Criptografia e Hardware Wallet
+- **Resumo:** A **Ledger** divulgou uma falha crítica na API de aleatoriedade do seu SDK (viés estatístico na geração de *nonces* em assinaturas como Schnorr), que permite reconstruir chaves privadas a partir de dados públicos da blockchain caso o endereço tenha assinado múltiplas transações em versões antigas. Foram afetados 8 aplicativos (Bitcoin Taproot `bc1p` < `2.6.0`, Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi e Solar), com relatos de drenagem de milhões de dólares.
+- **Afetados / Correção:** Atualizar firmware e aplicativos via Ledger Wallet (ex.: Bitcoin app `2.6.0+`) e **transferir imediatamente** os fundos de endereços potencialmente expostos para novas contas ou nova frase de recuperação, pois assinaturas históricas on-chain permanecem vulneráveis.
+- **Fontes:** The Hacker News (12/12/2026), Ledger
+
+## 2026-12-12 — Ataque "Etherscape" da Intel transforma placas de rede SR-IOV em rota de escape de VM
+- **Tipo:** Pesquisa / Virtualização e Hardware (Intel INT31)
+- **Resumo:** A equipe ofensiva **INT31** da **Intel** apresentou na Black Hat Europe a técnica **Etherscape**, demonstrando como um inquilino não privilegiado na nuvem pode escapar de uma VM e executar código no kernel do host (Ring 0) explorando o plano de controle de NICs e aceleradores com **SR-IOV**. A pesquisa revelou mais de 25 vulnerabilidades altas e críticas em drivers de aceleradores (como `CVE-2024-23497` no driver Linux da série Intel 800) e liberou *harnesses* de fuzzing baseados em `syzkaller`.
+- **Afetados / Correção:** Aplicar as atualizações coordenadas de drivers de NIC e aceleradores nos hosts de virtualização e monitorar o plano de controle SR-IOV.
+- **Fontes:** SecurityWeek (12/12/2026), Intel INT31
 
 ## 2026-12-02 — IAs do Google e Anthropic descobrem falha de 18 anos no EDK II (UEFI) que burla o Secure Boot
 - **CVE / Severidade:** CVE-2026-97631 / "PXECUTE" (Crítica / CVSS 4.0: 9.5)

@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-10
+ultima_atualizacao: 2026-12-12
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,11 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-12 | `CVE-2026-0342` | Firewalls (Palo Alto PAN-OS SAML) | Exploração ativa / Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
+| 2026-12-12 | `CVE-2026-35273` | Violações e Incidentes (FBIJobs.gov / Oracle PeopleSoft) | Explorada em incidente (patch disponível) | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
+| 2026-12-11 | `CVE-2026-105519` | .NET / ASP.NET (Microsoft IIS) | Exploração ativa / Patch emergencial disponível | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
+| 2026-12-11 | `CVE-2026-141110, CVE-2026-141122, CVE-2026-141123, CVE-2026-141111, CVE-2026-141112, CVE-2026-141113` | Citrix NetScaler | Patch disponível | [citrix.md](./01-Redes-e-Infraestrutura/citrix.md) |
+| 2026-12-11 | `CVE-2026-56164` | APTs e Espionagem (Plume Castle / SharePoint) | Zero-day explorado pré-patch (julho/2026) | [apts-espionagem.md](./07-Ameacas-APTs-e-Incidentes/apts-espionagem.md) |
 | 2026-12-10 | `CVE-2026-147577` | Firewalls (FortiManager / FortiAnalyzer) | Exploração ativa / CISA KEV / Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-10 | `CVE-2026-52910` | Linux Kernel (BPF reuseport) | Exploração ativa / CISA KEV (BOD 26-04) / Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-10 | `CVE-2026-131530` | Cisco (Secure Email Gateway) | Exploração ativa / Patch disponível (sem workaround) | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |

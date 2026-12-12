@@ -1,11 +1,22 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-07
+ultima_atualizacao: 2026-12-12
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-12 — Microsoft detalha backdoor ShadowWraith do grupo Turla que compila e executa C# diretamente em memória
+- **Tipo:** APT / Espionagem Cibernética (Turla / Secret Blizzard / Storm-2453)
+- **Resumo:** A **Microsoft** detalhou o **ShadowWraith**, um backdoor Windows .NET de 64 bits atribuído com confiança moderada ao subcluster **Storm-2453** (vinculado ao grupo russo **Turla / Secret Blizzard** / FSB Centro 16). Sem lógica fixa no binário, o implante recebe código-fonte C# sob demanda ou como módulos persistentes residentes em memória, compilando-os e executando-os dinamicamente; sua comunicação C2 usa chaves AES de 32 bytes por mensagem encapsuladas em RSA. O relatório também associou ao grupo os utilitários **FrostyStash** e **FrostyMorph** contra alvos governamentais, diplomáticos e de defesa.
+- **Fontes:** The Hacker News (12/12/2026), Microsoft
+
+## 2026-12-11 — Grupo chinês Plume Castle explorou zero-day no SharePoint (CVE-2026-56164) e implantou bootkit FLASHHILL em NetScaler
+- **CVE / Severidade:** CVE-2026-56164 (Bypass de autenticação no Microsoft SharePoint Server)
+- **Tipo:** APT / Espionagem Cibernética (Plume Castle / UNC6851 / Storm-2562)
+- **Resumo:** A **GTIG / Mandiant** revelou que o grupo chinês **Plume Castle** explorou a falha `CVE-2026-56164` no **Microsoft SharePoint Server** dois meses antes do patch de julho/2026 para executar código em memória (`w3wp.exe`), mirando setores aeroespacial e de telecomunicações na América do Norte e Europa. Em appliances **Citrix NetScaler**, o grupo implantou o bootkit **FLASHHILL** no bootloader FreeBSD (que sobrevive a reinicializações e upgrades de firmware) e usou o framework *fileless* **COLDSTART** para roubar chaves criptográficas do ASP.NET/SharePoint.
+- **Fontes:** Google Threat Intelligence Group / Mandiant (10/12/2026), The Hacker News (11/12/2026)
 
 ## 2026-12-07 — Primeiro-ministro da Polônia revela que NSO Group tinha acesso total aos dados coletados via Pegasus
 - **Tipo:** Espionagem Estatal / Spyware (NSO Group / Pegasus)

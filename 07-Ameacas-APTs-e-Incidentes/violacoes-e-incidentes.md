@@ -1,11 +1,22 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-11
+ultima_atualizacao: 2026-12-12
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-12 — Invasão ao portal de empregos do FBI comprometeu dados de ao menos 100 mil pessoas
+- **CVE / Severidade:** CVE-2026-35273 (Oracle PeopleSoft)
+- **Tipo:** Incidente / Vazamento de Dados (Governo — EUA / ShinyHunters)
+- **Resumo:** Divulgações do Congresso dos EUA confirmaram que a invasão ao portal **FBIJobs.gov** (ocorrida em setembro de 2026 e reivindicada pelo grupo **ShinyHunters**) comprometeu dados de **ao menos 100 mil pessoas**, incluindo agentes do FBI, juízes federais e funcionários da Casa Branca e do Congresso. Os invasores exploraram uma vulnerabilidade conhecida no **Oracle PeopleSoft** (`CVE-2026-35273`) mantida sem correção, expondo números de Seguro Social, endereços, registros médicos e históricos de investigação de segurança (*security clearance*).
+- **Fontes:** SecurityWeek (12/12/2026), TechCrunch, LA Times
+
+## 2026-12-12 — Vazamento na fintech Avant expõe dados de quase 11 milhões de pessoas
+- **Tipo:** Incidente / Vazamento de Dados e Extorsão (Avant / n0n)
+- **Resumo:** A fintech de crédito **Avant** confirmou que uma invasão ocorrida entre abril e outubro de 2026 (detectada em 27/10), por meio de credenciais comprometidas de um fornecedor terceirizado, expôs dados pessoais e financeiros de **10.986.148 pessoas** (incluindo SSNs, datas de nascimento, carteiras de motorista, contas bancárias e cartões de crédito de parte dos clientes). O grupo de extorsão **n0n** listou a empresa em seu site de vazamentos em 02/12.
+- **Fontes:** SecurityWeek (12/12/2026), eSecurityPlanet
 
 ## 2026-12-11 — GitHub confirma exposição de dados de clientes corporativos após invasão via ataque à cadeia de suprimentos
 - **Tipo:** Incidente / Vazamento de Dados / Supply Chain (GitHub)

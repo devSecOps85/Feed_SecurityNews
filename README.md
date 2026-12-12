@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-11 10:58 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-12 10:45 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -26,6 +26,9 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-12 | **Palo Alto PAN-OS (SAML)** (`CVE-2026-0342`, CVSS 8.3) | Validação SAML inadequada causa DoS e requisições internas sob exploração ativa; aplicar hotfix. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
+| 2026-12-12 | **Windows HTTP.sys (IIS2Bleed)** (`CVE-2026-145705`, CVSS 7.5) | Vazamento de memória (`machineKey`) em IIS com sondagens ativas em campo; aplicar patch dez/2026. | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
+| 2026-12-11 | **Microsoft IIS** (`CVE-2026-105519`, CVSS 8.1) | Bypass de restrição de acesso em Forms Auth sob exploração ativa; aplicar patch emergencial *out-of-band*. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
 | 2026-12-10 | **Fortinet FortiManager / FortiAnalyzer** (`CVE-2026-147577`, CVSS 9.6–9.8) | Bypass de autenticação HTTP/HTTPS sob exploração ativa e no **CISA KEV**; atualizar para `8.0.3+` / `7.6.9+`. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-10 | **Linux Kernel** (`CVE-2026-52910`) | *Race condition* no `BPF reuseport` explorada com auxílio de LLMs e incluída no **CISA KEV**; atualizar kernel. | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-10 | **Cisco Secure Email Gateway** (`CVE-2026-131530`, SIR Crítica) | Injeção de comandos no motor Anti-Spam dá acesso `root` remoto; atualizar para `3.13.3-118+`. | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
@@ -35,9 +38,6 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | 2026-12-07 | **PingIDM** (`CVE-2026-80325`, `CVE-2026-80326`, CVSS 9.3) | Execução de scripts e escalonamento de privilégios sob exploração ativa e no **CISA KEV**; atualizar e aplicar config obrigatória. | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
 | 2026-12-07 | **Azure API Management (Classic)** (`CVE-2026-139934`, CVSS 9.8) | Bypass de autorização incluído no **CISA KEV**; exige rotação de todos os segredos, chaves e tokens OIDC. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
 | 2026-12-05 | **OpenEMR** (`CVE-2026-24849`, CVSS 9.9 + 4 CVEs) | Exploração ativa automatizada para roubo de credenciais e backdoors; atualizar para `8.5.0+`. | [openemr.md](./05-Plataformas-e-Cloud/openemr.md) |
-| 2026-12-04 | **Acronis Backup Plugin** (`CVE-2026-87887`) | Zero-day no plugin cPanel/WHM e Plesk sob exploração ativa e no **CISA KEV**. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
-| 2026-12-04 | **Veeam VSPC** (`CVE-2026-58072`/`73`) | Encadeamento de bypass de autenticação e RCE sob exploração ativa em consoles de backup. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
-| 2026-12-04 | **Linux Kernel Netfilter** (`CVE-2026-139281`, CVSS 9.1) | Falha de 21 anos permite burlar firewalls *stateful* com fragmentos IPv6. | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 
 ---
 
@@ -45,6 +45,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 ### 01. Redes e Infraestrutura
 - [Cisco (`cisco.md`)](./01-Redes-e-Infraestrutura/cisco.md)
+- [Citrix NetScaler (`citrix.md`)](./01-Redes-e-Infraestrutura/citrix.md)
 - [Firewalls (`firewalls.md`)](./01-Redes-e-Infraestrutura/firewalls.md)
 - [GL.iNet (`gl-inet.md`)](./01-Redes-e-Infraestrutura/gl-inet.md)
 - [Hardware e TPM (`hardware-tpm.md`)](./01-Redes-e-Infraestrutura/hardware-tpm.md)

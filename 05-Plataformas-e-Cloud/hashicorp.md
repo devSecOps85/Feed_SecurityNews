@@ -1,11 +1,17 @@
 ---
 tecnologia: HashiCorp (Terraform / Vault / Packer)
 categoria: Plataformas e Cloud
-ultima_atualizacao: 2026-12-08
+ultima_atualizacao: 2026-12-12
 tags: [plataformas-cloud, supply-chain]
 ---
 
 # HashiCorp (Terraform / Vault / Packer)
+
+## 2026-12-12 — HashiCorp confirma impacto a clientes na violação do HCP Terraform enquanto serviço segue fora do ar (HCSEC-2026-64)
+- **Tipo:** Incidente / Supply Chain e Cloud (HashiCorp)
+- **Resumo:** Em atualização ao boletim `HCSEC-2026-64`, a **HashiCorp** confirmou que o acesso não autorizado identificado em 09/12 no ambiente **HCP Terraform** (após o comprometimento de contas bot no GitHub em 05/12) impactou diretamente um subconjunto de clientes, que já estão sendo notificados. Os serviços **HCP Terraform** e **HCP Waypoint** permanecem fora do ar para contenção e endurecimento, enquanto versões auto-hospedadas (Terraform Enterprise, Vault, Packer, Consul, Nomad) e binários oficiais não foram afetados.
+- **Afetados / Correção:** Clientes do HCP Terraform devem rotacionar imediatamente credenciais de nuvem (AWS/Azure/GCP), tokens de API/agente e segredos armazenados em *workspaces* e auditar logs de atividade assim que o acesso for restabelecido.
+- **Fontes:** The Hacker News (12/12/2026), HashiCorp (`HCSEC-2026-64`)
 
 ## 2026-12-08 — HashiCorp restringe releases e pede pausa em upgrades automáticos após ataque à CI (HCSEC-2026-64)
 - **Tipo:** Incidente / Supply Chain (HashiCorp)

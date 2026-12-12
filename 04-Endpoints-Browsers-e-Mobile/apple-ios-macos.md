@@ -1,11 +1,16 @@
 ---
 tecnologia: Apple (iOS / iPadOS / macOS)
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-05
+ultima_atualizacao: 2026-12-11
 tags: [endpoints-mobile, ia]
 ---
 
 # Apple (iOS / iPadOS / macOS)
+
+## 2026-12-11 — Spyware da Paragon infecta iPhone de líder da oposição tailandês e sobrevive a reinicializações e updates do iOS
+- **Tipo:** Spyware Mercenário / Mobile (Paragon / Citizen Lab)
+- **Resumo:** O **Citizen Lab** revelou que o iPhone de **Natthaphong Ruengpanyawut** (líder da oposição na Tailândia) foi infectado ao menos 5 vezes entre fevereiro e junho de 2026 com spyware da fornecedora **Paragon**. Módulos de extração de mensagens modificavam arquivos centrais do sistema para **sobreviver a reinicializações e atualizações do iOS**.
+- **Fontes:** Citizen Lab (10/12/2026), The Hacker News (11/12/2026), The Record
 
 ## 2026-12-05 — Spyware comercial UltraMob (Robco) ficou 6 meses sem detecção na App Store do iPhone
 - **Tipo:** Spyware Mobile / Abuso de Loja Oficial (iOS / UltraMob)

@@ -1,11 +1,16 @@
 ---
 tecnologia: Ransomware
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-04
+ultima_atualizacao: 2026-12-12
 tags: [ameacas-incidentes, ransomware, vazamento]
 ---
 
 # Ransomware
+
+## 2026-12-12 — Autoridades internacionais desmantelam infraestrutura do ransomware Chaos na Operação Checkmate
+- **Tipo:** Operação Policial / Ransomware (Chaos / BlackSuit / Royal)
+- **Resumo:** Uma operação conjunta liderada por Alemanha, Ucrânia, EUA (FBI/HSI), França, Polônia e Europol (**Operação Checkmate**) apreendeu 4 servidores e 9 domínios (incluindo sites de vazamento na rede Tor) e prendeu **4 suspeitos** na Ucrânia ligados ao grupo **Chaos** (sucessor direto do **BlackSuit** e **Royal**). O coletivo acumula mais de **670 vítimas** globais e mais de **US$ 500 milhões** em exigências de resgate, operando como RaaS com engenharia social e voz gerada por IA para simular suporte de TI.
+- **Fontes:** SecurityWeek (12/12/2026), BleepingComputer, The Record
 
 ## 2026-12-04 — Reino Unido proibirá hospitais, escolas e infraestrutura crítica de pagar resgates de ransomware
 - **Tipo:** Regulação / Política Pública (Reino Unido)

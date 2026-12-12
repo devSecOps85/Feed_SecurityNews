@@ -1,11 +1,16 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-10
+ultima_atualizacao: 2026-12-11
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA
+
+## 2026-12-11 — GitLab embutiu instruções ocultas para agentes de IA apontando para arquivos externos
+- **Tipo:** Pesquisa / Supply Chain e Agentes de IA (GitLab)
+- **Resumo:** Desenvolvedor revelou que, desde o **GitLab 19.2** (julho/2026), páginas de *work items* (issues e tarefas), inclusive em instâncias *self-hosted* sem opção de desativação, incluem um bloco HTML oculto (`data-testid="ai-context"`, `display:none`) instruindo agentes de codificação (Claude Code, Codex, Duo) a ler `README.md`/`AGENTS.md` e tratar a CLI `glab` como obrigatória via URLs no `gitlab.com` — gerando risco de *prompt injection* indireto caso recursos externos sejam comprometidos. O GitLab suavizou a redação após a repercussão.
+- **Fontes:** The Hacker News (11/12/2026)
 
 ## 2026-12-10 — Hackers transformam agente de codificação OpenCode AI em ferramenta de ataque via CAPTCHAs falsos
 - **Tipo:** Campanha Ativa / Abuso de Agente de IA (Microsoft Threat Intelligence)

@@ -1,11 +1,16 @@
 ---
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-10
+ultima_atualizacao: 2026-12-12
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Mercado e Ferramentas de IA e Segurança
+
+## 2026-12-12 — IBM projeta receita de US$ 30 bilhões em computação quântica e acelera migração para criptografia pós-quântica
+- **Tipo:** Mercado / Estratégia (IBM / PQC)
+- **Resumo:** Em evento para investidores, a **IBM** projetou potencial de receita anual de **US$ 30 bilhões** em uma década para sua divisão quântica (com carteira estimada em ~US$ 5 bilhões até 2030) e lançou o programa acelerado *"Beyond the Quantum Warning"* para apoiar empresas na transição para padrões de criptografia pós-quântica (**PQC**) do NIST (ML-KEM e ML-DSA). A iniciativa responde a avanços em IA sobre fraquezas na criptografia clássica e a campanhas *"harvest now, decrypt later"*, integrando recursos *quantum-safe* em IBM z17, LinuxONE 5, Power11, Red Hat OpenShift e HashiCorp Vault.
+- **Fontes:** SecurityWeek (12/12/2026), IBM
 
 ## 2026-12-10 — Xage Security capta US$ 65 milhões para expandir Zero Trust a agentes autônomos de IA
 - **Tipo:** Mercado / Investimento (Série C)

@@ -1,18 +1,18 @@
 ---
 tecnologia: Windows
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-09
-tags: [endpoints-mobile, zero-day, sem-patch, rce]
+ultima_atualizacao: 2026-12-12
+tags: [endpoints-mobile, zero-day, sem-patch, rce, exploracao-ativa]
 ---
 
 # Windows
 
 ## 2026-12-09 — IIS2Bleed (CVE-2026-145705): falha no HTTP.sys permite vazar memória e obter RCE em servidores IIS
 - **CVE / Severidade:** CVE-2026-145705 (Alta / CVSS 7.5 — Crítica em cadeia)
-- **Status:** Patch disponível (dezembro/2026)
-- **Resumo:** Pesquisadores da HWG Sababa e Equixly demonstraram que a falha de leitura fora dos limites (**IIS2Bleed**) no driver de kernel `HTTP.sys` (ao processar requisições *range* HTTP/2 e HTTP/3) permite vazar memória do heap do IIS, expondo `web.config`, *connection strings* e a chave criptográfica **`machineKey`** do ASP.NET — possibilitando forjar tokens e obter **RCE sem autenticação**.
+- **Status:** Sondagem / exploração ativa iniciada em campo / Patch disponível (dezembro/2026)
+- **Resumo:** Pesquisadores da HWG Sababa e Equixly demonstraram que a falha de leitura fora dos limites (**IIS2Bleed**) no driver de kernel `HTTP.sys` (ao processar requisições *range* HTTP/2 e HTTP/3) permite vazar memória do heap do IIS, expondo `web.config`, *connection strings* e a chave criptográfica **`machineKey`** do ASP.NET — possibilitando forjar tokens e obter **RCE sem autenticação**. Em 12/12/2026, pesquisadores passaram a observar sondagens ativas em servidores expostos na internet.
 - **Afetados / Correção:** Aplicar os patches de dezembro/2026 do Windows (`HTTP.sys`) e do .NET Framework (para `NemesIIS`), e rotacionar `machineKey` e segredos caso haja suspeita de exposição.
-- **Fontes:** The Hacker News (09/12/2026), CERT-EU
+- **Fontes:** The Hacker News (09/12/2026 e 12/12/2026), CERT-EU
 
 ## 2026-12-08 — Patch Tuesday de dezembro/2026 corrige ~1.300 falhas (sem patch para o zero-day do Exchange)
 - **CVE / Severidade:** ~1.300 CVEs (100+ Críticas, incluindo `CVE-2026-135312` no Narrador e `CVE-2026-20961` no Entra Connect)
