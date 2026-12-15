@@ -7,6 +7,11 @@ tags: [ameacas-incidentes, ransomware, vazamento]
 
 # Ransomware
 
+## 2026-12-14 — Operação Dystopia apreende mais de 300 servidores e € 3 milhões contra o ransomware Akira
+- **Tipo:** Operação Policial / Ransomware (Akira)
+- **Resumo:** A operação internacional **Dystopia** (Europol, Eurojust, DOJ e 13 países, executada em 09/12/2026) derrubou **mais de 300 servidores e domínios** do ransomware **Akira**, apreendeu mais de **€ 3 milhões** em cripto/fiduciário e prendeu na Romênia um administrador ucraniano de 25 anos ligado à infraestrutura *bulletproof* do grupo. Desde março/2023, o Akira é associado a ~€ 355 milhões extorquidos globalmente.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html) (14/12/2026), DOJ, Europol, BleepingComputer
+
 ## 2026-12-14 — Suspeito de operar o ransomware Kazu é preso no Marrocos após operação internacional
 - **Tipo:** Operação Policial / Ransomware (Kazu)
 - **Resumo:** Autoridades marroquinas prenderam um cidadão suspeito de ser operador-chave do grupo de ransomware **Kazu**, em ação conjunta com a Polícia da Nova Zelândia e o **HSI** dos EUA (que também apreendeu domínios e servidores do grupo). O Kazu ganhou notoriedade pelo ataque ao portal de saúde neozelandês **ManageMyHealth** (dezembro/2025, ~100 mil pacientes expostos) e atingiu ao menos 42 organizações governamentais e de infraestrutura crítica no último ano, com resgates entre US$ 40 mil e US$ 500 mil.

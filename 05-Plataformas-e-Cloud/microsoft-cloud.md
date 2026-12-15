@@ -1,11 +1,17 @@
 ---
 tecnologia: Microsoft Cloud e Segurança
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-12-07
+ultima_atualizacao: 2026-12-14
 tags: [plataformas-cloud, zero-day, exploracao-ativa, cisa-kev]
 ---
 
 # Microsoft Cloud e Segurança
+
+## 2026-12-14 — Campanha SoftSeal abusou do Microsoft 365 para falsificar mais de 100 marcas passando por SPF/DMARC/ARC
+- **Tipo:** Campanha Ativa / Segurança de E-mail (Microsoft 365 / Guardio Labs)
+- **Resumo:** A **Guardio Labs** revelou a campanha **SoftSeal**, que enviou dezenas de milhões de e-mails de phishing totalmente autenticados falsificando **101 marcas globais** (como GitHub, Cisco, Accenture, Hilton e UBS) desde outubro/2026. Encadeando um tenant M365 malicioso com *connectors* locais e *Enhanced Filtering* (`-EFSkipLastIP`), os atacantes injetavam IPs legítimos de SPF em cabeçalhos `Received:`, levando o Exchange Online Protection a marcar `spf=pass` e assinar a mensagem com selo criptográfico **ARC** da Microsoft.
+- **Afetados / Correção:** A Microsoft corrigiu o comportamento no **Microsoft Defender for Office 365** em **06/12/2026** (atualização *out-of-band*) e derrubou os tenants envolvidos, sem acesso a dados de clientes.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html) (14/12/2026), Guardio Labs
 
 ## 2026-12-07 — Zero-day no Microsoft Exchange Server (CVE-2026-145693) sob ataque ativo sem patch permanente
 - **CVE / Severidade:** CVE-2026-145693 (Crítica / CVSS 9.3)

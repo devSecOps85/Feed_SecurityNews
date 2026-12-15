@@ -1,11 +1,17 @@
 ---
 tecnologia: Python / Supply Chain (PyPI)
 categoria: Linguagens e Runtimes
-ultima_atualizacao: 2026-12-03
+ultima_atualizacao: 2026-12-14
 tags: [linguagens-runtimes, supply-chain, rce]
 ---
 
 # Python / Supply Chain (PyPI)
+
+## 2026-12-14 — Pacote oficial `zotero-mcp-server` no PyPI foi sequestrado para distribuir malware em Windows e macOS
+- **Tipo:** Cadeia de Suprimentos / Malware em MCP (PyPI)
+- **Resumo:** Pesquisadores da StepSecurity, Endor Labs e Socket revelaram o comprometimento das versões **`0.18.1`** e **`0.18.2`** do pacote Python **`zotero-mcp-server`** no PyPI (que conecta assistentes de IA ao Zotero). Ao comprometer o fluxo oficial de release (mantendo *provenance attestations* válidas do PyPI), os invasores embutiram um *dropper* para **macOS** (com execução remota via AppleScript) e um *loader* ciente de sandbox para **Windows**, acionados automaticamente quando o servidor MCP é iniciado.
+- **Afetados / Correção:** Verificar ambientes imediatamente; fixar na versão segura **`0.18.0`** ou atualizar para release limpa verificada, auditar persistência/conexões e rotacionar credenciais expostas.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html) (14/12/2026), StepSecurity, Endor Labs, Socket
 
 ## 2026-12-03 — Django4Shell: falha no GeoDjango permite escrita arbitrária de arquivos e RCE
 - **CVE / Severidade:** CVE-2026-124827 (Alta / CVSS ~8.8)

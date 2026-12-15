@@ -7,6 +7,16 @@ tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, va
 
 # APTs e Espionagem
 
+## 2026-12-14 — Investigação expõe Kryptos Logic como fornecedora de zero-days para o spyware Predator
+- **Tipo:** Spyware Mercenário / Cadeia de Exploits (Amnesty International / Lighthouse Reports)
+- **Resumo:** O relatório investigativo *"Hidden Exploits"* (**Amnesty International** e **Lighthouse Reports**) identificou a empresa norte-americana **Kryptos Logic** como fornecedora de exploits *zero-day* utilizados pelo spyware **Predator** (Intellexa) em ataques contra jornalistas, opositores e sociedade civil entre 2021 e 2024 (incluindo Grécia, Egito e Angola). A investigação também apontou a britânica Claritas Insight Services (*ToughBrass*) no ecossistema de venda de vulnerabilidades.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html) (14/12/2026), Amnesty International
+
+## 2026-12-14 — Grupo chinês StormBamboo usa iscas das enchentes Nepal-Tibete em phishing com Sliver contra mais de 200 alvos
+- **Tipo:** APT / Espionagem Cibernética (StormBamboo / Evasive Panda / Volexity)
+- **Resumo:** A **Volexity** revelou que o grupo chinês **StormBamboo** (também rastreado como Evasive Panda / Bronze Highland) realizou campanha de *spear-phishing* contra **mais de 200 alvos** (organizações tibetanas, nepalesas e internacionais) usando como isca as enchentes de agosto/2026 na fronteira Nepal-Tibete. Abusando de contas governamentais comprometidas e sites indianos invadidos, os arquivos maliciosos (`.tar.gz` / `.zip`) executavam o *loader* **HEADACHE** para implantar o framework C2 **Sliver**.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) (13/12/2026), Volexity
+
 ## 2026-12-14 — Reino Unido responsabiliza Rússia (FSB Centro 16) por ciberataque ao setor de energia britânico em junho
 - **Tipo:** APT / Atribuição Estatal e Sanções (Reino Unido / Rússia)
 - **Resumo:** O primeiro-ministro britânico **Andy Burnham** atribuiu oficialmente à unidade **Centro 16 do FSB** russo o ciberataque ocorrido em junho de 2026 contra o setor de energia do Reino Unido — operação que teve impacto limitado e não interrompeu o fornecimento elétrico, mas marcou a primeira acusação formal de ataque cibernético ofensivo russo contra infraestrutura britânica. O governo do Reino Unido impôs sanções e congelamento de ativos contra o FSB Centro 16, também ligado ao ataque à rede elétrica da Polônia em dezembro de 2025.
