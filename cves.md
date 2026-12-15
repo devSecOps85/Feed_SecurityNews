@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-12
+ultima_atualizacao: 2026-12-14
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,7 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | `CVE-2026-140097` | JavaScript / Node.js (Vite) | Exploração ativa / CISA KEV / Patch disponível | [javascript-nodejs.md](./02-Linguagens-e-Runtimes/javascript-nodejs.md) |
 | 2026-12-12 | `CVE-2026-0342` | Firewalls (Palo Alto PAN-OS SAML) | Exploração ativa / Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-12 | `CVE-2026-35273` | Violações e Incidentes (FBIJobs.gov / Oracle PeopleSoft) | Explorada em incidente (patch disponível) | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
 | 2026-12-11 | `CVE-2026-105519` | .NET / ASP.NET (Microsoft IIS) | Exploração ativa / Patch emergencial disponível | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |

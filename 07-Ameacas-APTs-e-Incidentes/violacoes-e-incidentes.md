@@ -1,11 +1,42 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-12
+ultima_atualizacao: 2026-12-14
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-14 — Cinco companhias aéreas europeias divulgam vazamentos de dados de passageiros
+- **Tipo:** Incidente / Vazamento de Dados e Supply Chain (Aviação — Europa)
+- **Resumo:** Cinco aéreas europeias reportaram violações distintas em dezembro de 2026: **Ryanair** (~500 mil passageiros), **Jet2** (~75 mil clientes, incluindo dados de pagamento de menos de duas dúzias) e **Virgin Atlantic** (~100 clientes) foram impactadas por uma invasão no provedor de pagamentos **APEXX Global**; a **Wizz Air** sofreu incidente próprio em 10/12 expondo e-mails e hashes de senhas; e a **LOT Polish Airlines** teve dados de reclamações acessados em um prestador externo de serviços.
+- **Fontes:** SecurityWeek (14/12/2026), The Record
+
+## 2026-12-14 — Etherscan confirma invasão de servidores internos via falhas no ASP.NET e IIS (NemesIIS e IIS2Bleed)
+- **CVE / Severidade:** `CVE-2026-142748` (NemesIIS) e `CVE-2026-145705` (IIS2Bleed)
+- **Tipo:** Incidente / Exploração de Vulnerabilidades (Etherscan)
+- **Resumo:** O explorador de blockchain **Etherscan** confirmou que invasores exploraram as falhas recentes no ASP.NET e IIS (`NemesIIS` e `IIS2Bleed`) para comprometer parte de seus servidores internos. Como a plataforma é não custodial, **nenhum fundo de usuário, chave privada ou *seed phrase*** foi comprometido; a empresa aplicou os patches, endureceu a infraestrutura e rotacionou chaves e credenciais.
+- **Fontes:** The Hacker News (14/12/2026)
+
+## 2026-12-14 — SSA corta conexões com estados dos EUA e Trump ordena revisão cibernética federal após ataques com IA
+- **Tipo:** Incidente / Resposta Governamental e Ameaças com IA (EUA)
+- **Resumo:** Diante da onda de ataques assistidos por IA a portais estaduais de seguro-desemprego e serviços públicos em ao menos 17 estados, a **Social Security Administration (SSA)** desconectou temporariamente integrações com sistemas estaduais para proteger dados federais de SSNs, e o presidente **Donald Trump** assinou diretiva (*"Strengthening American Cybersecurity in the Era of Super Intelligence"*) exigindo inventário, varreduras e correção rápida em agências civis federais. Maryland declarou estado de emergência e mobilizou especialistas da Guarda Nacional.
+- **Fontes:** SecurityWeek (14/12/2026), Associated Press
+
+## 2026-12-14 — Deloitte notifica funcionários nos EUA sobre vazamento de dados de folha de pagamento
+- **Tipo:** Incidente / Vazamento de Dados (Deloitte)
+- **Resumo:** A **Deloitte** notificou funcionários nos Estados Unidos sobre um acesso não autorizado ocorrido em **21 de setembro de 2026** (confirmado em 12/11) envolvendo registros internos de folha de pagamento — incluindo nomes, SSNs, datas de nascimento, contas bancárias, remuneração e números de cartões corporativos (sem CVV/validade). A empresa afirmou que dados e sistemas de clientes **não** foram afetados e ofereceu 24 meses de monitoramento de crédito.
+- **Fontes:** SecurityWeek (14/12/2026), BleepingComputer, Help Net Security
+
+## 2026-12-14 — MedCom Solutions sofre vazamento de dados médicos afetando 503.779 pessoas
+- **Tipo:** Incidente / Vazamento de Dados de Saúde (MedCom Solutions)
+- **Resumo:** A **MedCom Solutions** (serviços de faturamento médico na Pensilvânia) notificou ao HHS um vazamento afetando **503.779 pacientes** após invasores exfiltrarem arquivos entre 18 e 22/09/2025 de servidores gerenciados pelo provedor terceirizado **Expedient Data Center**. Os dados expostos incluem nomes, datas de nascimento, SSNs, planos de saúde, prontuários, diagnósticos e tratamentos.
+- **Fontes:** SecurityWeek (14/12/2026)
+
+## 2026-12-14 — RadNet divulga três incidentes cibernéticos envolvendo DeepHealth e eRAD
+- **Tipo:** Incidente / Saúde (RadNet)
+- **Resumo:** Em comunicado à SEC (Form 8-K em 11/12/2026), a rede de diagnóstico por imagem **RadNet** revelou três incidentes entre outubro e dezembro de 2026 ligados à subsidiária **DeepHealth** e ao software **eRAD** em meio ao aumento de tentativas de intrusão com IA: exploração de vulnerabilidade em versão antiga do eRAD (outubro, 1 cliente), comprometimento de servidor de integração terceirizado (novembro) e incidente no ambiente cloud da DeepHealth (dezembro, exigindo isolamento e interrupção temporária de serviços).
+- **Fontes:** SecurityWeek (14/12/2026)
 
 ## 2026-12-12 — Invasão ao portal de empregos do FBI comprometeu dados de ao menos 100 mil pessoas
 - **CVE / Severidade:** CVE-2026-35273 (Oracle PeopleSoft)

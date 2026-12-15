@@ -1,11 +1,16 @@
 ---
 tecnologia: Apps Android
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-08
+ultima_atualizacao: 2026-12-14
 tags: [endpoints-mobile, rce, ia]
 ---
 
 # Apps Android
+
+## 2026-12-14 — Índia exige vinculação obrigatória ao chip SIM no WhatsApp, Telegram e Signal a partir de janeiro de 2027
+- **Tipo:** Regulação / Segurança Mobile (Índia / Mensageria)
+- **Resumo:** O Departamento de Telecomunicações (DoT) da **Índia** determinou que **WhatsApp**, **Telegram** e **Signal** implementem vinculação obrigatória ao **SIM/eSIM** para todas as novas contas a partir de **1º de janeiro de 2027** (e verificação contínua em segundo plano de forma gradual para contas existentes), visando coibir fraudes digitais operadas sem chip após o cadastro inicial via SMS. Aplicativos web/desktop vinculados continuam operando enquanto o aparelho principal mantiver o SIM ativo.
+- **Fontes:** The Hacker News (14/12/2026)
 
 ## 2026-12-08 — Google lança Android 18 Beta 1 com proteção contra ataques de relay NFC e codec PNG em Rust
 - **Tipo:** Plataforma / Segurança Mobile (Android 18 Beta 1)

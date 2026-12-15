@@ -1,11 +1,16 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-12
+ultima_atualizacao: 2026-12-14
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-14 — Reino Unido responsabiliza Rússia (FSB Centro 16) por ciberataque ao setor de energia britânico em junho
+- **Tipo:** APT / Atribuição Estatal e Sanções (Reino Unido / Rússia)
+- **Resumo:** O primeiro-ministro britânico **Andy Burnham** atribuiu oficialmente à unidade **Centro 16 do FSB** russo o ciberataque ocorrido em junho de 2026 contra o setor de energia do Reino Unido — operação que teve impacto limitado e não interrompeu o fornecimento elétrico, mas marcou a primeira acusação formal de ataque cibernético ofensivo russo contra infraestrutura britânica. O governo do Reino Unido impôs sanções e congelamento de ativos contra o FSB Centro 16, também ligado ao ataque à rede elétrica da Polônia em dezembro de 2025.
+- **Fontes:** SecurityWeek (14/12/2026), GOV.UK, The Guardian
 
 ## 2026-12-12 — Microsoft detalha backdoor ShadowWraith do grupo Turla que compila e executa C# diretamente em memória
 - **Tipo:** APT / Espionagem Cibernética (Turla / Secret Blizzard / Storm-2453)

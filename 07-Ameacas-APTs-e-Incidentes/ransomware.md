@@ -1,11 +1,16 @@
 ---
 tecnologia: Ransomware
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-12
+ultima_atualizacao: 2026-12-14
 tags: [ameacas-incidentes, ransomware, vazamento]
 ---
 
 # Ransomware
+
+## 2026-12-14 — Suspeito de operar o ransomware Kazu é preso no Marrocos após operação internacional
+- **Tipo:** Operação Policial / Ransomware (Kazu)
+- **Resumo:** Autoridades marroquinas prenderam um cidadão suspeito de ser operador-chave do grupo de ransomware **Kazu**, em ação conjunta com a Polícia da Nova Zelândia e o **HSI** dos EUA (que também apreendeu domínios e servidores do grupo). O Kazu ganhou notoriedade pelo ataque ao portal de saúde neozelandês **ManageMyHealth** (dezembro/2025, ~100 mil pacientes expostos) e atingiu ao menos 42 organizações governamentais e de infraestrutura crítica no último ano, com resgates entre US$ 40 mil e US$ 500 mil.
+- **Fontes:** SecurityWeek (14/12/2026), The Record, Infosecurity Magazine
 
 ## 2026-12-12 — Autoridades internacionais desmantelam infraestrutura do ransomware Chaos na Operação Checkmate
 - **Tipo:** Operação Policial / Ransomware (Chaos / BlackSuit / Royal)

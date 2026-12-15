@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-12 10:45 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-14 23:25 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -26,6 +26,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-14 | **Vite** (`CVE-2026-140097`, CVSS 9.1) | RCE em servidores dev expostos implanta backdoor em memória visando tokens do Claude Code/Codex (**CISA KEV**); atualizar. | [javascript-nodejs.md](./02-Linguagens-e-Runtimes/javascript-nodejs.md) |
 | 2026-12-12 | **Palo Alto PAN-OS (SAML)** (`CVE-2026-0342`, CVSS 8.3) | Validação SAML inadequada causa DoS e requisições internas sob exploração ativa; aplicar hotfix. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-12 | **Windows HTTP.sys (IIS2Bleed)** (`CVE-2026-145705`, CVSS 7.5) | Vazamento de memória (`machineKey`) em IIS com sondagens ativas em campo; aplicar patch dez/2026. | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
 | 2026-12-11 | **Microsoft IIS** (`CVE-2026-105519`, CVSS 8.1) | Bypass de restrição de acesso em Forms Auth sob exploração ativa; aplicar patch emergencial *out-of-band*. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
@@ -37,7 +38,6 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | 2026-12-09 | **Ivanti Neurons for ITSM** (`CVE-2026-126124`, CVSS 10.0) | Desserialização insegura com RCE sem login sob ataque ativo; aplicar *Nov 2026 Security Patch*. | [ivanti.md](./05-Plataformas-e-Cloud/ivanti.md) |
 | 2026-12-07 | **PingIDM** (`CVE-2026-80325`, `CVE-2026-80326`, CVSS 9.3) | Execução de scripts e escalonamento de privilégios sob exploração ativa e no **CISA KEV**; atualizar e aplicar config obrigatória. | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
 | 2026-12-07 | **Azure API Management (Classic)** (`CVE-2026-139934`, CVSS 9.8) | Bypass de autorização incluído no **CISA KEV**; exige rotação de todos os segredos, chaves e tokens OIDC. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
-| 2026-12-05 | **OpenEMR** (`CVE-2026-24849`, CVSS 9.9 + 4 CVEs) | Exploração ativa automatizada para roubo de credenciais e backdoors; atualizar para `8.5.0+`. | [openemr.md](./05-Plataformas-e-Cloud/openemr.md) |
 
 ---
 
