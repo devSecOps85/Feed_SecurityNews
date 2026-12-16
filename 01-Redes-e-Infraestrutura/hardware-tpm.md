@@ -1,7 +1,7 @@
 ---
 tecnologia: Hardware e TPM
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-12
+ultima_atualizacao: 2026-12-15
 tags: [redes-infra, ia, rce, virtualizacao]
 ---
 
@@ -9,9 +9,9 @@ tags: [redes-infra, ia, rce, virtualizacao]
 
 ## 2026-12-12 — Ledger alerta usuários para moverem fundos após falha de assinatura expor chaves privadas em 8 apps cripto
 - **Tipo:** Vulnerabilidade / Criptografia e Hardware Wallet
-- **Resumo:** A **Ledger** divulgou uma falha crítica na API de aleatoriedade do seu SDK (viés estatístico na geração de *nonces* em assinaturas como Schnorr), que permite reconstruir chaves privadas a partir de dados públicos da blockchain caso o endereço tenha assinado múltiplas transações em versões antigas. Foram afetados 8 aplicativos (Bitcoin Taproot `bc1p` < `2.6.0`, Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi e Solar), com relatos de drenagem de milhões de dólares.
-- **Afetados / Correção:** Atualizar firmware e aplicativos via Ledger Wallet (ex.: Bitcoin app `2.6.0+`) e **transferir imediatamente** os fundos de endereços potencialmente expostos para novas contas ou nova frase de recuperação, pois assinaturas históricas on-chain permanecem vulneráveis.
-- **Fontes:** The Hacker News (12/12/2026), Ledger
+- **Resumo:** A **Ledger** divulgou uma falha crítica na função de aleatoriedade `cx_bn_rng()` do Ledger OS/SDK (os 6 bits menos significativos retornavam sempre `000001`), permitindo reconstruir chaves privadas a partir de assinaturas públicas na blockchain após cerca de 52 assinaturas. Em **15/12/2026**, estudo acadêmico (Fraunhofer SIT e Ruhr University Bochum, aceito no NDSS 2027) analisou ~310 milhões de assinaturas Bitcoin **Taproot** (`bc1p`) e recuperou **678 chaves privadas** com viés de 6 bits no *nonce* que detinham **102,83 BTC** (além de >400 mil chaves na Cardano e chaves com reuso de *nonce* na Solana esvaziadas em junho). Foram afetados 8 apps na Ledger (Bitcoin < `2.6.0`, Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi e Solar).
+- **Afetados / Correção:** Atualizar firmware e aplicativos via Ledger Wallet (ex.: Bitcoin app `2.6.0+`, corrigido em 12/11/2026) e **transferir imediatamente** os fundos de endereços `bc1p` que assinaram transações antes da atualização para uma nova conta ou nova frase de recuperação, pois assinaturas históricas on-chain permanecem vulneráveis.
+- **Fontes:** The Hacker News (12/12/2026 e [15/12/2026](https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html)), Ledger, Fraunhofer SIT
 
 ## 2026-12-12 — Ataque "Etherscape" da Intel transforma placas de rede SR-IOV em rota de escape de VM
 - **Tipo:** Pesquisa / Virtualização e Hardware (Intel INT31)

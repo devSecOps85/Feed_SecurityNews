@@ -1,11 +1,18 @@
 ---
 tecnologia: Apple (iOS / iPadOS / macOS)
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-11
+ultima_atualizacao: 2026-12-15
 tags: [endpoints-mobile, ia]
 ---
 
 # Apple (iOS / iPadOS / macOS)
+
+## 2026-12-15 — Apple iOS 27.3 reintroduz por regressão falha do iCloud Private Relay que vaza o IP real
+- **CVE / Severidade:** CVE-2026-65352 (Média / CVSS 4.3)
+- **Status:** Regressão sem novo patch no iOS 27.3 / Mitigação disponível (*Lockdown Mode*)
+- **Resumo:** Ao lançar o **iOS 27.3** com correções de segurança, melhorias na Siri AI e *Global Privacy Control* no Safari, a Apple acabou reintroduzindo por regressão a falha `CVE-2026-65352` no **WebKit** (originalmente corrigida no iOS 26.6.1 / macOS 26.6.2). Segundo os pesquisadores Talal Haj Bakry e Tommy Mysk, alterações no suporte a proxy do **WebTransport** restauraram o comportamento em que sites conseguem descobrir o endereço IP real do dispositivo mesmo com o **iCloud Private Relay** ativado.
+- **Afetados / Correção:** Afeta **iOS 27.3** (versões `26.6.1` até `27.2.1` permaneciam corrigidas). Enquanto a Apple não publica nova atualização de correção, recomenda-se habilitar o **Modo de Bloqueio (*Lockdown Mode*)**, que desativa o WebTransport.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html) (15/12/2026)
 
 ## 2026-12-11 — Spyware da Paragon infecta iPhone de líder da oposição tailandês e sobrevive a reinicializações e updates do iOS
 - **Tipo:** Spyware Mercenário / Mobile (Paragon / Citizen Lab)

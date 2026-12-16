@@ -1,11 +1,33 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-14
+ultima_atualizacao: 2026-12-16
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-16 — Trend Micro sofre vazamento no portal de parceiros após exploração da falha NemesIIS (CVE-2026-142748)
+- **CVE / Severidade:** `CVE-2026-142748` (NemesIIS)
+- **Tipo:** Incidente / Exploração de Vulnerabilidade (Trend Micro)
+- **Resumo:** A **Trend Micro** divulgou que atacantes exploraram a vulnerabilidade crítica **NemesIIS** (ver [dotnet-aspnet.md](../02-Linguagens-e-Runtimes/dotnet-aspnet.md)) em um de seus servidores IIS antes da contenção completa, roubando nomes de usuário, senhas, nomes, e-mails e empresas associados ao seu **portal de parceiros** no Japão. A empresa afirmou ter identificado e protegido mais de 50 mil ativos potencialmente vulneráveis, redefinido todas as senhas expostas, notificado autoridades/clientes e descartado impacto em produtos, contratos ou infraestrutura SaaS de proteção.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/) (16/12/2026), Trend Micro, ITmedia
+
+## 2026-12-16 — Onda de ciberataques atinge seguradoras dos EUA (MetLife, Athene e Allstate)
+- **Tipo:** Incidente / Setor Financeiro e Seguros (EUA)
+- **Resumo:** Três grandes seguradoras norte-americanas revelaram intrusões recentes em meio a uma onda no setor (que já havia atingido Principal Financial Group e um fornecedor da Liberty Mutual): a **MetLife** confirmou exposição de dados em portais de benefícios em grupo (detectada em 18/11); a **Athene** relatou invasão detectada em 09/12 com provável acesso a dados pessoais de grande volume de clientes; e a **Allstate** atribuiu a atividade suspeita detectada em 18/11 a ataques impulsionados por **IA**, sofrendo interrupções operacionais nacionais desde 23/11 (com estimativa de US$ 10 milhões em reembolsos a agências corretoras).
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/) (16/12/2026), Insurance Journal
+
+## 2026-12-16 — Missouri declara emergência e Virgínia mobiliza Guarda Nacional após onda de ataques a governos estaduais
+- **Tipo:** Incidente / Setor Público e Resposta Estatal (EUA)
+- **Resumo:** Dando sequência à crise nos portais estaduais de seguro-desemprego (ver [[#2026-12-14 — SSA corta conexões com estados dos EUA e Trump ordena revisão cibernética federal após ataques com IA]]), ao menos sete estados mantêm serviços afetados (com o Kansas fora do ar desde 08/12). O governador do **Missouri** (Mike Kehoe) decretou estado de emergência até março para acelerar contratações cibernéticas, citando a rápida evolução de ameaças com IA, enquanto a governadora da **Virgínia** (Abigail Spanberger) mobilizou especialistas da Guarda Nacional e anunciou um novo *cyber center* estadual após revelar que um segundo ataque distinto invadiu oito sistemas em quatro agências e um fornecedor (contido sem vazamento de dados pessoais).
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/) (16/12/2026), Associated Press
+
+## 2026-12-15 — Ataque de supply chain ao projeto Bex (bex-co/bex) vaza segredos em logs públicos do GitHub Actions
+- **Tipo:** Incidente / Cadeia de Suprimentos (*Supply Chain* / CI-CD)
+- **Resumo:** Pesquisadores da **Socket** e da **StepSecurity** revelaram um ataque à cadeia de suprimentos contra a plataforma *open-source* de deploy **Bex** (`bex-co/bex`, ~2 mil estrelas no GitHub), usando a identidade do mantenedor (`puncsky`) e o app `bex-co[bot]` em três estágios. Os commits maliciosos injetaram ganchos em scripts de CI para coletar credenciais (`kubeconfig`, `kubectl get secrets`, tokens da Hetzner Cloud e chaves privadas `age`) e **adulteraram o redator de logs do repositório (`public_log.py`)** para imprimir os segredos codificados em Base64 (`EXFILB64::`), `.HEX`, `.REV` e `.DOT` diretamente nos logs públicos do **GitHub Actions** — burlando o mascaramento nativo sem exigir conexões de saída. O padrão de *workflow* tem forte semelhança com os ataques recentes à **Redis** e **HashiCorp**.
+- **Afetados / Correção:** Tratar todo segredo acessível aos *workflows* afetados como comprometido e rotacioná-lo; auditar logs históricos de CI em busca de `EXFILB64::` ou sequências Base64 anômalas e considerar logs públicos de build como canal de exfiltração no modelo de ameaças.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html) (15/12/2026), Socket, StepSecurity
 
 ## 2026-12-14 — Cinco companhias aéreas europeias divulgam vazamentos de dados de passageiros
 - **Tipo:** Incidente / Vazamento de Dados e Supply Chain (Aviação — Europa)

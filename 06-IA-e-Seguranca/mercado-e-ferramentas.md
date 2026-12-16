@@ -1,11 +1,26 @@
 ---
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-12
+ultima_atualizacao: 2026-12-16
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Mercado e Ferramentas de IA e Segurança
+
+## 2026-12-16 — Cyera capta US$ 1 bilhão em Série H e atinge valuation de US$ 20 bilhões
+- **Tipo:** Mercado / Investimento (Série H)
+- **Resumo:** A plataforma de segurança de dados e identidade **Cyera** captou **US$ 1 bilhão** em rodada Série H liderada pela Cyberstarts (com Accel, Blackstone, Coatue, Goldman Sachs, Sequoia e Temasek), alcançando *valuation* de **US$ 20 bilhões** e somando US$ 2,4 bilhões levantados em 2026. Os recursos impulsionarão a plataforma Omni — que integra DSPM sem agentes, DLP, *Cyera Identity* (após aquisição da Oasis Security) e *Agent Guardian* / *Cy Agents* para inventariar, aplicar políticas, bloquear ações arriscadas e executar *red teaming* em agentes de IA.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/) (16/12/2026)
+
+## 2026-12-15 — Doppel atinge valuation de US$ 1,25 bilhão com Série D de US$ 150 milhões
+- **Tipo:** Mercado / Investimento (Série D)
+- **Resumo:** A **Doppel**, plataforma de defesa contra engenharia social nativa em IA (*Social Engineering Defense*), levantou **US$ 150 milhões** em rodada Série D liderada pela 9Yards Capital (com Sony Innovation Fund, a16z e Bessemer), atingindo *valuation* de **US$ 1,25 bilhão**. A solução mapeia e derruba infraestrutura maliciosa e usa agentes baseados no **Claude** com atualização automática de detecções contra *phishing*, fraude e personificação gerados por IA.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/) (15/12/2026)
+
+## 2026-12-15 — Aurascape levanta US$ 55 milhões em Série B para segurança de IA corporativa e shadow AI
+- **Tipo:** Mercado / Investimento (Série B)
+- **Resumo:** A startup **Aurascape** captou **US$ 55 milhões** em rodada Série B co-liderada por Seligman Ventures e Mayfield (ultrapassando US$ 100 milhões captados) e lançou a *Zero Bypass AI Security Platform*. A solução intercepta tráfego de rede, endpoints e APIs para decodificar prompts, respostas e chamadas de ferramentas (*tool calls*), aplicando políticas corporativas tanto em apps de IA aprovados quanto em *shadow AI* e agentes locais ou em nuvem.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/) (15/12/2026)
 
 ## 2026-12-12 — IBM projeta receita de US$ 30 bilhões em computação quântica e acelera migração para criptografia pós-quântica
 - **Tipo:** Mercado / Estratégia (IBM / PQC)

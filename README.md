@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-14 23:45 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-16 11:12 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -27,6 +27,10 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-16 | **SAP NetWeaver AS ABAP** (`CVE-2026-120017`, CVSS 10.0) | Bypass de autenticação SAML 2.0 permite personificar `DDIC`/`SAP*` sob exploração ativa; aplicar patch nov/2026. | [sap.md](./05-Plataformas-e-Cloud/sap.md) |
+| 2026-12-16 | **VMware vCenter Server** (`CVE-2026-123903`, CVSS 9.8) | Bypass no `vmdir` incluído no **CISA KEV** (prazo 18/12) após ataque assistido por IA com roubo de chave SAML; atualizar (`VMSA-2026-0011`). | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
+| 2026-12-16 | **ONLYOFFICE Workspace** (`CVE-2026-142119`, CVSS 9.8) | RCE sem autenticação via `ViewState` no Mono/Linux explorada como zero-day e incluída no **CISA KEV**; atualizar para `12.9.0+`. | [onlyoffice.md](./05-Plataformas-e-Cloud/onlyoffice.md) |
+| 2026-12-15 | **Citrix NetScaler SVM** (`CVE-2026-141110`, CVSS 9.4) | Bypass de autenticação explorado ativamente por suspeito agente de IA para roubo de configs; aplicar builds dez/2026. | [citrix.md](./01-Redes-e-Infraestrutura/citrix.md) |
 | 2026-12-14 | **Vite** (`CVE-2026-140097`, CVSS 9.1) | RCE em servidores dev expostos implanta backdoor em memória visando tokens do Claude Code/Codex (**CISA KEV**); atualizar. | [javascript-nodejs.md](./02-Linguagens-e-Runtimes/javascript-nodejs.md) |
 | 2026-12-12 | **Palo Alto PAN-OS (SAML)** (`CVE-2026-0342`, CVSS 8.3) | Validação SAML inadequada causa DoS e requisições internas sob exploração ativa; aplicar hotfix. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-12 | **Windows HTTP.sys (IIS2Bleed)** (`CVE-2026-145705`, CVSS 7.5) | Vazamento de memória (`machineKey`) em IIS com sondagens ativas em campo; aplicar patch dez/2026. | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
@@ -35,10 +39,8 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | 2026-12-10 | **Linux Kernel** (`CVE-2026-52910`) | *Race condition* no `BPF reuseport` explorada com auxílio de LLMs e incluída no **CISA KEV**; atualizar kernel. | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-10 | **Cisco Secure Email Gateway** (`CVE-2026-131530`, SIR Crítica) | Injeção de comandos no motor Anti-Spam dá acesso `root` remoto; atualizar para `3.13.3-118+`. | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
 | 2026-12-10 | **F5 BIG-IP APM / AI Guardrails** (`CVE-2026-145717`, `CVE-2026-144435`) | RCE no BIG-IP APM e SSRF no **CISA KEV** sob exploração ativa; aplicar boletim `K000163962`. | [nginx-f5.md](./01-Redes-e-Infraestrutura/nginx-f5.md) |
-| 2026-12-09 | **ASP.NET NemesIIS** (`CVE-2026-142748`, CVSS 9.8) | RCE sem autenticação em IIS via 1 requisição HTTP sob exploração ativa; aplicar patch dez/2026 do .NET. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
+| 2026-12-09 | **ASP.NET NemesIIS** (`CVE-2026-142748`, CVSS 9.8) | RCE sem autenticação em IIS sob exploração em massa (3.722+ servidores, worm **Autohunt**, invasão da **Trend Micro** e ransomware); aplicar patch dez/2026 do .NET. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
 | 2026-12-09 | **Ivanti Neurons for ITSM** (`CVE-2026-126124`, CVSS 10.0) | Desserialização insegura com RCE sem login sob ataque ativo; aplicar *Nov 2026 Security Patch*. | [ivanti.md](./05-Plataformas-e-Cloud/ivanti.md) |
-| 2026-12-07 | **PingIDM** (`CVE-2026-80325`, `CVE-2026-80326`, CVSS 9.3) | Execução de scripts e escalonamento de privilégios sob exploração ativa e no **CISA KEV**; atualizar e aplicar config obrigatória. | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
-| 2026-12-07 | **Azure API Management (Classic)** (`CVE-2026-139934`, CVSS 9.8) | Bypass de autorização incluído no **CISA KEV**; exige rotação de todos os segredos, chaves e tokens OIDC. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
 
 ---
 
@@ -74,6 +76,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [MySQL (`mysql.md`)](./03-Bancos-de-Dados/mysql.md)
 - [Oracle (`oracle.md`)](./03-Bancos-de-Dados/oracle.md)
 - [PostgreSQL (`postgresql.md`)](./03-Bancos-de-Dados/postgresql.md)
+- [Redis (`redis.md`)](./03-Bancos-de-Dados/redis.md)
 
 ### 04. Endpoints, Browsers e Mobile
 - [Apple iOS / macOS (`apple-ios-macos.md`)](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md)
@@ -89,11 +92,13 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Drupal (`drupal.md`)](./05-Plataformas-e-Cloud/drupal.md)
 - [Docker Sandboxes (`docker.md`)](./05-Plataformas-e-Cloud/docker.md)
 - [GeoServer (`geoserver.md`)](./05-Plataformas-e-Cloud/geoserver.md)
+- [GitLab (`gitlab.md`)](./05-Plataformas-e-Cloud/gitlab.md)
 - [JetBrains TeamCity (`jetbrains.md`)](./05-Plataformas-e-Cloud/jetbrains.md)
 - [Linux KVM (`linux-kvm.md`)](./05-Plataformas-e-Cloud/linux-kvm.md)
 - [Microsoft Cloud e Segurança (`microsoft-cloud.md`)](./05-Plataformas-e-Cloud/microsoft-cloud.md)
 - [Mitel MiCollab (`mitel.md`)](./05-Plataformas-e-Cloud/mitel.md)
 - [N-able (`n-able.md`)](./05-Plataformas-e-Cloud/n-able.md)
+- [ONLYOFFICE Workspace (`onlyoffice.md`)](./05-Plataformas-e-Cloud/onlyoffice.md)
 - [OpenEMR (`openemr.md`)](./05-Plataformas-e-Cloud/openemr.md)
 - [RabbitMQ (`rabbitmq.md`)](./05-Plataformas-e-Cloud/rabbitmq.md)
 - [SAP NetWeaver (`sap.md`)](./05-Plataformas-e-Cloud/sap.md)

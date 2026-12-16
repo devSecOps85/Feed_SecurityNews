@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-14
+ultima_atualizacao: 2026-12-16
 tags: [cves, historico, referencia]
 ---
 
@@ -11,11 +11,16 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-16 | `CVE-2026-127507, CVE-2026-127506, CVE-2026-98432` | Oracle (Database / CSPU dez/2026) | Demo pública (sem exploração ativa confirmada) / Patch disponível | [oracle.md](./03-Bancos-de-Dados/oracle.md) |
+| 2026-12-16 | `CVE-2026-151084` | GitLab (Image::ExifTool) | Patch disponível | [gitlab.md](./05-Plataformas-e-Cloud/gitlab.md) |
+| 2026-12-16 | `CVE-2026-120017` | SAP NetWeaver (AS ABAP) | Exploração ativa / Patch disponível (nov/2026) | [sap.md](./05-Plataformas-e-Cloud/sap.md) |
+| 2026-12-16 | `CVE-2026-142119` | ONLYOFFICE Workspace | Exploração ativa (zero-day) / CISA KEV (BOD 26-04 — prazo 18/12) / Patch disponível | [onlyoffice.md](./05-Plataformas-e-Cloud/onlyoffice.md) |
+| 2026-12-15 | `CVE-2026-65352` | Apple (iOS 27.3 / WebKit) | Regressão sem novo patch no iOS 27.3 / Mitigação (*Lockdown Mode*) | [apple-ios-macos.md](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md) |
 | 2026-12-14 | `CVE-2026-140097` | JavaScript / Node.js (Vite) | Exploração ativa / CISA KEV / Patch disponível | [javascript-nodejs.md](./02-Linguagens-e-Runtimes/javascript-nodejs.md) |
 | 2026-12-12 | `CVE-2026-0342` | Firewalls (Palo Alto PAN-OS SAML) | Exploração ativa / Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-12 | `CVE-2026-35273` | Violações e Incidentes (FBIJobs.gov / Oracle PeopleSoft) | Explorada em incidente (patch disponível) | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
 | 2026-12-11 | `CVE-2026-105519` | .NET / ASP.NET (Microsoft IIS) | Exploração ativa / Patch emergencial disponível | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
-| 2026-12-11 | `CVE-2026-141110, CVE-2026-141122, CVE-2026-141123, CVE-2026-141111, CVE-2026-141112, CVE-2026-141113` | Citrix NetScaler | Patch disponível | [citrix.md](./01-Redes-e-Infraestrutura/citrix.md) |
+| 2026-12-11 | `CVE-2026-141110, CVE-2026-141122, CVE-2026-141123, CVE-2026-141111, CVE-2026-141112, CVE-2026-141113` | Citrix NetScaler | Exploração ativa (`CVE-2026-141110`) / PoC pública / Patch disponível | [citrix.md](./01-Redes-e-Infraestrutura/citrix.md) |
 | 2026-12-11 | `CVE-2026-56164` | APTs e Espionagem (Plume Castle / SharePoint) | Zero-day explorado pré-patch (julho/2026) | [apts-espionagem.md](./07-Ameacas-APTs-e-Incidentes/apts-espionagem.md) |
 | 2026-12-10 | `CVE-2026-147577` | Firewalls (FortiManager / FortiAnalyzer) | Exploração ativa / CISA KEV / Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-10 | `CVE-2026-52910` | Linux Kernel (BPF reuseport) | Exploração ativa / CISA KEV (BOD 26-04) / Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
@@ -23,7 +28,7 @@ tags: [cves, historico, referencia]
 | 2026-12-10 | `CVE-2026-145717, CVE-2026-144435` | NGINX e F5 (BIG-IP APM / AI Guardrails) | Exploração ativa / CISA KEV / Patch disponível | [nginx-f5.md](./01-Redes-e-Infraestrutura/nginx-f5.md) |
 | 2026-12-10 | `CVE-2026-137827` | Apache e Atlassian (HTTP Server 2.4.72) | Patch disponível | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
 | 2026-12-10 | `CVE-2026-136270` | Linux Kernel (glibc) | Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
-| 2026-12-09 | `CVE-2026-142748` | .NET / ASP.NET (NemesIIS) | Exploração ativa / PoC pública / Patch disponível | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
+| 2026-12-09 | `CVE-2026-142748` | .NET / ASP.NET (NemesIIS) | Exploração ativa em massa (worm Autohunt) / PoC pública / Patch disponível | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
 | 2026-12-09 | `CVE-2026-145705` | Windows (IIS2Bleed / HTTP.sys) | Patch disponível (dezembro/2026) | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
 | 2026-12-09 | `CVE-2026-126124, CVE-2026-141275, CVE-2026-126125, CVE-2026-126126, CVE-2026-126127` | Ivanti (ITSM / vTM) | Exploração ativa / Patch disponível | [ivanti.md](./05-Plataformas-e-Cloud/ivanti.md) |
 | 2026-12-09 | `CVE-2026-137823, CVE-2026-103632` | Firewalls (WatchGuard) | Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
@@ -65,7 +70,7 @@ tags: [cves, historico, referencia]
 | 2026-11-25 | `CVE-2026-132165` | Drupal | ** Exploração ativa / CISA KEV (prazo 27/11/2026) / Patch disponível | [drupal.md](./05-Plataformas-e-Cloud/drupal.md) |
 | 2026-11-24 | `CVE-2026-134814` | JavaScript / Node.js | ** Patch disponível | [javascript-nodejs.md](./02-Linguagens-e-Runtimes/javascript-nodejs.md) |
 | 2026-11-24 | `CVE-2026-108398, CVE-2026-87268` | Windows | ** Patch disponível (outubro e setembro de 2026) | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
-| 2026-11-24 | `CVE-2026-123903, CVE-2026-123910, CVE-2026-123911, CVE-2026-123912` | VMware vCenter | ** Patch disponível | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
+| 2026-11-24 | `CVE-2026-123903, CVE-2026-123910, CVE-2026-123911, CVE-2026-123912` | VMware vCenter | ** Exploração ativa (`CVE-2026-123903`) / CISA KEV (BOD 26-04 — prazo 18/12) / PoC pública / Patch disponível | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
 | 2026-11-24 | `CVE-2026-82981, CVE-2026-82979, CVE-2026-93700` | WHMCS | ** Patch disponível | [whmcs.md](./05-Plataformas-e-Cloud/whmcs.md) |
 | 2026-11-23 | `CVE-2026-131914` | .NET / ASP.NET | ** Exploração ativa / CISA KEV / Sem patch (biblioteca descontinuada) | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
 | 2026-11-23 | `CVE-2026-125396` | Ghostscript | ** PoC pública / Patch disponível | [ghostscript.md](./02-Linguagens-e-Runtimes/ghostscript.md) |

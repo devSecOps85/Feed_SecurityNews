@@ -1,11 +1,16 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-14
+ultima_atualizacao: 2026-12-16
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-16 — Novo wiper UEFI em Rust chamado RandReaper mira empresa israelense ligada ao setor de defesa
+- **Tipo:** APT / Malware Destrutivo (Rusty Boots / Irã — ESET)
+- **Resumo:** A **ESET** revelou que um grupo alinhado ao Irã rastreado como **Rusty Boots** utilizou um *wiper* UEFI escrito em Rust chamado **RandReaper** contra uma empresa israelense de manufatura e construção com vínculos militares (ataque ocorrido no fim de março de 2026). Em sistemas BIOS legado, o instalador sobrescreve o disco físico (`\\.\PhysicalDrive0`) e o MBR com mensagem de destruição; em máquinas **UEFI**, implanta o binário RandReaper para sobrescrever todos os dispositivos de bloco usando números aleatórios via instrução `RDRAND` da CPU e altera o papel de parede com aviso em hebraico. Embora não assinado — sendo bloqueado se o **UEFI Secure Boot** estiver ativo —, o caso evidencia ataques destrutivos de pré-boot mesmo por operadores menos sofisticados.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html) (16/12/2026), ESET
 
 ## 2026-12-14 — Investigação expõe Kryptos Logic como fornecedora de zero-days para o spyware Predator
 - **Tipo:** Spyware Mercenário / Cadeia de Exploits (Amnesty International / Lighthouse Reports)
