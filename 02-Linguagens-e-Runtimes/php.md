@@ -1,11 +1,18 @@
 ---
 tecnologia: PHP
 categoria: Linguagens e Runtimes
-ultima_atualizacao: 2026-11-20
+ultima_atualizacao: 2026-12-17
 tags: [linguagens-runtimes, rce]
 ---
 
 # PHP
+
+## 2026-12-17 — PHP corrige 15 falhas, incluindo 5 críticas de RCE/SQLi em mod_php e locales legados
+- **CVE / Severidade:** Críticas (CVSS 4.0): CVE-2026-151070 (9.3 — SQLi em `gb18030`), CVE-2026-150630 (9.2 — UAF `mod_php` desde 2003), CVE-2026-151113 (9.2 — UAF `mod_php` desde 2005), CVE-2026-150691 (9.2 — OPcache JIT) e CVE-2026-128988 (9.2 — injeção de comandos em `escapeshellcmd()`/`mail()` desde 2008); Altas: CVE-2024-8928 (8.7), CVE-2026-150185 (8.7) e CVE-2026-150739 (8.2)
+- **Status:** Patch disponível (sem exploração ativa relatada)
+- **Resumo:** O projeto PHP corrigiu **15 vulnerabilidades** em todas as versões suportadas, incluindo **5 críticas** (que exigem configurações não padrão ou cenários incomuns). Duas falhas de *use-after-free* no módulo **`mod_php`** do Apache (`CVE-2026-150630` via `virtual()`/SSI e `CVE-2026-151113` via sub-requisição de erro em upload) datavam de 2003 e 2005 e permitem derrubar workers ou executar código; `CVE-2026-128988` e `CVE-2026-151070` exploram *charsets* multibyte legados (`GBK`, `Big5`, `Shift_JIS`, `gb18030`) para burlar funções de escape de shell/SQL (PHP-FPM e `utf8mb4` com *prepared statements* do servidor não são afetados).
+- **Afetados / Correção:** Atualizar imediatamente para **PHP `8.2.37`, `8.3.38`, `8.4.29`, `8.5.14` ou `8.6.1`** (e atualizar a biblioteca externa do cliente MySQL se usada com `PDO_MySQL`, além da cópia estática `status.html` do PHP-FPM se exposta).
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html) (17/12/2026 e [aviso prévio](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)), PHP Foundation
 
 ## 2026-11-20 — phpAfterShell: falha crítica em sessões em arquivo do PHP permite RCE
 - **CVE / Severidade:** CVE-2026-126714 (Crítica / CVSS 4.0: 9.2)

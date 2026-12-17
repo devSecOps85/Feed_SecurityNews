@@ -1,11 +1,16 @@
 ---
 tecnologia: CISO e Estratégia
 categoria: Gestão e Governança
-ultima_atualizacao: 2026-12-03
+ultima_atualizacao: 2026-12-17
 tags: [gestao-governanca, exploracao-ativa, sem-patch, ia]
 ---
 
 # CISO e Estratégia
+
+## 2026-12-17 — 7 previsões para 2027 diante de ataques em velocidade de máquina (SANS)
+- **Tipo:** Análise / Estratégia e Gestão de Riscos (Ed Skoudis / SANS)
+- **Resumo:** Em análise sobre a aceleração ofensiva por IA (como exploração de falhas em horas pós-patch), **Ed Skoudis** (SANS Technology Institute) aponta sete mudanças prioritárias para 2027: migração de *pentests* pontuais para **VulnOps** contínuo; avaliação de **caminhos de ataque** encadeados além de scores CVSS isolados; medição de **tempo até redução de risco** (isolamento, controle compensatório) em vez de apenas tempo até o patch; e delegação prévia de **autoridade decisória** pelo conselho para que equipes de segurança atuem em velocidade de máquina sem gargalos burocráticos de aprovação.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html) (17/12/2026), SANS Technology Institute
 
 ## 2026-12-03 — Relatório Salarial de CISOs 2026: porte da empresa pesa mais que IA na remuneração
 - **Tipo:** Mercado / Carreira (SecurityWeek)

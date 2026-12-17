@@ -1,11 +1,24 @@
 ---
 tecnologia: Apps Android
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-14
-tags: [endpoints-mobile, rce, ia]
+ultima_atualizacao: 2026-12-17
+tags: [endpoints-mobile, rce, ia, exploracao-ativa, supply-chain]
 ---
 
 # Apps Android
+
+## 2026-12-17 — Exploit ligado à Candiru permitia execução zero-click no WeChat para Android via pedido de amizade
+- **CVE / Severidade:** CVE-2026-51936 (SQLCipher) + cadeia de 6 falhas no WeChat
+- **Status:** Exploração ativa pré-patch / Corrigido em outubro/2026
+- **Resumo:** O **Citizen Lab** reconstruiu uma cadeia de exploração *zero-click* no **WeChat para Android** ligada à fornecedora israelense de spyware **Candiru** (com logs de disparos contra números em Israel, Finlândia, China e Iêmen). Sem que a vítima precisasse aceitar uma solicitação de amizade, uma URL de avatar manipulada explorava falha de injeção nos servidores do WeChat e duas falhas de SQLi no app (incluindo `CVE-2026-51936` no **SQLCipher** < `4.15.0`), permitindo gravar downloads via *path traversal* e carregar uma versão maliciosa do componente web `XWeb` ao abrir o aplicativo.
+- **Afetados / Correção:** A Tencent aplicou correções no servidor (08/10/2026) e no cliente Android (`8.0.79 #8301` e `8.0.80` em 28/10/2026). Garantir que o WeChat esteja na versão **8.0.80 ou superior**.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html) (17/12/2026), Citizen Lab, WIRED
+
+## 2026-12-16 — Alemanha usa o próprio backdoor Keenadu para alertar tablets Android infectados na tela
+- **Tipo:** Supply Chain / Firmware Android (BSI / Keenadu)
+- **Resumo:** O órgão cibernético alemão (**BSI**) realizou *sinkholing* dos servidores de controle do backdoor pré-instalado **Keenadu** e passou a enviar comandos diretamente pela conexão sequestrada para exibir um banner de alerta na tela dos tablets Android infectados (presente em >220 mil dispositivos segundo a Kaspersky, embutido de fábrica no firmware/Zygote de modelos de baixo custo como Alldocube, BLU e Ulefone). O alerta não pede senhas nem cliques e não remove o malware, que sobrevive a *factory resets* e antivírus.
+- **Afetados / Correção:** Em aparelhos suspeitos ou alertados, desconectar Wi-Fi/dados móveis, não inserir senhas/dados bancários, trocar senhas de um dispositivo confiável e instalar firmware limpo oficial do fabricante (ou substituir o aparelho).
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) (16/12/2026), BSI, Kaspersky, Sophos
 
 ## 2026-12-14 — Índia exige vinculação obrigatória ao chip SIM no WhatsApp, Telegram e Signal a partir de janeiro de 2027
 - **Tipo:** Regulação / Segurança Mobile (Índia / Mensageria)

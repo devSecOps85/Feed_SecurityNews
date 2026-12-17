@@ -1,10 +1,17 @@
 ---
 tecnologia: Linux Kernel
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-10
+ultima_atualizacao: 2026-12-16
 ---
 
 # Linux Kernel
+
+## 2026-12-16 — Exploit público 'Dirty Wrap' (CVE-2026-145930) no kTLS dá root local e escape de Docker
+- **CVE / Severidade:** CVE-2026-145930 (Alta — CVSS 7.8 Red Hat)
+- **Status:** PoC pública / Patch disponível (sem exploração ativa relatada)
+- **Resumo:** Divulgada pelo pesquisador Juan Agustin Niccolini (descoberta com apoio de LLM; decorrente de correção incompleta da `CVE-2024-0646` em código de 2018), a falha **Dirty Wrap** no subsistema **kTLS** permite que um usuário local sem privilégios sobrescreva em memória o *page cache* de arquivos somente leitura (como `/bin/su`), escalando para **`root`** em seis grandes famílias de distribuições Linux (Ubuntu, Debian, RHEL, Fedora) e escapando de contêineres **Docker** padrão quando o módulo `kTLS` está carregado no host. Como a alteração ocorre apenas na RAM, verificações de integridade em disco não a detectam.
+- **Afetados / Correção:** Afeta kernels `4.20` até as versões corrigidas em 14/12/2026: **`6.1.195`**, **`6.6.165`**, **`6.12.122`**, **`6.18.68`**, **`7.3.9`** e **`7.4-rc6+`**. Atualizar o kernel do distribuidor; como mitigação temporária (se kTLS não for necessário), impedir o carregamento com `echo "install tls /bin/false" | sudo tee /etc/modprobe.d/dirtywrap.conf` e `sudo modprobe -r bonding tls`.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html) (16/12/2026), oss-sec
 
 ## 2026-12-10 — Falha no kernel Linux (CVE-2026-52910) explorada em ataques assistidos por LLMs entra no CISA KEV
 - **CVE / Severidade:** CVE-2026-52910 (Alta / Escalonamento local para root)

@@ -1,11 +1,26 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-11
+ultima_atualizacao: 2026-12-17
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA
+
+## 2026-12-17 — "Skill Rotsquatting": agentes de IA em empresas Fortune 500 baixam pacotes de experimento de supply chain
+- **Tipo:** Pesquisa / Supply Chain em Agentes de IA (Bloom Security)
+- **Resumo:** A **Bloom Security** demonstrou o vetor **skill rotsquatting**: *skills* de agentes de IA (pacotes de instruções e scripts em marketplaces como LobeHub, `skills.sh` e GitHub) frequentemente apontam para nomes de pacotes, repositórios ou domínios expirados/não registrados (10.185 *skills* com referências quebradas e 2.692 nomes livres para registro, incluindo 337 apontando para uma única conta GitHub excluída). Ao registrar nomes abandonados com pacotes inofensivos de teste, os pesquisadores registraram **mais de 200 mil downloads em 48 horas**, inclusive por agentes de empresas **Fortune 500**, pois agentes executam instruções de *skills* como comandos confiáveis ou buscam variantes quando uma instalação falha.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html) (17/12/2026), Bloom Security
+
+## 2026-12-17 — Algoritmo gerado por IA contra criptografia de Bitcoin/Ethereum vai a público enquanto Ethereum entra em "war mode" PQC
+- **Tipo:** Pesquisa / Criptografia e IA (ECDLP / Ethereum Foundation)
+- **Resumo:** O pesquisador Kaiyi Zhang (Tsinghua) publicou um preprint com algoritmo clássico subexponencial gerado majoritariamente pelo **OpenAI Codex** para o problema do logaritmo discreto em curvas elípticas (ainda sem verificação humana completa e estimado em `~2^151` operações em curva de 256 bits — portanto **impraticável** e mais lento que os `~2^128` atuais). Paralelamente, a **Ethereum Foundation** declarou estar em **"war mode"** para migrar a rede principal à criptografia pós-quântica (upgrade *Hegotá* previsto para o 1º tri/2027) e pediu urgência na retirada de fundos que usam a curva **BN254** (como Tornado Cash — US$ 362M+ —, RAILGUN e Privacy Pools) após sua equipe interna identificar um ataque mais grave não publicado.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html) (17/12/2026), Ethereum Foundation
+
+## 2026-12-17 — Google fecha acordo recorde de US$ 1 bilhão com a FTC por violações de privacidade infantil no Gemini
+- **Tipo:** Regulação / Privacidade e IA (FTC / COPPA)
+- **Resumo:** O **Google** concordou em pagar **US$ 1 bilhão** à Federal Trade Commission (**FTC**) — maior penalidade da história pela regra **COPPA** — após ativar por padrão o chatbot **Gemini** e o modo de IA na busca para menores de 13 anos e escolas K-12 sem consentimento parental nem opção de desativação. O acordo obriga o Google a apagar dados coletados sem autorização e oferecer uma versão do Google Search sem recursos de IA/Gemini para famílias (*Family Link*) e escolas.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html) (17/12/2026), FTC
 
 ## 2026-12-11 — GitLab embutiu instruções ocultas para agentes de IA apontando para arquivos externos
 - **Tipo:** Pesquisa / Supply Chain e Agentes de IA (GitLab)

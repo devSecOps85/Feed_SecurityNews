@@ -1,18 +1,18 @@
 ---
 tecnologia: Windows
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-12
-tags: [endpoints-mobile, zero-day, sem-patch, rce, exploracao-ativa]
+ultima_atualizacao: 2026-12-17
+tags: [endpoints-mobile, zero-day, sem-patch, rce, exploracao-ativa, cisa-kev]
 ---
 
 # Windows
 
-## 2026-12-09 — IIS2Bleed (CVE-2026-145705): falha no HTTP.sys permite vazar memória e obter RCE em servidores IIS
+## 2026-12-09 — IIS2Bleed (CVE-2026-145705): falha no HTTP.sys entra no CISA KEV sob exploração ativa
 - **CVE / Severidade:** CVE-2026-145705 (Alta / CVSS 7.5 — Crítica em cadeia)
-- **Status:** Sondagem / exploração ativa iniciada em campo / Patch disponível (dezembro/2026)
-- **Resumo:** Pesquisadores da HWG Sababa e Equixly demonstraram que a falha de leitura fora dos limites (**IIS2Bleed**) no driver de kernel `HTTP.sys` (ao processar requisições *range* HTTP/2 e HTTP/3) permite vazar memória do heap do IIS, expondo `web.config`, *connection strings* e a chave criptográfica **`machineKey`** do ASP.NET — possibilitando forjar tokens e obter **RCE sem autenticação**. Em 12/12/2026, pesquisadores passaram a observar sondagens ativas em servidores expostos na internet.
-- **Afetados / Correção:** Aplicar os patches de dezembro/2026 do Windows (`HTTP.sys`) e do .NET Framework (para `NemesIIS`), e rotacionar `machineKey` e segredos caso haja suspeita de exposição.
-- **Fontes:** The Hacker News (09/12/2026 e 12/12/2026), CERT-EU
+- **Status:** Exploração ativa / CISA KEV (BOD 26-04 — prazo 19/12/2026) / PoC pública / Patch disponível (dezembro/2026)
+- **Resumo:** Pesquisadores da HWG Sababa e Equixly demonstraram que a falha de leitura fora dos limites (**IIS2Bleed**) no driver de kernel `HTTP.sys` (ao processar requisições *range* HTTP/2 e HTTP/3) permite vazar memória do heap do IIS, expondo `web.config`, *connection strings* e a chave criptográfica **`machineKey`** do ASP.NET — possibilitando forjar tokens ViewState e obter **RCE sem autenticação**. Após sondagens iniciais (ConnectWise) e relatos do Health-ISAC desde 11/12, a **Microsoft** confirmou oficialmente em 16/12 evidências confiáveis de exploração ativa, e a **CISA** adicionou a falha ao catálogo **KEV** (com prazo até 19/12/2026).
+- **Afetados / Correção:** Aplicar imediatamente os patches de dezembro/2026 do Windows (`HTTP.sys`) e do .NET Framework (para `NemesIIS`), restringir acesso a servidores IIS e rotacionar `machineKey` e segredos caso haja suspeita de exposição (mitigação temporária: desabilitar HTTP/2 e HTTP/3 no `HTTP.sys`, avaliando impacto em apps dependentes).
+- **Fontes:** The Hacker News (09/12/2026 e 12/12/2026), [SecurityWeek](https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/) (17/12/2026), Microsoft, CISA KEV, CERT-EU
 
 ## 2026-12-08 — Patch Tuesday de dezembro/2026 corrige ~1.300 falhas (sem patch para o zero-day do Exchange)
 - **CVE / Severidade:** ~1.300 CVEs (100+ Críticas, incluindo `CVE-2026-135312` no Narrador e `CVE-2026-20961` no Entra Connect)

@@ -1,11 +1,16 @@
 ---
 tecnologia: Cibercrime e Extorsão
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-09
+ultima_atualizacao: 2026-12-17
 tags: [ameacas-incidentes, exploracao-ativa, rce, ia, vazamento]
 ---
 
 # Cibercrime e Extorsão
+
+## 2026-12-17 — Criminosos abusam das CDNs jsDelivr, Lowe's e widget UserWay para implantar skimmers via WebRTC
+- **Tipo:** Cibercrime / Magecart e E-commerce (Reflectiz / Guardio / Report URI)
+- **Resumo:** Pesquisadores da **Reflectiz**, **Guardio** e **Report URI** revelaram a expansão de ataques de *skimming* de cartões de pagamento usando canais de dados **WebRTC** (UDP porta `40000` + `eval`) para ocultar o roubo de dados fora de requisições HTTP comuns. Operadores ligados à campanha **PaperCut** abusaram da CDN legítima **jsDelivr** (240.383 requisições em 30 dias via scripts falsos de Vue/jQuery/Bootstrap), adulteraram o `react@18.3.1.js` na CDN própria da **Lowe's** por ~9,5 horas em 15/12 e injetaram código malicioso no widget de acessibilidade **UserWay** (`cdn.userway.org/widget.js`, presente em ~300 mil sites), mirando nove domínios específicos apenas na etapa de pagamento.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html) (17/12/2026), Reflectiz, Guardio, Report URI
 
 ## 2026-12-09 — Fortra revoga todas as licenças do Cobalt Strike após incidente de segurança assistido por IA
 - **Tipo:** Incidente / Cadeia de Suprimentos (Fortra / Cobalt Strike)

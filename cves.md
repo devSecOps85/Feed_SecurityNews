@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-16
+ultima_atualizacao: 2026-12-17
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,14 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-17 | `CVE-2026-151070, CVE-2026-150630, CVE-2026-151113, CVE-2026-150691, CVE-2026-128988, CVE-2024-8928, CVE-2026-150185, CVE-2026-150739` | PHP | Patch disponível (sem exploração ativa relatada) | [php.md](./02-Linguagens-e-Runtimes/php.md) |
+| 2026-12-17 | `CVE-2026-131524, CVE-2026-131525, CVE-2026-131527, CVE-2026-131526, CVE-2026-131529` | Cisco (Secure Firewall ASA / FTD) | Exploração ativa (`CVE-2026-131524`) / CISA KEV (BOD 26-04 — prazo 19/12) / Patch disponível | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
+| 2026-12-17 | `CVE-2026-142383` | Firewalls (Fortinet FortiWeb) | Exploração ativa / CISA KEV (BOD 26-04 — prazo 19/12) / PoC pública / Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
+| 2026-12-17 | `CVE-2026-151754` | Barracuda Email Security Gateway | Exploração ativa / Patch disponível (`BNSF-40690` / `9.4.0.033+`) | [barracuda.md](./01-Redes-e-Infraestrutura/barracuda.md) |
+| 2026-12-17 | `CVE-2026-154269, CVE-2026-154272, CVE-2026-154271` | Drupal (JSON:API / GraphQL) | Exploração ativa (`CVE-2026-154269`) / Patch disponível | [drupal.md](./05-Plataformas-e-Cloud/drupal.md) |
+| 2026-12-17 | `CVE-2026-51936` | Apps Android (WeChat / SQLCipher — Candiru) | Exploração ativa pré-patch / Patch disponível (`8.0.80+`) | [android-apps.md](./04-Endpoints-Browsers-e-Mobile/android-apps.md) |
+| 2026-12-16 | `CVE-2026-145930` | Linux Kernel (Dirty Wrap / kTLS) | PoC pública / Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
+| 2026-12-16 | `CVE-2026-105133, CVE-2026-105134` | Malware e Botnets (Pendlock / AhsayCBS) | Exploração ativa suspeita / Patch disponível | [malware-e-botnets.md](./07-Ameacas-APTs-e-Incidentes/malware-e-botnets.md) |
 | 2026-12-16 | `CVE-2026-127507, CVE-2026-127506, CVE-2026-98432` | Oracle (Database / CSPU dez/2026) | Demo pública (sem exploração ativa confirmada) / Patch disponível | [oracle.md](./03-Bancos-de-Dados/oracle.md) |
 | 2026-12-16 | `CVE-2026-151084` | GitLab (Image::ExifTool) | Patch disponível | [gitlab.md](./05-Plataformas-e-Cloud/gitlab.md) |
 | 2026-12-16 | `CVE-2026-120017` | SAP NetWeaver (AS ABAP) | Exploração ativa / Patch disponível (nov/2026) | [sap.md](./05-Plataformas-e-Cloud/sap.md) |
@@ -28,8 +36,8 @@ tags: [cves, historico, referencia]
 | 2026-12-10 | `CVE-2026-145717, CVE-2026-144435` | NGINX e F5 (BIG-IP APM / AI Guardrails) | Exploração ativa / CISA KEV / Patch disponível | [nginx-f5.md](./01-Redes-e-Infraestrutura/nginx-f5.md) |
 | 2026-12-10 | `CVE-2026-137827` | Apache e Atlassian (HTTP Server 2.4.72) | Patch disponível | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
 | 2026-12-10 | `CVE-2026-136270` | Linux Kernel (glibc) | Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
-| 2026-12-09 | `CVE-2026-142748` | .NET / ASP.NET (NemesIIS) | Exploração ativa em massa (worm Autohunt) / PoC pública / Patch disponível | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
-| 2026-12-09 | `CVE-2026-145705` | Windows (IIS2Bleed / HTTP.sys) | Patch disponível (dezembro/2026) | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
+| 2026-12-09 | `CVE-2026-142748` | .NET / ASP.NET (NemesIIS) | Exploração ativa em massa (DOJ, worm Autohunt) / CISA KEV / PoC pública / Patch disponível | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
+| 2026-12-09 | `CVE-2026-145705` | Windows (IIS2Bleed / HTTP.sys) | Exploração ativa / CISA KEV (BOD 26-04 — prazo 19/12) / PoC pública / Patch disponível | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
 | 2026-12-09 | `CVE-2026-126124, CVE-2026-141275, CVE-2026-126125, CVE-2026-126126, CVE-2026-126127` | Ivanti (ITSM / vTM) | Exploração ativa / Patch disponível | [ivanti.md](./05-Plataformas-e-Cloud/ivanti.md) |
 | 2026-12-09 | `CVE-2026-137823, CVE-2026-103632` | Firewalls (WatchGuard) | Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-08 | `CVE-2026-125690` | TeamViewer | Patch disponível (sem indícios de exploração ativa) | [teamviewer.md](./05-Plataformas-e-Cloud/teamviewer.md) |

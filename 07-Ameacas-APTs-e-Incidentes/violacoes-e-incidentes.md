@@ -1,11 +1,22 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-16
+ultima_atualizacao: 2026-12-17
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-17 — Departamento de Justiça dos EUA (DOJ), Luxemburgo e Áustria são atingidos em onda NemesIIS com IA
+- **CVE / Severidade:** `CVE-2026-142748` (NemesIIS)
+- **Tipo:** Incidente / Governo e Ataques Agênticos (DOJ / ARTEX)
+- **Resumo:** O **DOJ** confirmou a invasão de uma plataforma legada de alertas de crise na **AWS GovCloud** após varredura em >3.200 endpoints; segundo a **Gambit Security**, atacantes usando o framework agêntico **ARTEX** exploraram a **NemesIIS** em 10/12 e copiaram backups de oito bancos de dados (com telefones e mensagens de agentes federais) além de 34 relatórios semanais de vulnerabilidades em nuvem. Registros do operador (Infrawatch) apontam *webshells* em **81 servidores governamentais dos EUA** em menos de 13 horas (~80 agências impactadas segundo a Reuters, incluindo NASA, Energia e USPTO). Na mesma onda, **Luxemburgo** confirmou invasão via NemesIIS na inspeção de seguridade social, o Ministério do Interior da **Áustria** relatou ataque com IA em rede não classificada de inteligência e a **San Diego Superior Court** teve serviços públicos interrompidos.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html) (17/12/2026), [SecurityWeek](https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/) (17/12/2026), Gambit Security, Infrawatch, Reuters
+
+## 2026-12-17 — Vazamento na Abbott (ex-Exact Sciences) atinge cerca de 14,5 milhões de pessoas
+- **Tipo:** Incidente / Saúde e Vishing (Abbott / ShinyHunters)
+- **Resumo:** A **Abbott** concluiu a análise da invasão ocorrida entre junho e julho de 2026 em sua unidade de diagnósticos oncológicos (antiga **Exact Sciences**), iniciada por *voice phishing* e reivindicada pelo **ShinyHunters** (sem ransomware). Enquanto a notificação ao Procurador-Geral do Texas lista ~1,3 milhão de residentes no estado, rastreadores de notificações regulatórias (BreachTally, AcidPeak e Breach Census) apontam **14.458.982 pessoas afetadas** — expondo nomes, SSNs, datas de nascimento, dados financeiros e prontuários médicos (o HIBP já havia catalogado ~11 milhões de e-mails únicos).
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/) (17/12/2026), Have I Been Pwned
 
 ## 2026-12-16 — Trend Micro sofre vazamento no portal de parceiros após exploração da falha NemesIIS (CVE-2026-142748)
 - **CVE / Severidade:** `CVE-2026-142748` (NemesIIS)

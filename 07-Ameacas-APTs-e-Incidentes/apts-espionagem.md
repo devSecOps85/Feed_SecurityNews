@@ -1,11 +1,16 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-16
+ultima_atualizacao: 2026-12-17
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-17 — Grupo hack-for-hire TA393 mira setores estratégicos do Golfo com phishing multiplataforma e EvilGinx
+- **Tipo:** APT / Espionagem e Hack-for-Hire (TA393 / Proofpoint)
+- **Resumo:** A **Proofpoint** expôs a operação **TA393** (cluster suspeito de *hack-for-hire* com sobreposição ao **Bahamut**, distinto do Bitter/TA397), que entre novembro/2025 e setembro/2026 mirou governos, fundos soberanos, setor de energia e consultorias nos **Emirados Árabes Unidos** e **Arábia Saudita**. Combinando contatos prévios no WhatsApp/SMS e e-mails com *geofencing* e *open redirects*, o grupo usa **EvilGinx** para roubar credenciais Microsoft em tempo real, páginas falsas para contas Apple e QR codes maliciosos de pareamento de dispositivos no **Signal**.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html) (17/12/2026), Proofpoint
 
 ## 2026-12-16 — Novo wiper UEFI em Rust chamado RandReaper mira empresa israelense ligada ao setor de defesa
 - **Tipo:** APT / Malware Destrutivo (Rusty Boots / Irã — ESET)

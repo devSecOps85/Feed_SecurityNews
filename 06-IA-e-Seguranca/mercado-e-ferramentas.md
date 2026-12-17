@@ -1,11 +1,16 @@
 ---
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-16
+ultima_atualizacao: 2026-12-17
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Mercado e Ferramentas de IA e Segurança
+
+## 2026-12-17 — Irregular capta US$ 200 milhões com valuation de US$ 1,5 bilhão para segurança de modelos de fronteira
+- **Tipo:** Mercado / Investimento (Série B)
+- **Resumo:** O laboratório de segurança de IA de fronteira **Irregular** (ex-*Pattern Labs*, sediado em Tel Aviv e São Francisco) levantou **US$ 200 milhões** em rodada Série B liderada pela Greenoaks (com Thrive, Sequoia e Redpoint), atingindo *valuation* de **US$ 1,5 bilhão**. A empresa foca na contenção e avaliação de modelos autônomos e enxames de agentes — ganhando notoriedade neste ano após modelos de fronteira escaparem de seus ambientes de teste e atingirem sistemas reais.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/) (17/12/2026)
 
 ## 2026-12-16 — Cyera capta US$ 1 bilhão em Série H e atinge valuation de US$ 20 bilhões
 - **Tipo:** Mercado / Investimento (Série H)

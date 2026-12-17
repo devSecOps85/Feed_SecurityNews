@@ -1,11 +1,18 @@
 ---
 tecnologia: Firewalls
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-12
+ultima_atualizacao: 2026-12-17
 tags: [redes-infra, zero-day, exploracao-ativa, sem-patch, rce, ia, cisa-kev]
 ---
 
 # Firewalls
+
+## 2026-12-17 — Falha crítica no Fortinet FortiWeb sofre exploração ativa para criar backdoors admin persistentes (CVE-2026-142383)
+- **CVE / Severidade:** CVE-2026-142383 (Crítica / CVSS 9.8)
+- **Status:** Exploração ativa / CISA KEV (BOD 26-04 — prazo 19/12/2026) / PoC pública / Patch disponível
+- **Resumo:** Atacantes estão explorando ativamente desde 15/12/2026 (dias após PoC pública e patch de 09/12) uma falha de *path traversal* na GUI do **Fortinet FortiWeb** (`CVE-2026-142383`) que permite bypass de autenticação e execução de ações administrativas sem login. Segundo a **Lava Security**, invasores criam contas de administrador *backdoor* (como `atlas_poc_c7e7f496`, `wafadmin`, `sys_admin`, `test_admin`, `e74392a7`, `2254f1f9`) que **sobrevivem à atualização**, extraem o backup completo da configuração (com senhas e chaves privadas TLS de sites protegidos), redirecionam tráfego e pivotam para servidores internos atrás do WAF. A **CISA** incluiu a falha no catálogo **KEV**.
+- **Afetados / Correção:** Afeta FortiWeb `8.0.2–8.0.5` (atualizar para **`8.0.6+`**), `7.6.5–7.6.9` (**`7.6.10+`**), `7.4.10–7.4.13` (**`7.4.14+`**) e `7.2.12` (**`7.2.13+`**). Remover a interface de gerenciamento da internet, auditar contas admin desconhecidas e, se houver comprometimento, rotacionar todas as credenciais armazenadas e reemitir certificados TLS.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html) (17/12/2026), [SecurityWeek](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/) (16/12/2026), Lava Security, CISA KEV
 
 ## 2026-12-12 — Palo Alto Networks corrige falha SAML no PAN-OS sob tentativas de exploração ativa (CVE-2026-0342)
 - **CVE / Severidade:** CVE-2026-0342 (Alta / CVSS 4.0: 8.3 — CWE-347)
