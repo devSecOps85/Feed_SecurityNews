@@ -7,6 +7,27 @@ tags: [ameacas-incidentes, exploracao-ativa, rce, ia, vazamento]
 
 # Cibercrime e Extorsão
 
+## 2026-12-17 — Kit de phishing Hostile Harbor sequestra contas Microsoft em 18 segundos e registra MFA próprio
+- **Tipo:** Cibercrime / Phishing AitM e BEC (Huntress)
+- **Resumo:** A **Huntress** identificou o kit de *phishing adversary-in-the-middle* (**AitM**) **Hostile Harbor** (com infraestrutura compartilhada com o *RedLogin*), responsável por mais de 2.890 logins em 286 identidades de 265 organizações. Partindo de contatos comprometidos e redirecionamentos por SendGrid, Google ou OneDrive, o kit automatiza o acesso ao portal *My Sign-Ins* da Microsoft e **registra um autenticador controlado pelo atacante em cerca de 18 segundos**, mantendo o acesso para BEC mesmo após redefinição de senha.
+- **Fontes:** [The Hacker News — ThreatsDay](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) (17/12/2026), Huntress
+
+## 2026-12-17 — Storm-3358 usa agente Hermes (LOLA) e ARTEX em invasões bancárias; Inception e grupo chinês também adotam ARTEX
+- **Tipo:** Cibercrime / Ameaças com IA (Flare / Unit 42 / NorForge)
+- **Resumo:** A **Flare** revelou que o grupo financeiro **Storm-3358** (Camboja) utiliza o agente autônomo **Hermes** (apelidado de *LOLA*), apoiado por modelos como **DeepSeek** e **Grok** junto ao framework **ARTEX**, para invadir instituições de crédito na Índia, Nigéria, Indonésia e Filipinas (71 sessões recuperadas nas quais o agente explorou upload anônimo/SSRF, manteve notas próprias e executou transferências ilícitas). Na mesma linha, a Unit 42 ligou o grupo **Inception** (`CL-CRI-1331`, associado a *The Com*) ao possível uso de ARTEX, e a NorForge identificou um grupo chinês ocultando um painel ARTEX atrás de uma loja virtual falsa para roubar gift cards e chaves de APIs de LLMs.
+- **Fontes:** [The Hacker News — ThreatsDay](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) (17/12/2026), Flare, Unit 42, NorForge
+
+## 2026-12-17 — Grupo chinês UAT-10147 mapeia 650 mil sistemas explorando CyberPanel, PHP-CGI e cPanel/WHM
+- **CVE / Severidade:** `CVE-2024-51567` (CyberPanel), `CVE-2024-4577` (PHP-CGI) e `CVE-2026-41940` (cPanel & WHM)
+- **Tipo:** Cibercrime / Varredura em Massa (Cisco Talos)
+- **Resumo:** A **Cisco Talos** analisou um servidor exposto do grupo de língua chinesa **UAT-10147**, revelando listas de alvos e varreduras sobre **mais de 650 mil sistemas** expostos (concentrados na região Ásia-Pacífico) visando WordPress, ThinkPHP, Redis, Webmin, CyberPanel (`CVE-2024-51567`), PHP-CGI (`CVE-2024-4577`) e cPanel/WHM (`CVE-2026-41940`). O grupo também tentou um ataque estruturado com apoio de IA contra um servidor ArcGIS governamental no Vietnã (sem sucesso).
+- **Fontes:** [The Hacker News — ThreatsDay](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) (17/12/2026), Cisco Talos
+
+## 2026-12-17 — Campanha metódica explora sistemas clínicos expostos (DICOM/FHIR) para extrair dados de pacientes
+- **Tipo:** Cibercrime / Saúde e Vazamento de Dados (Lupovis)
+- **Resumo:** A **Lupovis** detectou uma campanha metódica que cataloga centenas de servidores médicos expostos na internet (motores de integração clínica, servidores de imagem **DICOM** e APIs **FHIR**), explorando três vulnerabilidades ainda sem patch em um motor de integração clínica amplamente usado por hospitais para extrair milhares de prontuários de uma API sem senha.
+- **Fontes:** [The Hacker News — ThreatsDay](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) (17/12/2026), Lupovis
+
 ## 2026-12-17 — Criminosos abusam das CDNs jsDelivr, Lowe's e widget UserWay para implantar skimmers via WebRTC
 - **Tipo:** Cibercrime / Magecart e E-commerce (Reflectiz / Guardio / Report URI)
 - **Resumo:** Pesquisadores da **Reflectiz**, **Guardio** e **Report URI** revelaram a expansão de ataques de *skimming* de cartões de pagamento usando canais de dados **WebRTC** (UDP porta `40000` + `eval`) para ocultar o roubo de dados fora de requisições HTTP comuns. Operadores ligados à campanha **PaperCut** abusaram da CDN legítima **jsDelivr** (240.383 requisições em 30 dias via scripts falsos de Vue/jQuery/Bootstrap), adulteraram o `react@18.3.1.js` na CDN própria da **Lowe's** por ~9,5 horas em 15/12 e injetaram código malicioso no widget de acessibilidade **UserWay** (`cdn.userway.org/widget.js`, presente em ~300 mil sites), mirando nove domínios específicos apenas na etapa de pagamento.

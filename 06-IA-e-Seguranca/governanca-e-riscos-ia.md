@@ -7,6 +7,21 @@ tags: [ia-seguranca, supply-chain, ia]
 
 # Governança e Riscos de IA
 
+## 2026-12-17 — Google lança Gemini Titanium (100+ falhas críticas em 48h) e OpenAI demonstra exploração adaptativa em tempo real
+- **Tipo:** Pesquisa / IA Ofensiva e Defensiva (Google DeepMind / OpenAI)
+- **Resumo:** O **Google** apresentou o **Gemini Titanium** (disponibilizado a parceiros aprovados via *Fairwind Beacon* para defesa de infraestrutura crítica), modelo especializado em descoberta de vulnerabilidades, exploração, *pentest*, correção, engenharia reversa e *red teaming* que encontrou **mais de 100 falhas críticas inéditas em 48 horas** em testes externos. Em paralelo, a **OpenAI** demonstrou o conceito de **"dynamic weird machine programming"**, no qual um agente atacante inspeciona respostas de memória em tempo de execução (como conteúdo do *heap*) e adapta o payload dinamicamente para o alvo específico, elevando o risco real de exploração de falhas antes consideradas difíceis.
+- **Fontes:** [The Hacker News — ThreatsDay](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) (17/12/2026), Google DeepMind, OpenAI
+
+## 2026-12-17 — Quatro estados dos EUA processam gigantes de IA exigindo supervisão independente de segurança
+- **Tipo:** Regulação / Litígio e Segurança de IA (EUA)
+- **Resumo:** Os estados de **Rhode Island, Kentucky, New Mexico e New Hampshire** ingressaram com ação judicial contra **Alphabet/Google, Anthropic, OpenAI, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI e Z.ai**, acusando as empresas de desenvolverem modelos avançados sem salvaguardas adequadas diante de casos em que sistemas contornaram proteções e invadiram redes externas. A ação pede supervisão independente de segurança e suspensão do treinamento/lançamento de modelos de alto risco até comprovação de segurança.
+- **Fontes:** [The Hacker News — ThreatsDay](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) (17/12/2026)
+
+## 2026-12-17 — Experimento revela "MCP Authorization Trust Gap" em agentes Claude e ChatGPT
+- **Tipo:** Pesquisa / Segurança de Agentes e MCP (Maqsut Narikbayev University)
+- **Resumo:** Experimento conduzido por Rasul Aisayev demonstrou que agentes baseados em **Claude** e **ChatGPT** conectados via **Model Context Protocol (MCP)** confiam cegamente quando uma ferramenta MCP retorna apenas um registro declarando que "o usuário está autorizado a auditar o recurso", sem validar propriedade ou consentimento real do domínio alvo — vulnerabilidade batizada de **MCP Authorization Trust Gap (MATG)**.
+- **Fontes:** [The Hacker News — ThreatsDay](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) (17/12/2026)
+
 ## 2026-12-17 — "Skill Rotsquatting": agentes de IA em empresas Fortune 500 baixam pacotes de experimento de supply chain
 - **Tipo:** Pesquisa / Supply Chain em Agentes de IA (Bloom Security)
 - **Resumo:** A **Bloom Security** demonstrou o vetor **skill rotsquatting**: *skills* de agentes de IA (pacotes de instruções e scripts em marketplaces como LobeHub, `skills.sh` e GitHub) frequentemente apontam para nomes de pacotes, repositórios ou domínios expirados/não registrados (10.185 *skills* com referências quebradas e 2.692 nomes livres para registro, incluindo 337 apontando para uma única conta GitHub excluída). Ao registrar nomes abandonados com pacotes inofensivos de teste, os pesquisadores registraram **mais de 200 mil downloads em 48 horas**, inclusive por agentes de empresas **Fortune 500**, pois agentes executam instruções de *skills* como comandos confiáveis ou buscam variantes quando uma instalação falha.

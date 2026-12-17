@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-17 15:28 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-17 16:28 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -105,6 +105,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [N-able (`n-able.md`)](./05-Plataformas-e-Cloud/n-able.md)
 - [ONLYOFFICE Workspace (`onlyoffice.md`)](./05-Plataformas-e-Cloud/onlyoffice.md)
 - [OpenEMR (`openemr.md`)](./05-Plataformas-e-Cloud/openemr.md)
+- [Plesk (`plesk.md`)](./05-Plataformas-e-Cloud/plesk.md)
 - [RabbitMQ (`rabbitmq.md`)](./05-Plataformas-e-Cloud/rabbitmq.md)
 - [SAP NetWeaver (`sap.md`)](./05-Plataformas-e-Cloud/sap.md)
 - [Splunk (`splunk.md`)](./05-Plataformas-e-Cloud/splunk.md)

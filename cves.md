@@ -11,6 +11,8 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-17 | `CVE-2026-138268` | Plesk | Patch disponível (`18.0.83.1` / `18.0.82.7`) | [plesk.md](./05-Plataformas-e-Cloud/plesk.md) |
+| 2026-12-17 | `CVE-2026-41940, CVE-2024-51567, CVE-2024-4577` | Cibercrime e Extorsão (`UAT-10147` — cPanel/CyberPanel/PHP-CGI) | Exploração / Varredura ativa | [cibercrime-e-extorsao.md](./07-Ameacas-APTs-e-Incidentes/cibercrime-e-extorsao.md) |
 | 2026-12-17 | `CVE-2026-151070, CVE-2026-150630, CVE-2026-151113, CVE-2026-150691, CVE-2026-128988, CVE-2024-8928, CVE-2026-150185, CVE-2026-150739` | PHP | Patch disponível (sem exploração ativa relatada) | [php.md](./02-Linguagens-e-Runtimes/php.md) |
 | 2026-12-17 | `CVE-2026-131524, CVE-2026-131525, CVE-2026-131527, CVE-2026-131526, CVE-2026-131529` | Cisco (Secure Firewall ASA / FTD) | Exploração ativa (`CVE-2026-131524`) / CISA KEV (BOD 26-04 — prazo 19/12) / Patch disponível | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
 | 2026-12-17 | `CVE-2026-142383` | Firewalls (Fortinet FortiWeb) | Exploração ativa / CISA KEV (BOD 26-04 — prazo 19/12) / PoC pública / Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
