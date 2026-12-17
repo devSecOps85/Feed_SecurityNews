@@ -11,6 +11,7 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-17 | `CVE-2026-143945` | JavaScript / Node.js (Node.js 26 `JSON.parse`) | Patch disponível (`26.15.1+`) / Exploit privado reproduzido | [javascript-nodejs.md](./02-Linguagens-e-Runtimes/javascript-nodejs.md) |
 | 2026-12-17 | `CVE-2026-138268` | Plesk | Patch disponível (`18.0.83.1` / `18.0.82.7`) | [plesk.md](./05-Plataformas-e-Cloud/plesk.md) |
 | 2026-12-17 | `CVE-2026-41940, CVE-2024-51567, CVE-2024-4577` | Cibercrime e Extorsão (`UAT-10147` — cPanel/CyberPanel/PHP-CGI) | Exploração / Varredura ativa | [cibercrime-e-extorsao.md](./07-Ameacas-APTs-e-Incidentes/cibercrime-e-extorsao.md) |
 | 2026-12-17 | `CVE-2026-151070, CVE-2026-150630, CVE-2026-151113, CVE-2026-150691, CVE-2026-128988, CVE-2024-8928, CVE-2026-150185, CVE-2026-150739` | PHP | Patch disponível (sem exploração ativa relatada) | [php.md](./02-Linguagens-e-Runtimes/php.md) |
