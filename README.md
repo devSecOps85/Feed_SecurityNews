@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-18 12:27 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-18 16:28 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -14,7 +14,6 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
-| 2026-12-14 | **Mitel MiCollab / MiVB SVI** (`MISA-2026-0015`) | Exploração ativa sem patch definitivo; aplicar script revisado de *hardening* (`KB000129466`) e restringir exposição. | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
 | 2026-12-07 | **Microsoft Exchange Server** (`CVE-2026-145693`, CVSS 9.3) | Zero-day de XSS/spoofing no OWA sob ataque ativo sem patch permanente; aplicar mitigação EM/EOMT. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
 | 2026-12-07 | **Apache Submarine** (`CVE-2026-129817`, CVSS 9.8) | Bypass de autenticação na API sem patch planejado (projeto aposentado); isolar rede e migrar. | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
 | 2026-12-04 | **Zimbra Collaboration Suite** (`CVE-2026-137843`) | Rota legada de delegação `loginAs` sem patch permite manter acesso ao e-mail mesmo após troca de senha. | [zimbra.md](./05-Plataformas-e-Cloud/zimbra.md) |
@@ -27,6 +26,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-18 | **Mitel MiCollab / MiVB SVI** (`CVE-2026-146868`, `CVE-2026-146888` +6 CVEs sob ataque) | Oito falhas confirmadas sob exploração ativa (entre 15 corrigidas, até CVSS 10.0); atualizar para `10.3.0.105+` / `R2.1.0.9-6+`. | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
 | 2026-12-18 | **SonicWall SMA 1000** (`CVE-2026-152654`, CVSS 9.8) | Bypass na REST API de gerência sob suspeita de tentativas de exploração em campo; atualizar para `12.4.3-04052+`. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-18 | **ServiceNow AI Platform** (`CVE-2026-138442`, CVSS 9.3) | *Sandbox escape* com RCE sem autenticação teve exploração limitada pré-patch; atualizar instâncias *self-hosted*. | [servicenow.md](./05-Plataformas-e-Cloud/servicenow.md) |
 | 2026-12-18 | **Ping Identity PingAM** (`CVE-2026-133146`, CVSS 9.5) | Registro de usuário reservado dá privilégio elevado temporário; incluída no **CISA KEV** (prazo 20/12). | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |

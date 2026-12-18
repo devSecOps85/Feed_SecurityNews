@@ -11,6 +11,7 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-18 | `CVE-2026-146868, CVE-2026-146888, CVE-2026-155112, CVE-2026-155111, CVE-2026-155117, CVE-2026-146859, CVE-2026-146857, CVE-2026-146879` (+7 CVEs até 10.0) | Mitel MiCollab / MiVB SVI | Exploração ativa (8 CVEs) / Patch disponível (`10.3.0.105+` / `R2.1.0.9-6+`) | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
 | 2026-12-18 | `CVE-2026-126533` | VMware (vSphere Supervisor / Kubernetes) | Patch pendente / Workaround disponível | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
 | 2026-12-18 | `CVE-2026-152654` | Firewalls (SonicWall SMA 1000) | Suspeita de tentativas de exploração / Patch emergencial (`12.4.3-04052+`) | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-18 | `CVE-2026-138442, CVE-2026-129922, CVE-2026-133518` | ServiceNow AI Platform | Exploração limitada pré-patch (`CVE-2026-138442`) / Patch disponível | [servicenow.md](./05-Plataformas-e-Cloud/servicenow.md) |
