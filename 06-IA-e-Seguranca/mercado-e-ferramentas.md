@@ -1,11 +1,21 @@
 ---
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-17
+ultima_atualizacao: 2026-12-18
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Mercado e Ferramentas de IA e Segurança
+
+## 2026-12-18 — Palo Alto Networks confirma aquisição da Clutch Security (negócio estimado em ~US$ 500M)
+- **Tipo:** Mercado / M&A (Palo Alto Networks / Clutch Security)
+- **Resumo:** A **Palo Alto Networks** anunciou acordo para adquirir a startup israelense **Clutch Security**, especializada em descobrir agentes de IA em endpoints, SaaS e nuvem e mapear/proteger identidades não humanas (*Identity Lineage Graph*). A tecnologia será integrada ao **Prisma AIRS** e à plataforma de identidade **Idira** (valor não divulgado oficialmente, estimado pela imprensa em ~**US$ 500 milhões**), com fechamento previsto para o 3º trimestre fiscal de 2027.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/) (18/12/2026)
+
+## 2026-12-18 — Competição ZeroDay.Cloud paga US$ 810 mil por 12 zero-days em nuvem, PostgreSQL e LiteLLM
+- **Tipo:** Mercado / Pesquisa e Bug Bounty (ZeroDay.Cloud / Wiz)
+- **Resumo:** Na edição da competição **ZeroDay.Cloud** realizada durante a Black Hat Europe (com AWS, Google Cloud e Microsoft), pesquisadores receberam **US$ 810 mil** por **12 vulnerabilidades zero-day**, destacando o vencedor Idan Avishai (US$ 300 mil) por um escape de contêiner no **gVisor** e uma falha de **RCE pré-autenticação no PostgreSQL**, além de exploits contra Envoy, Nvidia Container Toolkit, LiteLLM, kernel Linux, Containerd e Docker.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/) (18/12/2026)
 
 ## 2026-12-17 — Irregular capta US$ 200 milhões com valuation de US$ 1,5 bilhão para segurança de modelos de fronteira
 - **Tipo:** Mercado / Investimento (Série B)

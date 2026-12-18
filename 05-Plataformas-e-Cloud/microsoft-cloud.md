@@ -1,11 +1,16 @@
 ---
 tecnologia: Microsoft Cloud e Segurança
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-12-14
+ultima_atualizacao: 2026-12-18
 tags: [plataformas-cloud, zero-day, exploracao-ativa, cisa-kev]
 ---
 
 # Microsoft Cloud e Segurança
+
+## 2026-12-18 — Varredura interna de segurança da Microsoft provocou grande queda no Azure em 13–14/12
+- **Tipo:** Incidente Operacional / Nuvem (Microsoft Azure)
+- **Resumo:** A **Microsoft** confirmou que a interrupção global no **Azure** ocorrida entre 13 e 14/12/2026 (impactando >24 serviços em múltiplas regiões — incluindo Key Vault, Kubernetes, DevOps, VMs e bancos de dados — por ~18,5 horas até recuperação total, com 99,9% dos dados acessíveis em ~11 horas) foi desencadeada por uma **varredura interna de segurança** que ativou um bug dormente no **Host Agent**. A falha levou servidores de armazenamento a serem desligados automaticamente como medida de proteção; não houve atividade maliciosa nem perda de durabilidade de dados. A correção definitiva está prevista para **abril de 2027**.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) (18/12/2026), Microsoft
 
 ## 2026-12-14 — Campanha SoftSeal abusou do Microsoft 365 para falsificar mais de 100 marcas passando por SPF/DMARC/ARC
 - **Tipo:** Campanha Ativa / Segurança de E-mail (Microsoft 365 / Guardio Labs)

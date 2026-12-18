@@ -11,8 +11,8 @@ tags: [plataformas-cloud, exploracao-ativa, cisa-kev]
 - **CVE / Severidade:** CVE-2026-133146 (Crítica / CVSS 9.5)
 - **Status:** Exploração ativa / CISA KEV (BOD 26-04 — prazo 20/12/2026) / Patch disponível
 - **Resumo:** A **CISA** adicionou ao catálogo **KEV** a vulnerabilidade `CVE-2026-133146` no **Ping Identity PingAM** (lista incompleta de entradas bloqueadas), que permite a um atacante registrar um nome de usuário correspondente a uma identidade reservada e obter acesso temporário com privilégios elevados não intencionais. O problema afeta implantações *self-hosted* padrão (sem *hardening*) quando o auto-registro (*self-service registration*) está exposto no *realm* de nível superior, inclusive em certas arquiteturas com PingIDM ou ForgeOps. Na mesma atualização, a CISA **removeu** `CVE-2026-80325` e `CVE-2026-80326` (PingIDM) do KEV por insuficiência de evidências.
-- **Afetados / Correção:** Aplicar imediatamente os patches oficiais da Ping Identity até 20/12/2026 (agências federais), desabilitar ou endurecer o auto-registro exposto no *top-level realm* e auditar contas criadas com nomes reservados.
-- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) (18/12/2026), CISA KEV
+- **Afetados / Correção:** Afeta versões `7.0.0–7.0.2`, `7.1.0–7.1.4`, `7.2.0–7.2.2`, `7.3.0–7.3.3`, `7.4.0–7.4.2`, `7.5.0–7.5.3`, `8.0.0–8.0.2` e `8.1.0–8.1.1` (boletim completo e patches via portal de suporte da Ping Identity). Aplicar as correções até 20/12/2026 (agências federais), desabilitar ou endurecer o auto-registro exposto no *top-level realm* e auditar contas criadas com nomes reservados.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) (18/12/2026), [SecurityWeek](https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/) (18/12/2026), CISA KEV
 
 ## 2026-12-07 — Vulnerabilidades críticas no PingIDM (CVE-2026-80325 e CVE-2026-80326) sob exploração ativa e no CISA KEV
 - **CVE / Severidade:** CVE-2026-80325 e CVE-2026-80326 (Críticas / CVSS 9.3)

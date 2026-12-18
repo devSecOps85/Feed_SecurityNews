@@ -1,11 +1,16 @@
 ---
 tecnologia: Cibercrime e Extorsão
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-17
+ultima_atualizacao: 2026-12-18
 tags: [ameacas-incidentes, exploracao-ativa, rce, ia, vazamento]
 ---
 
 # Cibercrime e Extorsão
+
+## 2026-12-18 — Roubo de criptomoedas bate recorde de quase US$ 9 bilhões em 2026 (83% ligado à Coreia do Norte)
+- **Tipo:** Cibercrime / Criptomoedas e APT Estatal (TRM Labs)
+- **Resumo:** Segundo relatório da **TRM Labs**, invasores roubaram quase **US$ 9 bilhões** em criptomoedas em 2026 — mais que o triplo do total de 2025, com número de ataques quase triplicado. O roubo de **US$ 6,36 bilhões da Binance** em outubro respondeu por cerca de 70% das perdas e elevou para **83%** a fatia atribuída à **Coreia do Norte** no ano.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/) (18/12/2026), TRM Labs
 
 ## 2026-12-17 — Kit de phishing Hostile Harbor sequestra contas Microsoft em 18 segundos e registra MFA próprio
 - **Tipo:** Cibercrime / Phishing AitM e BEC (Huntress)

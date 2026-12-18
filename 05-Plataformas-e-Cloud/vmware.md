@@ -7,6 +7,13 @@ tags: [plataformas-cloud, cisa-kev, zero-day, exploracao-ativa, rce, virtualizac
 
 # VMware vCenter
 
+## 2026-12-18 — Broadcom alerta para falha crítica do Kubernetes em produtos VMware (CVE-2026-126533) ainda sem patch
+- **CVE / Severidade:** CVE-2026-126533 (Crítica — Kubernetes)
+- **Status:** Patch pendente / Workaround disponível
+- **Resumo:** A **Broadcom** alertou que uma vulnerabilidade crítica no **Kubernetes** (`CVE-2026-126533`) afeta **VMware vSphere Supervisor**, **Data Services Manager**, **Telco Cloud Platform** e releases **vSphere Kubernetes**. Um atacante com permissão para criar ou modificar objetos em um cluster afetado pode explorar a falha para obter acesso amplo a todo o cluster.
+- **Afetados / Correção:** Patches específicos da VMware ainda estão pendentes; aplicar os *workarounds* oficiais publicados pela Broadcom e restringir permissões de criação/edição de objetos no Kubernetes.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/) (18/12/2026), Broadcom
+
 ## 2026-12-18 — Broadcom corrige 13 falhas no VMware ESX, vCenter, Workstation e Fusion, incluindo VM escape crítico
 - **CVE / Severidade:** CVE-2026-149556 (CVSS 9.3 — *VM escape* no SVGA 3D em ESX/Workstation/Fusion), CVE-2026-149557 (CVSS 9.3 — 9PFS em Workstation/Fusion), CVE-2026-149558 (CVSS 9.3 — VMXNET3 em Workstation/Fusion), CVE-2026-149568 (CVSS 8.8 — link malicioso), CVE-2026-149565 (CVSS 8.8 — injeção de comandos SMB no backup do vCenter) e CVE-2026-149559 (CVSS 8.1 — HGFS no Workstation Windows)
 - **Status:** Patch disponível (sem exploração ativa relatada)

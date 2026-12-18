@@ -11,6 +11,7 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-18 | `CVE-2026-126533` | VMware (vSphere Supervisor / Kubernetes) | Patch pendente / Workaround disponível | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
 | 2026-12-18 | `CVE-2026-152654` | Firewalls (SonicWall SMA 1000) | Suspeita de tentativas de exploração / Patch emergencial (`12.4.3-04052+`) | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-18 | `CVE-2026-138442, CVE-2026-129922, CVE-2026-133518` | ServiceNow AI Platform | Exploração limitada pré-patch (`CVE-2026-138442`) / Patch disponível | [servicenow.md](./05-Plataformas-e-Cloud/servicenow.md) |
 | 2026-12-18 | `CVE-2026-133146` | Ping Identity (PingAM) | Exploração ativa / CISA KEV (BOD 26-04 — prazo 20/12) / Patch disponível | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |

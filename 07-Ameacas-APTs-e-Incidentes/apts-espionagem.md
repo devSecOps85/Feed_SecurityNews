@@ -7,6 +7,11 @@ tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, va
 
 # APTs e Espionagem
 
+## 2026-12-18 — Campanha atribuída ao Irã usa páginas falsas do Atlantic Council e CBS News para entregar backdoors macOS/Windows
+- **Tipo:** APT / Espionagem Cibernética (Irã / Iru)
+- **Resumo:** Pesquisadores da **Iru** revelaram uma campanha de espionagem atribuída ao **Irã** (ativa desde julho/2026, com infraestrutura registrada antes dos ataques EUA-Israel ao Irã e semelhança de uso de **.NET Native AOT** com o cluster *Cavern Manticore*) mirando pesquisadores de *think tanks*, ex-autoridades e analistas de política externa. Os portais falsos `meet.atlanticcouncil[.]co` (usando verificação falsa do Cloudflare no estilo **ClickFix**) e `cbsnews[.]date` entregam o pacote `RandApp` e o backdoor **DotNetAgent** (`com.updatechecker.myrandapp`) no **macOS**, além de um backdoor C++ distinto (`umpdc.dll`) no **Windows** persistido via sequestro COM com `DataExchangeHost.exe`.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html) (18/12/2026), [SecurityWeek](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/) (18/12/2026), Iru
+
 ## 2026-12-17 — Grupo hack-for-hire TA393 mira setores estratégicos do Golfo com phishing multiplataforma e EvilGinx
 - **Tipo:** APT / Espionagem e Hack-for-Hire (TA393 / Proofpoint)
 - **Resumo:** A **Proofpoint** expôs a operação **TA393** (cluster suspeito de *hack-for-hire* com sobreposição ao **Bahamut**, distinto do Bitter/TA397), que entre novembro/2025 e setembro/2026 mirou governos, fundos soberanos, setor de energia e consultorias nos **Emirados Árabes Unidos** e **Arábia Saudita**. Combinando contatos prévios no WhatsApp/SMS e e-mails com *geofencing* e *open redirects*, o grupo usa **EvilGinx** para roubar credenciais Microsoft em tempo real, páginas falsas para contas Apple e QR codes maliciosos de pareamento de dispositivos no **Signal**.

@@ -7,6 +7,11 @@ tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 
 # Violações e Incidentes
 
+## 2026-12-18 — Barnes & Noble tira plataforma de autopublicação Press do ar após ciberataque em sistemas de parceiro
+- **Tipo:** Incidente / Cadeia de Suprimentos (Barnes & Noble)
+- **Resumo:** A **Barnes & Noble** tirou preventivamente do ar o portal de autopublicação **Barnes & Noble Press** após um ataque cibernético atingir sistemas de parceiros dos quais a plataforma depende. Segundo a empresa, dados de contas e pagamentos de autores não foram comprometidos e a venda de livros continua normal, mas autores permanecem impedidos de acessar contas ou enviar/editar projetos.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/) (18/12/2026)
+
 ## 2026-12-17 — Departamento de Justiça dos EUA (DOJ), Luxemburgo e Áustria são atingidos em onda NemesIIS com IA
 - **CVE / Severidade:** `CVE-2026-142748` (NemesIIS)
 - **Tipo:** Incidente / Governo e Ataques Agênticos (DOJ / ARTEX)
@@ -56,10 +61,10 @@ tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 - **Resumo:** Diante da onda de ataques assistidos por IA a portais estaduais de seguro-desemprego e serviços públicos em ao menos 17 estados, a **Social Security Administration (SSA)** desconectou temporariamente integrações com sistemas estaduais para proteger dados federais de SSNs, e o presidente **Donald Trump** assinou diretiva (*"Strengthening American Cybersecurity in the Era of Super Intelligence"*) exigindo inventário, varreduras e correção rápida em agências civis federais. Maryland declarou estado de emergência e mobilizou especialistas da Guarda Nacional.
 - **Fontes:** SecurityWeek (14/12/2026), Associated Press
 
-## 2026-12-14 — Deloitte notifica funcionários nos EUA sobre vazamento de dados de folha de pagamento
+## 2026-12-14 — Deloitte notifica funcionários nos EUA sobre vazamento de dados de folha de pagamento (~390 mil afetados)
 - **Tipo:** Incidente / Vazamento de Dados (Deloitte)
-- **Resumo:** A **Deloitte** notificou funcionários nos Estados Unidos sobre um acesso não autorizado ocorrido em **21 de setembro de 2026** (confirmado em 12/11) envolvendo registros internos de folha de pagamento — incluindo nomes, SSNs, datas de nascimento, contas bancárias, remuneração e números de cartões corporativos (sem CVV/validade). A empresa afirmou que dados e sistemas de clientes **não** foram afetados e ofereceu 24 meses de monitoramento de crédito.
-- **Fontes:** SecurityWeek (14/12/2026), BleepingComputer, Help Net Security
+- **Resumo:** A **Deloitte** notificou funcionários nos Estados Unidos sobre um acesso não autorizado ocorrido em **21 de setembro de 2026** (confirmado em 12/11) envolvendo registros internos de folha de pagamento — incluindo nomes, SSNs, datas de nascimento, contas bancárias, remuneração e números de cartões corporativos (sem CVV/validade). Notificações regulatórias divulgadas em 18/12 apontaram **quase 390 mil pessoas afetadas**. A empresa afirmou que dados e sistemas de clientes **não** foram afetados e ofereceu 24 meses de monitoramento de crédito.
+- **Fontes:** SecurityWeek (14/12/2026 e [18/12/2026](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/)), BleepingComputer, Help Net Security
 
 ## 2026-12-14 — MedCom Solutions sofre vazamento de dados médicos afetando 503.779 pessoas
 - **Tipo:** Incidente / Vazamento de Dados de Saúde (MedCom Solutions)
@@ -194,8 +199,8 @@ tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 
 ## 2026-11-26 — 1Password sofre invasão via entrevista falsa e conta GitHub de funcionário; código-fonte e metadados de clientes são roubados
 - **Tipo:** Incidente / Cadeia de Suprimentos e Engenharia Social (1Password)
-- **Resumo:** A **1Password** revelou que, em 19/11/2026, um atacante implantou código malicioso no backend para baixar registros administrativos de parte dos clientes (tabelas `users` e `file_references` no ambiente dos EUA: nomes, e-mails, IDs, chaves públicas, parâmetros SRP e tokens de convite/recuperação). Em relatórios de causa raiz de **17/12**, a empresa detalhou a origem: em 14/11, um recrutador falso no **LinkedIn** enviou um teste técnico malicioso a um desenvolvedor; a partir do PC pessoal, o invasor cruzou uma sessão **SSH** até o laptop Linux corporativo (sem todo o stack de segurança), roubou o token GitHub e criou uma *release tag* não revisada em 19/11 (3 deploys em 21 min, contidos em 24 min), além de extrair 3 chaves de GitHub App via logs de CI (com indícios de possível uso da ferramenta **OpenCode**). **Cofres cifrados, senhas mestras e Secret Keys não foram comprometidos**; controles técnicos bloquearam acesso remoto entrante e passaram a exigir revisão por commit em tags. *(Em pesquisa separada, a falha `1Leak` no autofill da extensão foi corrigida para cartões/nomes até a v`8.12.50.20`, restando recomendação de desativar sugestões de e-mail).*
-- **Fontes:** The Hacker News (26/11/2026 e [18/12/2026](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)), 1Password, BleepingComputer
+- **Resumo:** A **1Password** revelou que, em 19/11/2026, um atacante implantou código malicioso no backend para baixar registros administrativos de parte dos clientes (tabelas `users` e `file_references` no ambiente dos EUA: nomes, e-mails, IDs, chaves públicas, parâmetros SRP e tokens de convite/recuperação, preparados em links CDN de 24h). Em relatórios de causa raiz de **17/12**, a empresa detalhou a origem: em 14/11, um recrutador falso no **LinkedIn** enviou um teste técnico malicioso a um desenvolvedor; a partir do PC pessoal, o invasor cruzou uma sessão **SSH** até o laptop Linux corporativo (sem todo o stack de segurança), roubou o **token OAuth do GitHub CLI** (além de chave AWS não produtiva em repositório) e criou uma *release tag* não revisada em 19/11 (3 deploys em 21 min, contidos em 24 min), além de extrair 3 chaves de GitHub App via logs de CI (com indícios de possível uso da ferramenta **OpenCode**). **Cofres cifrados, senhas mestras e Secret Keys não foram comprometidos**; controles técnicos bloquearam acesso remoto entrante e passaram a restringir tags `release/` à automação aprovada com revisão por commit. *(Em pesquisa separada, a falha `1Leak` no autofill da extensão foi corrigida para cartões/nomes até a v`8.12.50.20`, restando recomendação de desativar sugestões de e-mail).*
+- **Fontes:** The Hacker News (26/11/2026 e [18/12/2026](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)), [SecurityWeek](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/) (18/12/2026), 1Password, BleepingComputer
 
 ## 2026-11-26 — FinCEN (Tesouro dos EUA) desconecta sistemas após invasão e estende prazos regulatórios
 - **Tipo:** Incidente de Segurança (Governo / Financeiro)
