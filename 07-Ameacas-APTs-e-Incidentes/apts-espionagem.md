@@ -1,8 +1,8 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-17
-tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento]
+ultima_atualizacao: 2026-12-18
+tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento, cisa-kev]
 ---
 
 # APTs e Espionagem
@@ -18,9 +18,10 @@ tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, va
 - **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html) (16/12/2026), ESET
 
 ## 2026-12-14 — Investigação expõe Kryptos Logic como fornecedora de zero-days para o spyware Predator
-- **Tipo:** Spyware Mercenário / Cadeia de Exploits (Amnesty International / Lighthouse Reports)
-- **Resumo:** O relatório investigativo *"Hidden Exploits"* (**Amnesty International** e **Lighthouse Reports**) identificou a empresa norte-americana **Kryptos Logic** como fornecedora de exploits *zero-day* utilizados pelo spyware **Predator** (Intellexa) em ataques contra jornalistas, opositores e sociedade civil entre 2021 e 2024 (incluindo Grécia, Egito e Angola). A investigação também apontou a britânica Claritas Insight Services (*ToughBrass*) no ecossistema de venda de vulnerabilidades.
-- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html) (14/12/2026), Amnesty International
+- **CVE / Severidade:** `CVE-2022-32793`, `CVE-2022-26771` (Apple GPU / IOSurfaceAccelerator) e `CVE-2024-3157` (Chromium Compositing), além de `CVE-2023-4762`, `CVE-2024-4671` (APT29) e `CVE-2024-5436` (*ToughBrass*)
+- **Tipo:** Spyware Mercenário / Cadeia de Exploits (Amnesty International / Lighthouse Reports / CISA KEV)
+- **Resumo:** O relatório investigativo *"Hidden Exploits"* (**Amnesty International** e **Lighthouse Reports**) identificou a empresa norte-americana **Kryptos Logic** como fornecedora de exploits *zero-day* utilizados pelo spyware **Predator** (Intellexa) em ataques contra jornalistas, opositores e sociedade civil entre 2021 e 2024 (incluindo Grécia, Egito e Angola), e apontou a britânica Claritas Insight Services (*ToughBrass*, ligada a `CVE-2024-5436`). Em **17–18/12/2026**, a **CISA** incluiu no catálogo **KEV** as falhas `CVE-2022-32793`, `CVE-2022-26771` e `CVE-2024-3157` após as revelações ligarem a Kryptos Logic aos frameworks `Exploitium`/`chopin` (também visto em ataques do grupo russo **APT29** via `CVE-2024-4671`) e ao kit `Primus`/`Coruna` (L3Harris Trenchant) e `DarkSword` (inclusive versão para iOS 26).
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html) (14/12/2026 e [18/12/2026](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)), Amnesty International, CISA KEV
 
 ## 2026-12-14 — Grupo chinês StormBamboo usa iscas das enchentes Nepal-Tibete em phishing com Sliver contra mais de 200 alvos
 - **Tipo:** APT / Espionagem Cibernética (StormBamboo / Evasive Panda / Volexity)

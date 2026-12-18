@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-17
+ultima_atualizacao: 2026-12-18
 tags: [cves, historico, referencia]
 ---
 
@@ -11,14 +11,21 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-18 | `CVE-2026-152654` | Firewalls (SonicWall SMA 1000) | Suspeita de tentativas de exploração / Patch emergencial (`12.4.3-04052+`) | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
+| 2026-12-18 | `CVE-2026-138442, CVE-2026-129922, CVE-2026-133518` | ServiceNow AI Platform | Exploração limitada pré-patch (`CVE-2026-138442`) / Patch disponível | [servicenow.md](./05-Plataformas-e-Cloud/servicenow.md) |
+| 2026-12-18 | `CVE-2026-133146` | Ping Identity (PingAM) | Exploração ativa / CISA KEV (BOD 26-04 — prazo 20/12) / Patch disponível | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
+| 2026-12-18 | `CVE-2026-152070, CVE-2026-152079` | Acronis e Veeam (Acronis Backup cPanel & WHM) | Exploração ativa limitada / Patch disponível (`1.9.3.1039+`) | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
+| 2026-12-18 | `CVE-2026-149556, CVE-2026-149557, CVE-2026-149558, CVE-2026-149568, CVE-2026-149565, CVE-2026-149559` | VMware (ESX / vCenter / Workstation / Fusion) | Patch disponível (sem exploração ativa relatada) | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
+| 2026-12-18 | `CVE-2026-150577, CVE-2026-150543, CVE-2026-150536, CVE-2026-150582, CVE-2026-150542, CVE-2026-150548` | Apache e Atlassian (Traffic Server) | Patch disponível (`9.2.17` / `10.2.2`) | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
+| 2026-12-18 | `CVE-2022-32793, CVE-2022-26771, CVE-2024-3157, CVE-2024-4671, CVE-2024-5436` | APTs e Espionagem (Kryptos Logic / Intellexa / APT29) | Exploração ativa / CISA KEV (`CVE-2022-32793`, `CVE-2022-26771`, `CVE-2024-3157`) | [apts-espionagem.md](./07-Ameacas-APTs-e-Incidentes/apts-espionagem.md) |
 | 2026-12-17 | `CVE-2026-143945` | JavaScript / Node.js (Node.js 26 `JSON.parse`) | Patch disponível (`26.15.1+`) / Exploit privado reproduzido | [javascript-nodejs.md](./02-Linguagens-e-Runtimes/javascript-nodejs.md) |
 | 2026-12-17 | `CVE-2026-138268` | Plesk | Patch disponível (`18.0.83.1` / `18.0.82.7`) | [plesk.md](./05-Plataformas-e-Cloud/plesk.md) |
 | 2026-12-17 | `CVE-2026-41940, CVE-2024-51567, CVE-2024-4577` | Cibercrime e Extorsão (`UAT-10147` — cPanel/CyberPanel/PHP-CGI) | Exploração / Varredura ativa | [cibercrime-e-extorsao.md](./07-Ameacas-APTs-e-Incidentes/cibercrime-e-extorsao.md) |
 | 2026-12-17 | `CVE-2026-151070, CVE-2026-150630, CVE-2026-151113, CVE-2026-150691, CVE-2026-128988, CVE-2024-8928, CVE-2026-150185, CVE-2026-150739` | PHP | Patch disponível (sem exploração ativa relatada) | [php.md](./02-Linguagens-e-Runtimes/php.md) |
 | 2026-12-17 | `CVE-2026-131524, CVE-2026-131525, CVE-2026-131527, CVE-2026-131526, CVE-2026-131529` | Cisco (Secure Firewall ASA / FTD) | Exploração ativa (`CVE-2026-131524`) / CISA KEV (BOD 26-04 — prazo 19/12) / Patch disponível | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
 | 2026-12-17 | `CVE-2026-142383` | Firewalls (Fortinet FortiWeb) | Exploração ativa / CISA KEV (BOD 26-04 — prazo 19/12) / PoC pública / Patch disponível | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
-| 2026-12-17 | `CVE-2026-151754` | Barracuda Email Security Gateway | Exploração ativa / Patch disponível (`BNSF-40690` / `9.4.0.033+`) | [barracuda.md](./01-Redes-e-Infraestrutura/barracuda.md) |
-| 2026-12-17 | `CVE-2026-154269, CVE-2026-154272, CVE-2026-154271` | Drupal (JSON:API / GraphQL) | Exploração ativa (`CVE-2026-154269`) / Patch disponível | [drupal.md](./05-Plataformas-e-Cloud/drupal.md) |
+| 2026-12-17 | `CVE-2026-151754` | Barracuda Email Security Gateway | Exploração ativa (zero-day) / CISA KEV (BOD 26-04 — prazo 20/12) / Patch disponível (`BNSF-40690` / `9.4.0.033+`) | [barracuda.md](./01-Redes-e-Infraestrutura/barracuda.md) |
+| 2026-12-17 | `CVE-2026-154269, CVE-2026-154272, CVE-2026-154271` | Drupal (JSON:API / GraphQL) | Exploração ativa (zero-day) / CISA KEV (BOD 26-04 — prazo 20/12) / Patch disponível | [drupal.md](./05-Plataformas-e-Cloud/drupal.md) |
 | 2026-12-17 | `CVE-2026-51936` | Apps Android (WeChat / SQLCipher — Candiru) | Exploração ativa pré-patch / Patch disponível (`8.0.80+`) | [android-apps.md](./04-Endpoints-Browsers-e-Mobile/android-apps.md) |
 | 2026-12-16 | `CVE-2026-145930` | Linux Kernel (Dirty Wrap / kTLS) | PoC pública / Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-16 | `CVE-2026-105133, CVE-2026-105134` | Malware e Botnets (Pendlock / AhsayCBS) | Exploração ativa suspeita / Patch disponível | [malware-e-botnets.md](./07-Ameacas-APTs-e-Incidentes/malware-e-botnets.md) |
@@ -50,12 +57,12 @@ tags: [cves, historico, referencia]
 | 2026-12-07 | `CVE-2026-145693` | Microsoft Cloud e Exchange | Zero-day sem patch permanente / Exploração ativa | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
 | 2026-12-07 | `CVE-2026-139934` | Microsoft Cloud e Exchange | Exploração ativa / CISA KEV | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
 | 2026-12-07 | `CVE-2026-129817` | Apache e Atlassian | Sem patch planejado (projeto aposentado no Apache Attic) | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
-| 2026-12-07 | `CVE-2026-80325, CVE-2026-80326` | Ping Identity (PingIDM) | Exploração ativa / CISA KEV | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
+| 2026-12-07 | `CVE-2026-80325, CVE-2026-80326` | Ping Identity (PingIDM) | Removidas do CISA KEV em 17/12/2026 / Patch disponível | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
 | 2026-12-05 | `CVE-2026-24849, CVE-2026-124469, CVE-2026-124490, CVE-2026-124450, CVE-2026-32238` | OpenEMR | ** Exploração ativa / Patch disponível | [openemr.md](./05-Plataformas-e-Cloud/openemr.md) |
 | 2026-12-04 | `CVE-2026-127148` | ICS e OT | ** Pesquisa pública (Limes Security) / Atualizações por fabricante | [ics-ot.md](./01-Redes-e-Infraestrutura/ics-ot.md) |
 | 2026-12-04 | `CVE-2026-139281` | Linux Kernel | ** Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-04 | `CVE-2026-87887` | Acronis e Veeam (Backup) | ** Exploração ativa / CISA KEV / Patch disponível | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
-| 2026-12-04 | `CVE-2026-58072, CVE-2026-58073` | Acronis e Veeam (Backup) | ** Exploração ativa / Patch disponível (agosto/2026) | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
+| 2026-12-04 | `CVE-2026-58072, CVE-2026-58073` | Acronis e Veeam (Backup) | ** Exploração ativa / CISA KEV (campanhas com IA) / Patch disponível (agosto/2026) | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
 | 2026-12-04 | `CVE-2026-137843` | Zimbra Collaboration Suite | ** Detalhes públicos (Rapid7) / Sem patch oficial | [zimbra.md](./05-Plataformas-e-Cloud/zimbra.md) |
 | 2026-12-03 | `CVE-2026-137285, CVE-2026-137286, CVE-2026-137287, CVE-2026-137288, CVE-2026-137289, CVE-2026-137290` | HPE Networking Central On-Premises | ** Patch disponível (sem indícios de exploração ativa) | [hpe.md](./01-Redes-e-Infraestrutura/hpe.md) |
 | 2026-12-03 | `CVE-2026-124827` | Python / Supply Chain (PyPI) | ** Patch disponível | [python-supply-chain.md](./02-Linguagens-e-Runtimes/python-supply-chain.md) |

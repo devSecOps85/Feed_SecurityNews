@@ -1,11 +1,18 @@
 ---
 tecnologia: VMware vCenter
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-12-16
+ultima_atualizacao: 2026-12-18
 tags: [plataformas-cloud, cisa-kev, zero-day, exploracao-ativa, rce, virtualizacao, apt]
 ---
 
 # VMware vCenter
+
+## 2026-12-18 — Broadcom corrige 13 falhas no VMware ESX, vCenter, Workstation e Fusion, incluindo VM escape crítico
+- **CVE / Severidade:** CVE-2026-149556 (CVSS 9.3 — *VM escape* no SVGA 3D em ESX/Workstation/Fusion), CVE-2026-149557 (CVSS 9.3 — 9PFS em Workstation/Fusion), CVE-2026-149558 (CVSS 9.3 — VMXNET3 em Workstation/Fusion), CVE-2026-149568 (CVSS 8.8 — link malicioso), CVE-2026-149565 (CVSS 8.8 — injeção de comandos SMB no backup do vCenter) e CVE-2026-149559 (CVSS 8.1 — HGFS no Workstation Windows)
+- **Status:** Patch disponível (sem exploração ativa relatada)
+- **Resumo:** A **Broadcom** publicou atualizações corrigindo **13 vulnerabilidades** em VMware ESX, vCenter, Workstation, Fusion e Remote Console. O destaque para ambientes de servidor é a `CVE-2026-149556`, um acesso de memória fora dos limites no adaptador gráfico virtual **SVGA** que permite a um administrador local de uma VM com **aceleração gráfica 3D** habilitada escapar da VM e executar código no host (`ESX` / `Workstation` / `Fusion`), além da `CVE-2026-149565` no workflow SMB de backup baseado em arquivos do **vCenter**.
+- **Afetados / Correção:** Atualizar imediatamente para **ESX `9.1.2.0-25946735`**, **`9.0.2.0200-25953133`**, **`5.2.5`** (VCF 5.x) ou **`ESXi80U3m-25926933`**; **vCenter `9.1.2.0100`** ou **`8.0 U3n`** (VCF 9.0.x com patch pendente); e **Workstation / Fusion `26H2`** e **Remote Console `13.1.2`**. Desativar recursos 3D não essenciais nas VMs e restringir escrita ao repositório de backup do vCenter.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html) (18/12/2026), Broadcom
 
 ## 2026-11-24 — Broadcom lança VMSA-2026-0011 corrigindo 23 falhas críticas no VMware ESX e vCenter (CVE-2026-123903 no CISA KEV)
 - **CVE / Severidade:** CVE-2026-123903 (CVSS 9.8 — bypass de autenticação no vCenter `vmdir`), CVE-2026-123910 e CVE-2026-123911 (CVSS 9.8 — RCE no serviço de filtro de I/O do ESX), CVE-2026-123912 (CVSS 9.3 — XHCI USB no ESX)

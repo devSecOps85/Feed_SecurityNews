@@ -1,18 +1,18 @@
 ---
 tecnologia: Drupal
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-12-17
-tags: [plataformas-cloud, cisa-kev, exploracao-ativa, vazamento]
+ultima_atualizacao: 2026-12-18
+tags: [plataformas-cloud, cisa-kev, exploracao-ativa, vazamento, zero-day]
 ---
 
 # Drupal
 
-## 2026-12-17 — Drupal alerta para falha crítica no módulo core JSON:API (CVE-2026-154269) sob exploração ativa
-- **CVE / Severidade:** CVE-2026-154269 (Crítica — 17/25 Drupal), CVE-2026-154272 (Crítica — módulo contrib *JSON:API Resources* < `1.10.0`) e CVE-2026-154271 (GraphQL)
-- **Status:** Exploração ativa (`CVE-2026-154269`) / Patch disponível
-- **Resumo:** A equipe de segurança do **Drupal** alertou em 16/12/2026 para exploração ativa de uma falha crítica no módulo core **JSON:API** (`CVE-2026-154269`, descoberta pelo *OSS Scanner* da Anthropic e 8 pesquisadores). Por verificações insuficientes de acesso, atacantes sem autenticação conseguem ler dados restritos do site em instalações com o módulo habilitado (sem capacidade confirmada de alteração de dados ou RCE). As correções também restringem `meta.omitted` apenas quando `jsonapi.debug: true` estiver ativo.
-- **Afetados / Correção:** Atualizar imediatamente para **Drupal `12.0.1`**, **`11.5.1`** ou **`11.4.15`** (e `8.x-1.10` se usar *JSON:API Resources*). Excepcionalmente, foi lançado um patch único para o **Drupal 10** (**`10.6.24`**, já em EOL), recomendando-se migrar em seguida para `11.4+`. O *Drupal Steward* cobre apenas parte dos vetores; caso o patch atrase, desinstalar temporariamente o módulo JSON:API.
-- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html) (17/12/2026), Drupal
+## 2026-12-17 — Drupal alerta para falha crítica no módulo core JSON:API (CVE-2026-154269) sob exploração ativa (CISA KEV)
+- **CVE / Severidade:** CVE-2026-154269 (Crítica — 17/25 Drupal / CVSS 5.3 NVD), CVE-2026-154272 (Crítica — módulo contrib *JSON:API Resources* < `1.10.0`) e CVE-2026-154271 (GraphQL)
+- **Status:** Exploração ativa (zero-day) / CISA KEV (BOD 26-04 — prazo 20/12/2026) / Patch disponível
+- **Resumo:** A equipe de segurança do **Drupal** alertou em 16/12/2026 para exploração ativa (já no dia do lançamento do patch, caracterizando uso como zero-day) de uma falha crítica no módulo core **JSON:API** (`CVE-2026-154269`, descoberta pelo *OSS Scanner* da **Anthropic**, que identificou três fraquezas subjacentes, além de 8 pesquisadores). Por verificações insuficientes de acesso, atacantes sem autenticação conseguem ler dados restritos do site em instalações com o módulo habilitado. Em **17–18/12**, a **CISA** incluiu a `CVE-2026-154269` no catálogo **KEV** (prazo até **20/12/2026**). As correções também restringem `meta.omitted` apenas quando `jsonapi.debug: true` estiver ativo.
+- **Afetados / Correção:** Atualizar imediatamente para **Drupal `12.0.1`**, **`11.5.1`** ou **`11.4.15`** (e `8.x-1.10` se usar *JSON:API Resources*, além de atualizar módulos como GraphQL). Excepcionalmente, foi lançado um patch único para o **Drupal 10** (**`10.6.24`**, já em EOL), recomendando-se migrar em seguida para `11.4+`. O *Drupal Steward* bloqueia apenas parte dos vetores; caso o patch atrase, desinstalar temporariamente o módulo JSON:API.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html) (17/12/2026 e [18/12/2026](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html)), [SecurityWeek](https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/) (18/12/2026), Drupal, CISA KEV
 
 ## 2026-12-04 — Invasão na Acquia (nuvem Drupal) coloca credenciais e segredos de clientes em risco
 - **Tipo:** Incidente / Violação de Dados (Acquia)

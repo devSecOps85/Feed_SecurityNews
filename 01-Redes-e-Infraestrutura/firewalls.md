@@ -1,11 +1,18 @@
 ---
 tecnologia: Firewalls
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-17
+ultima_atualizacao: 2026-12-18
 tags: [redes-infra, zero-day, exploracao-ativa, sem-patch, rce, ia, cisa-kev]
 ---
 
 # Firewalls
+
+## 2026-12-18 — SonicWall corrige falha crítica no SMA 1000 (CVE-2026-152654) após suspeitas de tentativas de exploração
+- **CVE / Severidade:** CVE-2026-152654 (Crítica / CVSS 9.8)
+- **Status:** Suspeita de tentativas de exploração em campo / Patch emergencial disponível
+- **Resumo:** A **SonicWall** liberou correção emergencial para uma falha crítica de bypass de autenticação na REST API da console de gerenciamento dos appliances **SMA 1000** (descoberta por Vlad Stolyarov da **Anthropic**). Um atacante remoto sem login com acesso à interface de gerência (TCP `8443`) pode ler a configuração completa, alterar parâmetros de segurança e, caso o **SSH** esteja acessível, assumir o controle total do sistema operacional. A fabricante alertou para suspeitas de tentativas de exploração em campo (ainda sem confirmação de impacto em clientes).
+- **Afetados / Correção:** Afeta **SMA 1000** modelos `6210`, `7210` e `8200v` no firmware `12.4.x` (`<= 12.4.3-03670`; o ramo `12.5.x`, a linha `SMA 100` e firewalls SonicOS não são afetados). Atualizar imediatamente para **`12.4.3-04052` (platform-hotfix)**, restringir gerência (`8443`) e SSH (`22`) a IPs administrativos confiáveis e auditar exportações de config, `authorized_keys`, logins SSH e contas/tarefas suspeitas.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html) (18/12/2026), [SecurityWeek](https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/) (18/12/2026), SonicWall
 
 ## 2026-12-17 — Falha crítica no Fortinet FortiWeb sofre exploração ativa para criar backdoors admin persistentes (CVE-2026-142383)
 - **CVE / Severidade:** CVE-2026-142383 (Crítica / CVSS 9.8)

@@ -1,7 +1,7 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-17
+ultima_atualizacao: 2026-12-18
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
@@ -192,10 +192,10 @@ tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 - **Resumo:** O estado do Colorado tirou do ar o aplicativo **myColorado** após detectar em 18/11 acesso não autorizado à seção `myDocuments`, afetando cerca de **100 mil usuários** (expondo PDFs/fotos de passaportes, registros de veículos e seguros; dados de pagamento não foram comprometidos).
 - **Fontes:** SecurityWeek (28/11/2026)
 
-## 2026-11-26 — 1Password sofre invasão via conta GitHub de funcionário; código-fonte e metadados de clientes são roubados
-- **Tipo:** Incidente / Cadeia de Suprimentos (1Password)
-- **Resumo:** A **1Password** revelou que, em 19/11/2026, um atacante sequestrou a conta corporativa do GitHub de um funcionário, acessou repositórios privados e o ambiente CI/CD, roubou código-fonte e implantou código malicioso no backend para baixar registros administrativos de parte dos clientes (nomes, e-mails, IDs, chaves públicas, parâmetros SRP e tokens de links de convite/recuperação). **Cofres de senhas, senhas mestras e Secret Keys não foram comprometidos** (arquitetura *zero-knowledge*), mas usuários devem redobrar atenção contra *phishing* direcionado.
-- **Fontes:** The Hacker News (26/11/2026), 1Password, BleepingComputer
+## 2026-11-26 — 1Password sofre invasão via entrevista falsa e conta GitHub de funcionário; código-fonte e metadados de clientes são roubados
+- **Tipo:** Incidente / Cadeia de Suprimentos e Engenharia Social (1Password)
+- **Resumo:** A **1Password** revelou que, em 19/11/2026, um atacante implantou código malicioso no backend para baixar registros administrativos de parte dos clientes (tabelas `users` e `file_references` no ambiente dos EUA: nomes, e-mails, IDs, chaves públicas, parâmetros SRP e tokens de convite/recuperação). Em relatórios de causa raiz de **17/12**, a empresa detalhou a origem: em 14/11, um recrutador falso no **LinkedIn** enviou um teste técnico malicioso a um desenvolvedor; a partir do PC pessoal, o invasor cruzou uma sessão **SSH** até o laptop Linux corporativo (sem todo o stack de segurança), roubou o token GitHub e criou uma *release tag* não revisada em 19/11 (3 deploys em 21 min, contidos em 24 min), além de extrair 3 chaves de GitHub App via logs de CI (com indícios de possível uso da ferramenta **OpenCode**). **Cofres cifrados, senhas mestras e Secret Keys não foram comprometidos**; controles técnicos bloquearam acesso remoto entrante e passaram a exigir revisão por commit em tags. *(Em pesquisa separada, a falha `1Leak` no autofill da extensão foi corrigida para cartões/nomes até a v`8.12.50.20`, restando recomendação de desativar sugestões de e-mail).*
+- **Fontes:** The Hacker News (26/11/2026 e [18/12/2026](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)), 1Password, BleepingComputer
 
 ## 2026-11-26 — FinCEN (Tesouro dos EUA) desconecta sistemas após invasão e estende prazos regulatórios
 - **Tipo:** Incidente de Segurança (Governo / Financeiro)
