@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-18
+ultima_atualizacao: 2026-12-20
 tags: [cves, historico, referencia]
 ---
 
@@ -11,12 +11,14 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-18 | `CVE-2026-146868, CVE-2026-146888, CVE-2026-155112, CVE-2026-155111, CVE-2026-155117, CVE-2026-146859, CVE-2026-146857, CVE-2026-146879` (+7 CVEs até 10.0) | Mitel MiCollab / MiVB SVI | Exploração ativa (8 CVEs) / Patch disponível (`10.3.0.105+` / `R2.1.0.9-6+`) | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
+| 2026-12-19 | `CVE-2026-98432` | Linux Kernel (IPv4 TCP options) | Teste em laboratório (sem MPTCP) / Patch disponível (out/2026) | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
+| 2026-12-19 | `CVE-2026-155513, CVE-2026-152080, CVE-2026-155514` | Acronis e Veeam (Acronis Backup cPanel & WHM HF6) | Patch disponível (`1.9.3.1040 HF6`) | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
+| 2026-12-18 | `CVE-2026-146868, CVE-2026-146888, CVE-2026-155112, CVE-2026-155111, CVE-2026-155117, CVE-2026-146859, CVE-2026-146857, CVE-2026-146879` (+7 CVEs até 10.0) | Mitel MiCollab / MiVB SVI | Exploração ativa (8 CVEs) / CISA KEV (BOD 26-04 — prazo 21/12) / Patch disponível (`10.3.0.105+` / `R2.1.0.9-6+`) | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
 | 2026-12-18 | `CVE-2026-126533` | VMware (vSphere Supervisor / Kubernetes) | Patch pendente / Workaround disponível | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
 | 2026-12-18 | `CVE-2026-152654` | Firewalls (SonicWall SMA 1000) | Suspeita de tentativas de exploração / Patch emergencial (`12.4.3-04052+`) | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-18 | `CVE-2026-138442, CVE-2026-129922, CVE-2026-133518` | ServiceNow AI Platform | Exploração limitada pré-patch (`CVE-2026-138442`) / Patch disponível | [servicenow.md](./05-Plataformas-e-Cloud/servicenow.md) |
 | 2026-12-18 | `CVE-2026-133146` | Ping Identity (PingAM) | Exploração ativa / CISA KEV (BOD 26-04 — prazo 20/12) / Patch disponível | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
-| 2026-12-18 | `CVE-2026-152070, CVE-2026-152079` | Acronis e Veeam (Acronis Backup cPanel & WHM) | Exploração ativa limitada / Patch disponível (`1.9.3.1039+`) | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
+| 2026-12-18 | `CVE-2026-152070, CVE-2026-152079` | Acronis e Veeam (Acronis Backup cPanel & WHM) | Exploração ativa limitada / CISA KEV (BOD 26-04 — prazo 01/01/2027) / Patch disponível (`1.9.3.1040 HF6`) | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
 | 2026-12-18 | `CVE-2026-149556, CVE-2026-149557, CVE-2026-149558, CVE-2026-149568, CVE-2026-149565, CVE-2026-149559` | VMware (ESX / vCenter / Workstation / Fusion) | Patch disponível (sem exploração ativa relatada) | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
 | 2026-12-18 | `CVE-2026-150577, CVE-2026-150543, CVE-2026-150536, CVE-2026-150582, CVE-2026-150542, CVE-2026-150548` | Apache e Atlassian (Traffic Server) | Patch disponível (`9.2.17` / `10.2.2`) | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
 | 2026-12-18 | `CVE-2022-32793, CVE-2022-26771, CVE-2024-3157, CVE-2024-4671, CVE-2024-5436` | APTs e Espionagem (Kryptos Logic / Intellexa / APT29) | Exploração ativa / CISA KEV (`CVE-2022-32793`, `CVE-2022-26771`, `CVE-2024-3157`) | [apts-espionagem.md](./07-Ameacas-APTs-e-Incidentes/apts-espionagem.md) |

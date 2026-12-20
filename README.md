@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-18 16:28 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-20 12:28 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -26,13 +26,13 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
-| 2026-12-18 | **Mitel MiCollab / MiVB SVI** (`CVE-2026-146868`, `CVE-2026-146888` +6 CVEs sob ataque) | Oito falhas confirmadas sob exploração ativa (entre 15 corrigidas, até CVSS 10.0); atualizar para `10.3.0.105+` / `R2.1.0.9-6+`. | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
+| 2026-12-20 | **Mitel MiCollab / MiVB SVI** (`CVE-2026-146868`, `CVE-2026-146888` +6 CVEs sob ataque) | Oito falhas confirmadas sob exploração ativa e incluídas no **CISA KEV** (prazo 21/12; 15 corrigidas); atualizar para `10.3.0.105+` / `R2.1.0.9-6+`. | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
+| 2026-12-19 | **Acronis Backup (cPanel & WHM)** (`CVE-2026-152070`, `CVE-2026-152079`, CVSS 8.8) | Escalonamento local de privilégios sob ataques direcionados entra no **CISA KEV** (prazo 01/01/2027); atualizar para `1.9.3.1040 (HF6)`. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
 | 2026-12-18 | **SonicWall SMA 1000** (`CVE-2026-152654`, CVSS 9.8) | Bypass na REST API de gerência sob suspeita de tentativas de exploração em campo; atualizar para `12.4.3-04052+`. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-18 | **ServiceNow AI Platform** (`CVE-2026-138442`, CVSS 9.3) | *Sandbox escape* com RCE sem autenticação teve exploração limitada pré-patch; atualizar instâncias *self-hosted*. | [servicenow.md](./05-Plataformas-e-Cloud/servicenow.md) |
 | 2026-12-18 | **Ping Identity PingAM** (`CVE-2026-133146`, CVSS 9.5) | Registro de usuário reservado dá privilégio elevado temporário; incluída no **CISA KEV** (prazo 20/12). | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
 | 2026-12-18 | **Barracuda ESG** (`CVE-2026-151754`, CVSS 9.2) | Injeção de comandos no portal de logs dá `root` sob ataque zero-day e no **CISA KEV** (prazo 20/12); aplicar `BNSF-40690` / `9.4.0.033+`. | [barracuda.md](./01-Redes-e-Infraestrutura/barracuda.md) |
 | 2026-12-18 | **Drupal Core (JSON:API)** (`CVE-2026-154269`) | Falha zero-day no JSON:API expõe dados restritos e entra no **CISA KEV** (prazo 20/12); atualizar (`12.0.1` / `11.5.1` / `11.4.15` / `10.6.24`). | [drupal.md](./05-Plataformas-e-Cloud/drupal.md) |
-| 2026-12-18 | **Acronis Backup (cPanel & WHM)** (`CVE-2026-152070`, `CVE-2026-152079`, CVSS 8.8) | Escalonamento local de privilégios sob ataques direcionados; atualizar para `1.9.3.1039 (HF5)` (e **Veeam VSPC** no KEV). | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
 | 2026-12-17 | **Cisco Secure Firewall ASA / FTD** (`CVE-2026-131524`, CVSS 10.0) | RCE como `root` no servidor web VPN sob exploração ativa e no **CISA KEV** (prazo 19/12, sem workaround); atualizar. | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
 | 2026-12-17 | **Fortinet FortiWeb** (`CVE-2026-142383`, CVSS 9.8) | *Path traversal* na GUI cria contas admin backdoor persistentes sob ataque ativo e no **CISA KEV** (prazo 19/12); atualizar e auditar contas. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
 | 2026-12-17 | **Windows HTTP.sys (IIS2Bleed)** (`CVE-2026-145705`, CVSS 7.5) | Vazamento de memória (`machineKey`) em IIS confirmado sob exploração ativa pela Microsoft e no **CISA KEV** (prazo 19/12); aplicar patch dez/2026. | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
@@ -42,8 +42,6 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | 2026-12-16 | **ONLYOFFICE Workspace** (`CVE-2026-142119`, CVSS 9.8) | RCE sem autenticação via `ViewState` no Mono/Linux explorada como zero-day e incluída no **CISA KEV**; atualizar para `12.9.0+`. | [onlyoffice.md](./05-Plataformas-e-Cloud/onlyoffice.md) |
 | 2026-12-15 | **Citrix NetScaler SVM** (`CVE-2026-141110`, CVSS 9.4) | Bypass de autenticação explorado ativamente por suspeito agente de IA para roubo de configs; aplicar builds dez/2026. | [citrix.md](./01-Redes-e-Infraestrutura/citrix.md) |
 | 2026-12-14 | **Vite** (`CVE-2026-140097`, CVSS 9.1) | RCE em servidores dev expostos implanta backdoor em memória visando tokens do Claude Code/Codex (**CISA KEV**); atualizar. | [javascript-nodejs.md](./02-Linguagens-e-Runtimes/javascript-nodejs.md) |
-| 2026-12-12 | **Palo Alto PAN-OS (SAML)** (`CVE-2026-0342`, CVSS 8.3) | Validação SAML inadequada causa DoS e requisições internas sob exploração ativa; aplicar hotfix. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
-| 2026-12-11 | **Microsoft IIS** (`CVE-2026-105519`, CVSS 8.1) | Bypass de restrição de acesso em Forms Auth sob exploração ativa; aplicar patch emergencial *out-of-band*. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
 
 ---
 

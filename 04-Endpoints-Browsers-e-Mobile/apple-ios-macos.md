@@ -1,11 +1,17 @@
 ---
 tecnologia: Apple (iOS / iPadOS / macOS)
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-15
+ultima_atualizacao: 2026-12-19
 tags: [endpoints-mobile, ia]
 ---
 
 # Apple (iOS / iPadOS / macOS)
+
+## 2026-12-19 — Cinco apps falsos do "Meta Muse" na App Store roubam contas do Facebook mesmo com 2FA
+- **Tipo:** Malware Mobile / Phishing e Abuso de Loja Oficial (iOS / App Store)
+- **Resumo:** O pesquisador Hussein Saleh descobriu cinco aplicativos falsos na **App Store** personificando o agente de IA **Meta Muse** (`com.elinorfairmont.museagentchatads`, `com.dragon.agenprofit`, `com.businesspopup.pilot`, `com.muse.companion` e `com.nine.mice.assistant`) para sequestrar contas do Facebook. Após passarem pela revisão da Apple como ferramentas de IA inofensivas, os apps contatam remotamente um painel (`support-url.fly.dev`, com interface administrativa em vietnamita) e exibem uma janela interna com o login real do Facebook, capturando o cookie de sessão logo após o usuário concluir a **autenticação 2FA** — concedendo controle total sobre páginas, contas de anúncios, Instagram e WhatsApp vinculados. Todos os cinco apps já foram removidos da App Store.
+- **Afetados / Correção:** Usuários que instalaram algum dos apps listados devem desinstalá-lo imediatamente, encerrar todas as outras sessões ativas do Facebook em um dispositivo confiável e alterar a senha.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html) (19/12/2026)
 
 ## 2026-12-15 — Apple iOS 27.3 reintroduz por regressão falha do iCloud Private Relay que vaza o IP real
 - **CVE / Severidade:** CVE-2026-65352 (Média / CVSS 4.3)

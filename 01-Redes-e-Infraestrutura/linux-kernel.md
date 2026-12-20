@@ -1,10 +1,17 @@
 ---
 tecnologia: Linux Kernel
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-16
+ultima_atualizacao: 2026-12-19
 ---
 
 # Linux Kernel
+
+## 2026-12-19 — Project Zero demonstra que falha crítica no TCP do kernel Linux (CVE-2026-98432) dispensa Multipath TCP
+- **CVE / Severidade:** CVE-2026-98432 (Crítica / CVSS 9.8)
+- **Status:** Teste de laboratório / Patch disponível (outubro/2026)
+- **Resumo:** O pesquisador Jann Horn (**Google Project Zero**) demonstrou em laboratório que a condição de corrida (*use-after-free* no tratamento de opções IPv4 em novas conexões TCP, presente desde o kernel `4.4`) pode ser disparada por uma **única conexão TCP comum** usando pacotes IP fragmentados que distribuem o tráfego entre dois núcleos via RSS — comprovando que **desabilitar o Multipath TCP (MPTCP) não protege** servidores não atualizados (ao contrário do que se supunha após o exploit por IA da Anthropic em outubro). Embora o teste tenha usado atraso artificial de 200 ms, reforça-se que todo sistema que aceita conexões TCP IPv4 precisa do patch.
+- **Afetados / Correção:** Corrigida desde outubro nas versões estáveis **`5.10.272`**, **`5.15.223`**, **`6.1.190`**, **`6.6.159`**, **`6.12.113`**, **`6.18.56`**, **`7.2.10`** e `7.3+` (Ubuntu `5.15.0-203.213` / `6.8.0-149.149` / `7.0.0-43.43`; Debian `6.1.190-1` / `6.12.113-1`; exige reinicialização). Mitigação parcial via `nftables` descartando pacotes TCP IPv4 com opções IP.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html) (19/12/2026), Google Project Zero, Red Hat
 
 ## 2026-12-16 — Exploit público 'Dirty Wrap' (CVE-2026-145930) no kTLS dá root local e escape de Docker
 - **CVE / Severidade:** CVE-2026-145930 (Alta — CVSS 7.8 Red Hat)

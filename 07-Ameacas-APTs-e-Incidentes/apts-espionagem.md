@@ -1,11 +1,16 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-18
+ultima_atualizacao: 2026-12-19
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento, cisa-kev]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-19 — Russo é condenado a 8 anos e 4 meses nos EUA por ataques do grupo Sector16 a sistemas ICS/SCADA
+- **Tipo:** APT / Decisão Judicial e Infraestrutura Crítica (DOJ / Sector16)
+- **Resumo:** O cidadão russo **Artem Vladimirovich Revenskii** (31 anos, preso na República Dominicana em nov/2025 e conhecido como *Digit*/*Digits*) foi condenado nos EUA a **8 anos e 4 meses de prisão** após se declarar culpado por conspirar em 2025 com o grupo patrocinado pelo governo russo **Sector16** (ligado ao *Z-Pentest* / *CARR*) para invadir sistemas **ICS e SCADA** de petróleo, gás e energia nos EUA (4 a 7 sistemas, incluindo Dakota do Norte e acesso temporário à maior plataforma petrolífera do país), Ucrânia (usina de gás em Poltava, postos em Kiev e rede elétrica), França, Alemanha e Letônia. Ele também financiou ataques contra a Ucrânia e operou esquema paralelo de fraude em reservas de hotéis com malware (visando US$ 150 mil+).
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) (19/12/2026), DOJ
 
 ## 2026-12-18 — Campanha atribuída ao Irã usa páginas falsas do Atlantic Council e CBS News para entregar backdoors macOS/Windows
 - **Tipo:** APT / Espionagem Cibernética (Irã / Iru)
