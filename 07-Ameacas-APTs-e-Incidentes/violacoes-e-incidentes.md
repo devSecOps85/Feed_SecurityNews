@@ -1,11 +1,27 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-18
+ultima_atualizacao: 2026-12-21
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-21 — Fisco britânico (HMRC) sofre repreensão da ICO por vazamento de 8,5 milhões de registros via falha antiga no WebLogic
+- **CVE / Severidade:** `CVE-2017-10271` (Oracle WebLogic WLS Security) e `CVE-2020-2555` (Oracle Coherence, CVSS 9.8 — tentativa sem sucesso)
+- **Tipo:** Incidente / Governo e Gestão de Vulnerabilidades (HMRC / ICO)
+- **Resumo:** O órgão tributário do Reino Unido (**HMRC**) confirmou o roubo de dados de contato (nomes, endereços e histórico de contato; em ao menos um caso, número de Seguro Nacional) de **8,5 milhões de pessoas** em incidente ocorrido em 2023 e tornado público após repreensão da **ICO**. Embora ciente desde março/2023 da falha `CVE-2017-10271` (corrigida pela Oracle em out/2017), o HMRC adiou o patch à espera de migração de datacenter sem realizar varreduras ou *pentests*; invasores comprometeram o servidor entre **01/09/2023 e 25/10/2023**, exfiltrando os dados sem detecção até alerta do NCSC em jan/2024. A ICO concordou em dispensar notificação individual sob o UK GDPR por considerar os dados de baixo risco.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/) (21/12/2026), ICO
+
+## 2026-12-21 — Guitar Center notifica vazamento de cartões de pagamento que atinge quase 4,4 milhões de pessoas
+- **Tipo:** Incidente / Varejo e Dados Financeiros (Guitar Center)
+- **Resumo:** A rede norte-americana de instrumentos musicais **Guitar Center** informou ao Departamento de Justiça do Oregon um vazamento detectado em **27/11/2026** (notificado em 16/12) que pode afetar quase **4,4 milhões de pessoas**. Notificações em Massachusetts (~120 mil afetados) e Vermont (8,6 mil+) confirmam exposição de números de cartões de crédito/débito e códigos de conta financeira, sem indícios de roubo de SSN ou CNH; causa raiz, duração e eventual reivindicação por grupos criminosos não foram divulgadas.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/) (21/12/2026)
+
+## 2026-12-21 — Konami sofre invasão na loja Konami Style com possível exposição de 2,24 milhões de contas
+- **Tipo:** Incidente / Entretenimento e E-commerce (Konami)
+- **Resumo:** A **Konami** divulgou uma invasão em **16/12/2026** na loja online **Konami Style** que pode ter comprometido **2,24 milhões de registros de contas** (2003–2026 — nomes, endereços, telefones, e-mails, datas de nascimento, IDs de login, histórico de compras e códigos digitais de jogos, sem senhas) e até **6 milhões de registros de transações**. Em comunicado paralelo, a **Konami Sports** revelou a exposição de cerca de **390 mil clientes** e **2.800 cartões expirados** (com número, validade e código de segurança) de uma loja encerrada em 2023; a loja foi suspensa e a autoridade de proteção de dados japonesa (PPC) foi notificada.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/) (21/12/2026), Konami
 
 ## 2026-12-18 — Barnes & Noble tira plataforma de autopublicação Press do ar após ciberataque em sistemas de parceiro
 - **Tipo:** Incidente / Cadeia de Suprimentos (Barnes & Noble)

@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-20
+ultima_atualizacao: 2026-12-21
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,7 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-21 | `CVE-2017-10271, CVE-2020-2555` | Violações e Incidentes (HMRC / Oracle WebLogic e Coherence) | Explorada em incidente de 2023 (patch disponível desde 2017 / 2020) | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
 | 2026-12-19 | `CVE-2026-98432` | Linux Kernel (IPv4 TCP options) | Teste em laboratório (sem MPTCP) / Patch disponível (out/2026) | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-19 | `CVE-2026-155513, CVE-2026-152080, CVE-2026-155514` | Acronis e Veeam (Acronis Backup cPanel & WHM HF6) | Patch disponível (`1.9.3.1040 HF6`) | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
 | 2026-12-18 | `CVE-2026-146868, CVE-2026-146888, CVE-2026-155112, CVE-2026-155111, CVE-2026-155117, CVE-2026-146859, CVE-2026-146857, CVE-2026-146879` (+7 CVEs até 10.0) | Mitel MiCollab / MiVB SVI | Exploração ativa (8 CVEs) / CISA KEV (BOD 26-04 — prazo 21/12) / Patch disponível (`10.3.0.105+` / `R2.1.0.9-6+`) | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |

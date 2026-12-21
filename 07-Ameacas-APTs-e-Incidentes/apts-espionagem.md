@@ -1,11 +1,16 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-19
+ultima_atualizacao: 2026-12-21
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento, cisa-kev]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-21 — FBI expõe empresa falsa norte-coreana CITA Lab ligada ao roubo de US$ 6,3 bi na Binance; OtterCandy e UAT-12643 avançam
+- **Tipo:** APT / Engenharia Social e Espionagem Financeira (Coreia do Norte — FBI / Security Alliance / Cisco Talos)
+- **Resumo:** O **FBI** alertou que o grupo norte-coreano **TraderTraitor** (*Jade Sleet* / *Slow Pisces* / *UNC4899*) operou entre jul–out/2026 a empresa fictícia **CITA Lab** (`citalab[.]com`, `git.citalab[.]com`, `.net`, além de presença no evento TOKEN2049, e domínios correlatos `bitfit[.]io` e `oddium[.]io`) para atrair engenheiros DevOps/Terraform em falsas entrevistas e testes de código, vetor apontado pela Bloomberg como origem do roubo recorde de **US$ 6,3 bilhões da Binance** em out/2026. Em paralelo, o grupo **Contagious Interview** (*WaterPlum*) abusa de *clean filters* em `.git/config` — disparando malware mesmo com comandos somente leitura como `git status` — e de iscas **ClickFix** (via `ErrTraffic`) para entregar o stealer/RAT Node.js **OtterCandy** (via contrato Polygon / *EtherHiding* no macOS) e DLL lateral em Notepad++ (`ygehmwo.dll` via `licensecheckmax[.]com` e fallback no GitHub no Windows). A **Cisco Talos** também detalhou o grupo **UAT-12643** (ligado ao *UNK_DeadDrop*) visando usuários de cripto, jogos e VoIP na Europa (incluindo iscas em português) com **Overlord RAT** (C2 via memos da Solana), o stealer **Good Game** e um sequestrador de área de transferência.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html) (21/12/2026), FBI, Security Alliance, Cisco Talos
 
 ## 2026-12-19 — Russo é condenado a 8 anos e 4 meses nos EUA por ataques do grupo Sector16 a sistemas ICS/SCADA
 - **Tipo:** APT / Decisão Judicial e Infraestrutura Crítica (DOJ / Sector16)
