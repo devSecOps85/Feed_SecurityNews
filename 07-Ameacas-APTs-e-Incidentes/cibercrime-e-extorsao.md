@@ -1,11 +1,16 @@
 ---
 tecnologia: Cibercrime e Extorsão
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-18
+ultima_atualizacao: 2026-12-21
 tags: [ameacas-incidentes, exploracao-ativa, rce, ia, vazamento]
 ---
 
 # Cibercrime e Extorsão
+
+## 2026-12-21 — Suspeito ligado ao ShinyHunters (Pepijn van der Stap) é acusado na Holanda de planejar assassinatos de pesquisador ex-Google e ex-membro
+- **Tipo:** Cibercrime / Extorsão e Aplicação da Lei (Holanda / ShinyHunters / The Com)
+- **Resumo:** Em audiência pública em Roterdã, promotores holandeses acusaram o hacker condenado **Pepijn van der Stap** (24 anos, preso desde 15/09 com **€ 2 milhões** em criptomoedas apreendidos) de atuar no **ShinyHunters** desde março/2025 e de prometer pagamento a um contratado ("Alex") para assassinar dois alvos: o pesquisador **Austin Larsen** (ex-Mandiant/Google, que investigou ataques à Snowflake e TeamPCP e assumiu em dezembro a chefia de *threat intel* da iVerify) e **Adel E.**, ex-integrante do grupo preso na França. Promotores vincularam contas de ChatGPT e buscas prévias de vítimas ao suspeito (além de dados do vazamento de >6 milhões de clientes da **Odido**); van der Stap nega intenção séria de homicídio e se diz apenas administrador de servidores. Segundo Allison Nixon (Unit 221b), o caso marca escalada após anos de ameaças de morte oriundas de *The Com*.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html) (21/12/2026), WIRED, RTL Nieuws, NOS
 
 ## 2026-12-18 — Roubo de criptomoedas bate recorde de quase US$ 9 bilhões em 2026 (83% ligado à Coreia do Norte)
 - **Tipo:** Cibercrime / Criptomoedas e APT Estatal (TRM Labs)

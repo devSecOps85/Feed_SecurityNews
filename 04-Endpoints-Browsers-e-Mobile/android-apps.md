@@ -1,11 +1,22 @@
 ---
 tecnologia: Apps Android
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-17
+ultima_atualizacao: 2026-12-21
 tags: [endpoints-mobile, rce, ia, exploracao-ativa, supply-chain]
 ---
 
 # Apps Android
+
+## 2026-12-21 — Pesquisador encadeia falha em anexos RCS para RCE zero-click no Google Messages (sem CVE)
+- **Tipo:** Vulnerabilidade Mobile / Mensageria RCS (Android / Google Messages — sem CVE)
+- **Resumo:** O pesquisador Gabriele Digregorio demonstrou execução nativa de código *zero-click* dentro do processo do **Google Messages** no Android via **RCS** (relatada ao Google MVRP em 02/09 e premiada com bônus de US$ 5 mil, sem indícios de ataques reais). Como o app baixa anexos RCS em segundo plano com o nome original do remetente, um *path traversal* (`../`) permitia sobrescrever dois arquivos internos de configuração do módulo antispam (MDD); ao receber depois um SMS comum de número desconhecido após reinício do app, a cadeia explorava o interpretador **TinyScheme** e corrupção de memória heap (`STRING_PROJECTION`) com sequestro de *vtable* persistente até a limpeza dos dados do aplicativo.
+- **Afetados / Correção:** O Google bloqueou o *path traversal* no nome do anexo (build `328483063`), rejeitou formatos legados do TensorFlow Lite e removeu o **TinyScheme** (build `329290063`), mantendo porém dois bugs subjacentes sem patch isolado (segundo *traversal* no MDD e `STRING_PROJECTION`), tornados inalcançáveis pelo fechamento da entrada RCS. Manter o **Google Messages** atualizado pela Play Store.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html) (21/12/2026)
+
+## 2026-12-21 — Campanha BTMOB abusa do pacote CyberArmor com iscas brasileiras no Android
+- **Tipo:** Malware Mobile / Ofuscação Android (STAR Labs / BTMOB)
+- **Resumo:** Relatório da **STAR Labs** identificou amostras recentes de dezembro/2026 do trojan Android **BTMOB** usando iscas em português direcionadas a **alvos brasileiros** e escondendo payloads atrás do kit *open-source* de endurecimento **CyberArmor**. Os operadores desativaram as checagens de runtime da ferramenta e a usaram apenas para cifrar arquivos `.dex` e assets do RAT (embutindo a chave KEK após um marcador fixo dentro do próprio APK).
+- **Fontes:** [The Hacker News — Recap](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html) (21/12/2026), STAR Labs
 
 ## 2026-12-17 — Exploit ligado à Candiru permitia execução zero-click no WeChat para Android via pedido de amizade
 - **CVE / Severidade:** CVE-2026-51936 (SQLCipher) + cadeia de 6 falhas no WeChat
