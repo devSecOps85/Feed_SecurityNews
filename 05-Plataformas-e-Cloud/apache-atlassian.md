@@ -1,18 +1,18 @@
 ---
 tecnologia: Apache e Atlassian
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-12-18
+ultima_atualizacao: 2026-12-21
 tags: [plataformas-cloud, cisa-kev, exploracao-ativa, rce, zero-day, ia]
 ---
 
 # Apache e Atlassian
 
 ## 2026-12-18 — Apache Traffic Server corrige 39 falhas, incluindo duas CVSS 3.1 10.0 de smuggling e bypass de ACL
-- **CVE / Severidade:** CVE-2026-150577 (CVSS 3.1: 10.0 / 4.0: 7.8 — *smuggling* via `Transfer-Encoding: chunked` duplicado), CVE-2026-150543 (CVSS 3.1: 10.0 / 4.0: 7.8 — bypass de ACL por IP em `PLUGIN`), CVE-2026-150536 (CVSS 3.1: 9.3 / 4.0: 9.2 — colisão de hash de cabeçalho) e CVE-2026-150582 (bypass de `ip_allow`), além de `CVE-2026-150542` e `CVE-2026-150548`
-- **Status:** Patch disponível (sem exploração ativa relatada)
+- **CVE / Severidade:** CVE-2026-150577 (CVSS 3.1: 10.0 / 4.0: 7.8 — *smuggling* via `Transfer-Encoding: chunked` duplicado), CVE-2026-150543 (CVSS 3.1: 10.0 / 4.0: 7.8 — bypass de ACL por IP em `PLUGIN`), CVE-2026-150536 (CVSS 3.1: 9.3 / 4.0: 9.2 — colisão de hash de cabeçalho), CVE-2026-150534 (Importante — *buffer overflow* no plugin experimental `stek_share`) e CVE-2026-150582 (bypass de `ip_allow`), além de `CVE-2026-150542` e `CVE-2026-150548`
+- **Status:** Patch disponível (sem exploração ativa relatada pela ASF)
 - **Resumo:** A Apache Software Foundation lançou correções para **39 vulnerabilidades** no proxy/cache **Apache Traffic Server** (5 Importantes, 33 Moderadas e 1 Baixa), com destaque para duas falhas de *HTTP request smuggling* (`CVE-2026-150577`, regressão de abril/julho em `9.2.15–10.2.1`; e `CVE-2026-150536` afetando todas as versões `9.x` e `10.x <= 10.2.1`) e um erro *fail-open* em regras ACL de *remap* por IP (`CVE-2026-150543` em `10.2.0–10.2.1`).
-- **Afetados / Correção:** Atualizar imediatamente para **Apache Traffic Server `9.2.17`** (ramo `9.x`) ou **`10.2.2`** (ramos `10.1.x` e `10.2.x`). Como mitigação parcial até o patch, bloquear múltiplas linhas `Transfer-Encoding` ou valores `chunked` repetidos no proxy frontal/WAF (embora não mitigue a `CVE-2026-150536`).
-- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html) (18/12/2026), Apache, Corgea
+- **Afetados / Correção:** Afeta `9.0.0–9.2.16`, `10.0.0–10.1.5` e `10.2.0–10.2.1`. Atualizar imediatamente para **Apache Traffic Server `9.2.17`** (ramo `9.x`) ou **`10.2.2`** (ramos `10.1.x` e `10.2.x`). Como mitigação parcial até o patch, bloquear múltiplas linhas `Transfer-Encoding` ou valores `chunked` repetidos no proxy frontal/WAF (embora não mitigue a `CVE-2026-150536`).
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html) (18/12/2026), [SecurityWeek](https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/) (21/12/2026), Apache, Corgea
 
 ## 2026-12-10 — Apache HTTP Server 2.4.72 corrige falha crítica no mod_http2 com lookup DNS reverso (CVE-2026-137827)
 - **CVE / Severidade:** CVE-2026-137827 (Crítica)

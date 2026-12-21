@@ -7,6 +7,17 @@ tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 
 # Violações e Incidentes
 
+## 2026-12-21 — Quest Diagnostics confirma vazamento de dados médicos e SSNs atingindo 2,45 milhões de pessoas
+- **Tipo:** Incidente / Saúde e Vazamento de Dados (Quest Diagnostics)
+- **Resumo:** A rede norte-americana de laboratórios clínicos **Quest Diagnostics** informou à SEC que invasores acessaram dados de **2,45 milhões de pessoas** no sistema **Quanum Lab Services Manager (LSM)** entre **12 e 21/10/2026** (descoberto em 21/10 e restaurado em 23/10, sem interrupção operacional nem reivindicação conhecida de ransomware). Os dados expostos variam por paciente e incluem nomes, contatos, datas de nascimento, gênero, **SSNs**, códigos de diagnóstico, resultados laboratoriais e informações de plano de saúde (sem dados financeiros ou CNH).
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/) (21/12/2026), Quest Diagnostics
+
+## 2026-12-21 — Atacantes executam código malicioso no Gemini CLI, Genesis e builds open-source via PRs não mesclados
+- **Tipo:** Incidente / Supply Chain e CI-CD (GitHub Actions / Vercel / Netlify)
+- **Resumo:** Pesquisadores da **SafeDep**, **StepSecurity** e **OX Security** revelaram duas ondas consecutivas (`massimotest2028`, com 20 PRs em 11 projetos, e `nespresso2020`, com 14 PRs em 11 projetos, fechados em minutos sem merge) que executaram scripts maliciosos em pipelines de CI e builds de preview sem depender do gatilho bloqueado `pull_request_target`. O código rodou via jobs encadeados (`workflow_run`) e builds de preview no **Gemini CLI** (capturando a `GEMINI_API_KEY` de 39 caracteres cifrada em artefato público de 812 bytes), **Genesis** (exfiltrando metadados de repositório privado e variáveis via backend Python no `pip install` para artefato de 11,7 MB), **Supabase, Excalidraw, tRPC, Material UI, Chakra UI e Strapi docs** (enquanto a equipe do `nodejs.org` confirmou que seu preview continha apenas valores públicos). Artefatos e payloads (`capture-secret.cjs`, `_env_check.cjs`, `_build_backend.py`) enviaram saídas cifradas a tópicos `ntfy[.]sh` e `webhook[.]site`.
+- **Afetados / Correção:** Rotacionar segredos acessíveis aos builds/previews de forks, excluir artefatos/caches de execuções suspeitas, ativar *Git Fork Protection* na Vercel e revisar políticas de deploy não confiável no Netlify.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html) (21/12/2026), SafeDep, StepSecurity, OX Security
+
 ## 2026-12-21 — Fisco britânico (HMRC) sofre repreensão da ICO por vazamento de 8,5 milhões de registros via falha antiga no WebLogic
 - **CVE / Severidade:** `CVE-2017-10271` (Oracle WebLogic WLS Security) e `CVE-2020-2555` (Oracle Coherence, CVSS 9.8 — tentativa sem sucesso)
 - **Tipo:** Incidente / Governo e Gestão de Vulnerabilidades (HMRC / ICO)

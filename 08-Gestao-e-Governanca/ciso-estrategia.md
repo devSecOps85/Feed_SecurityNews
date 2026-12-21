@@ -1,11 +1,16 @@
 ---
 tecnologia: CISO e Estratégia
 categoria: Gestão e Governança
-ultima_atualizacao: 2026-12-17
+ultima_atualizacao: 2026-12-21
 tags: [gestao-governanca, exploracao-ativa, sem-patch, ia]
 ---
 
 # CISO e Estratégia
+
+## 2026-12-21 — Balanço 2026: aceleração por IA supera capacidade tradicional de remediação e governança
+- **Tipo:** Análise / Estratégia e Gestão de Riscos (SecurityWeek)
+- **Resumo:** Análise de fim de ano da **SecurityWeek** aponta que 2026 marcou a ruptura na velocidade da cibersegurança: segundo o Verizon DBIR 2026 (31 mil+ incidentes), a exploração de vulnerabilidades (**31%**) ultrapassou o abuso de credenciais como principal vetor inicial pela primeira vez em 19 anos, terceiros estiveram envolvidos em **48%** das violações e o GTIG registrou alta de 8 para **11 zero-days mensais**. Diante de mais de 3.800 correções da Microsoft apenas entre out–dez/2026 e incidentes em Microsoft 365, FAA, JPMorgan e NSA, o texto destaca que velocidade de patch não substitui resiliência operacional, recomendando governança de delegação para IA agêntica, uso operacional de SBOM/AIBOM/VEX, cripto-agilidade pós-quântica e garantia contínua baseada em recuperação testada.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/) (21/12/2026)
 
 ## 2026-12-17 — CERT-EU recomenda desligar sistemas não essenciais no fim de ano; Windscribe deixa o Canadá após Lei C-22
 - **Tipo:** Governança / Superfície de Ataque e Regulação (CERT-EU / Windscribe)
