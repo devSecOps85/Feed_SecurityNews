@@ -1,11 +1,16 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-21
+ultima_atualizacao: 2026-12-23
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento, cisa-kev]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-23 — Campanha assistida por IA (ARTEX e Hermes) mira mais de 130 organizações aeroespaciais e de defesa nos EUA e Europa
+- **Tipo:** APT / Espionagem e Ameaças com IA (Hunt.io / ARTEX / Hermes)
+- **Resumo:** A **Hunt.io** revelou uma campanha operada entre outubro e novembro por atores de língua chinesa (evidenciada por scripts, documentação e arquivos operacionais em quatro servidores expostos contendo ~30 mil arquivos) que empregou pipelines dos frameworks agênticos **ARTEX** (sobre **DeepSeek**) e **Hermes** (sobre **DeepSeek** e **Grok**) contra **mais de 130 organizações** aeroespaciais e de defesa dos EUA e Europa — incluindo fornecedores de armas, *think tanks* e menções em script a Collins Aerospace, RTX, Raytheon e UTC. Os agentes varreram ~320 servidores **JFrog Artifactory** obtendo acesso administrativo em **138 instâncias** (com RCE em dezenas delas, inclusive fabricante aeroespacial europeu), enumeraram 457 ativos de empresa de medição de rede e sondaram plataformas de IA em **três laboratórios nacionais dos EUA** (achando duas instâncias expostas de Open WebUI) além do assistente de IA interno de uma grande contratante de defesa norte-americana.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/) (23/12/2026), Hunt.io
 
 ## 2026-12-21 — Grupo chinês Silver Fox expande ataques à Belarus com ValleyRAT via phishing no Telegram e ISOs
 - **Tipo:** APT / Espionagem Cibernética e Phishing (Silver Fox / ValleyRAT — Kaspersky / Palo Alto Unit 42)

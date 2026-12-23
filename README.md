@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-21 16:34 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-23 17:45 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -14,6 +14,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-23 | **MongoDB Ops Manager** (`CVE-2026-155101`, CVSS 9.8 / 9.3) | Falha no reset de senha permite redefinir **Global Owner** sem login com autorregistro padrão ativo; sem build público corrigido nomeado. | [mongodb.md](./03-Bancos-de-Dados/mongodb.md) |
 | 2026-12-21 | **Quantum CatDV Server `10.8.0`** (Zero-Day / Admin) | Falhas até então desconhecidas exploradas em incidente criam contas de administrador não autorizadas; auditar admins e restringir acesso. | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
 | 2026-12-07 | **Microsoft Exchange Server** (`CVE-2026-145693`, CVSS 9.3) | Zero-day de XSS/spoofing no OWA sob ataque ativo sem patch permanente; aplicar mitigação EM/EOMT. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
 | 2026-12-07 | **Apache Submarine** (`CVE-2026-129817`, CVSS 9.8) | Bypass de autenticação na API sem patch planejado (projeto aposentado); isolar rede e migrar. | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
@@ -27,11 +28,14 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-23 | **Trellix HX** (`CVE-2026-13403`, `CVE-2026-107105`, `CVE-2026-107101`) | Três falhas críticas ligadas a ataques *zero-day* entram no **ENISA KEV** (SSRF RCE e bypass); garantir auto-update de dez/2026. | [trellix.md](./05-Plataformas-e-Cloud/trellix.md) |
+| 2026-12-23 | **ServiceNow AI Platform** (`CVE-2026-138442`, CVSS 9.3) | *Sandbox escape* com RCE sem login entra no **CISA KEV** (prazo **25/12**); atualizar instâncias *self-hosted*. | [servicenow.md](./05-Plataformas-e-Cloud/servicenow.md) |
+| 2026-12-22 | **Nu HTML Checker (W3C)** (`GHSA-h42g-x9f9-rgvr`, CVSS 9.8) | RCE via Schematron/Saxon explorada por 32h contra o **W3C** (hashes copiados); atualizar para **`26.12.22`** e remover Saxon. | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
+| 2026-12-22 | **Apple iOS / iPadOS (MobileBackup / BoringSSL)** (`CVE-2026-145459` KEV, `CVE-2026-114015`) | Zero-day suspeito de uso direcionado entra no **CISA KEV** (prazo **25/12**) + falha AitM TLS; atualizar para `27.3.1` / `18.7.13`. | [apple-ios-macos.md](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md) |
 | 2026-12-21 | **Android / iOS Exploit Kits** (`CVE-2026-43499`, `CVE-2026-43284`, `CVE-2025-43520`) | Malwares **GhostBroker** e **DarkSwordBroker** e campanhas *drive-by* (**Coruna**, **DarkSword**, **GhostWave**) exploram falhas de kernel/WebKit ativamente; atualizar Android e iOS. | [malware-e-botnets.md](./07-Ameacas-APTs-e-Incidentes/malware-e-botnets.md) |
 | 2026-12-20 | **Mitel MiCollab / MiVB SVI** (`CVE-2026-146868`, `CVE-2026-146888` +6 CVEs sob ataque) | Oito falhas confirmadas sob exploração ativa e incluídas no **CISA KEV** (prazo 21/12; 15 corrigidas); atualizar para `10.3.0.105+` / `R2.1.0.9-6+`. | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
 | 2026-12-19 | **Acronis Backup (cPanel & WHM)** (`CVE-2026-152070`, `CVE-2026-152079`, CVSS 8.8) | Escalonamento local de privilégios sob ataques direcionados entra no **CISA KEV** (prazo 01/01/2027); atualizar para `1.9.3.1040 (HF6)`. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
 | 2026-12-18 | **SonicWall SMA 1000** (`CVE-2026-152654`, CVSS 9.8) | Bypass na REST API de gerência sob suspeita de tentativas de exploração em campo; atualizar para `12.4.3-04052+`. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
-| 2026-12-18 | **ServiceNow AI Platform** (`CVE-2026-138442`, CVSS 9.3) | *Sandbox escape* com RCE sem autenticação teve exploração limitada pré-patch; atualizar instâncias *self-hosted*. | [servicenow.md](./05-Plataformas-e-Cloud/servicenow.md) |
 | 2026-12-18 | **Ping Identity PingAM** (`CVE-2026-133146`, CVSS 9.5) | Registro de usuário reservado dá privilégio elevado temporário; incluída no **CISA KEV** (prazo 20/12). | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
 | 2026-12-18 | **Barracuda ESG** (`CVE-2026-151754`, CVSS 9.2) | Injeção de comandos no portal de logs dá `root` sob ataque zero-day e no **CISA KEV** (prazo 20/12); aplicar `BNSF-40690` / `9.4.0.033+`. | [barracuda.md](./01-Redes-e-Infraestrutura/barracuda.md) |
 | 2026-12-18 | **Drupal Core (JSON:API)** (`CVE-2026-154269`) | Falha zero-day no JSON:API expõe dados restritos e entra no **CISA KEV** (prazo 20/12); atualizar (`12.0.1` / `11.5.1` / `11.4.15` / `10.6.24`). | [drupal.md](./05-Plataformas-e-Cloud/drupal.md) |
@@ -42,8 +46,6 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | 2026-12-16 | **SAP NetWeaver AS ABAP** (`CVE-2026-120017`, CVSS 10.0) | Bypass de autenticação SAML 2.0 permite personificar `DDIC`/`SAP*` sob exploração ativa; aplicar patch nov/2026. | [sap.md](./05-Plataformas-e-Cloud/sap.md) |
 | 2026-12-16 | **VMware vCenter Server** (`CVE-2026-123903`, CVSS 9.8) | Bypass no `vmdir` incluído no **CISA KEV** (prazo 18/12) após ataque assistido por IA com roubo de chave SAML; atualizar (`VMSA-2026-0011`). | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
 | 2026-12-16 | **ONLYOFFICE Workspace** (`CVE-2026-142119`, CVSS 9.8) | RCE sem autenticação via `ViewState` no Mono/Linux explorada como zero-day e incluída no **CISA KEV**; atualizar para `12.9.0+`. | [onlyoffice.md](./05-Plataformas-e-Cloud/onlyoffice.md) |
-| 2026-12-15 | **Citrix NetScaler SVM** (`CVE-2026-141110`, CVSS 9.4) | Bypass de autenticação explorado ativamente por suspeito agente de IA para roubo de configs; aplicar builds dez/2026. | [citrix.md](./01-Redes-e-Infraestrutura/citrix.md) |
-| 2026-12-14 | **Vite** (`CVE-2026-140097`, CVSS 9.1) | RCE em servidores dev expostos implanta backdoor em memória visando tokens do Claude Code/Codex (**CISA KEV**); atualizar. | [javascript-nodejs.md](./02-Linguagens-e-Runtimes/javascript-nodejs.md) |
 
 ---
 
@@ -61,7 +63,9 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Juniper Networks (`juniper.md`)](./01-Redes-e-Infraestrutura/juniper.md)
 - [Linux Kernel (`linux-kernel.md`)](./01-Redes-e-Infraestrutura/linux-kernel.md)
 - [NGINX e F5 (`nginx-f5.md`)](./01-Redes-e-Infraestrutura/nginx-f5.md)
+- [OpenWrt (`openwrt.md`)](./01-Redes-e-Infraestrutura/openwrt.md)
 - [Perforce Puppet (`puppet.md`)](./01-Redes-e-Infraestrutura/puppet.md)
+- [Resolvedores DNS / DNSSEC (`dns-resolvers.md`)](./01-Redes-e-Infraestrutura/dns-resolvers.md)
 - [Tor (`tor.md`)](./01-Redes-e-Infraestrutura/tor.md)
 - [UnrealIRCd (`unrealircd.md`)](./01-Redes-e-Infraestrutura/unrealircd.md)
 
@@ -78,6 +82,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Ruby (`ruby.md`)](./02-Linguagens-e-Runtimes/ruby.md)
 
 ### 03. Bancos de Dados
+- [MongoDB (`mongodb.md`)](./03-Bancos-de-Dados/mongodb.md)
 - [MySQL (`mysql.md`)](./03-Bancos-de-Dados/mysql.md)
 - [Oracle (`oracle.md`)](./03-Bancos-de-Dados/oracle.md)
 - [PostgreSQL (`postgresql.md`)](./03-Bancos-de-Dados/postgresql.md)
@@ -98,6 +103,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Docker Sandboxes (`docker.md`)](./05-Plataformas-e-Cloud/docker.md)
 - [GeoServer (`geoserver.md`)](./05-Plataformas-e-Cloud/geoserver.md)
 - [GitLab (`gitlab.md`)](./05-Plataformas-e-Cloud/gitlab.md)
+- [Grafana (`grafana.md`)](./05-Plataformas-e-Cloud/grafana.md)
 - [JetBrains TeamCity (`jetbrains.md`)](./05-Plataformas-e-Cloud/jetbrains.md)
 - [Linux KVM (`linux-kvm.md`)](./05-Plataformas-e-Cloud/linux-kvm.md)
 - [Microsoft Cloud e Segurança (`microsoft-cloud.md`)](./05-Plataformas-e-Cloud/microsoft-cloud.md)
@@ -110,6 +116,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [SAP NetWeaver (`sap.md`)](./05-Plataformas-e-Cloud/sap.md)
 - [ServiceNow (`servicenow.md`)](./05-Plataformas-e-Cloud/servicenow.md)
 - [Splunk (`splunk.md`)](./05-Plataformas-e-Cloud/splunk.md)
+- [Trellix (`trellix.md`)](./05-Plataformas-e-Cloud/trellix.md)
 - [Vates Xen Orchestra (`vates-xen-orchestra.md`)](./05-Plataformas-e-Cloud/vates-xen-orchestra.md)
 - [WordPress — WP Rocket (`wordpress.md`)](./05-Plataformas-e-Cloud/wordpress.md)
 - [Zimbra Collaboration Suite (`zimbra.md`)](./05-Plataformas-e-Cloud/zimbra.md)

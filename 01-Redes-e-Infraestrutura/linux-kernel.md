@@ -1,10 +1,17 @@
 ---
 tecnologia: Linux Kernel
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-19
+ultima_atualizacao: 2026-12-23
 ---
 
 # Linux Kernel
+
+## 2026-12-23 — Projeto Linux publica 548 CVEs em um dia, incluindo falha de 14 anos no driver TUN que lê memória do kernel
+- **CVE / Severidade:** `CVE-2026-146388` (TUN — leitura arbitrária na memória do kernel), `CVE-2026-146391` (TAP), `CVE-2026-157425` (iSCSI target — DoS pré-login) e `CVE-2026-157519` (`perf`)
+- **Status:** Patch upstream disponível (Debian 12/13 ainda pendentes para TUN/iSCSI; sem relatos de exploração ativa)
+- **Resumo:** Em 22/12, a lista oficial de CVEs do kernel Linux publicou **548 novos identificadores em um único dia** (+71% sobre as duas semanas anteriores). Entre os destaques está a `CVE-2026-146388`, bug de 14 anos (desde o kernel `3.6`) no driver **TUN** onde fechar o dispositivo mantém um ponteiro para memória liberada, permitindo a usuário local não privilegiado (onde namespaces de usuário/rede forem permitidos) ler 8 bytes arbitrários de memória do kernel (variante semelhante no **TAP**, `CVE-2026-146391`, existe desde o kernel `2.6.34`). Já a falha `CVE-2026-157425` no **iSCSI target** (desde o kernel `4.12`) permite a qualquer cliente de rede derrubar o servidor de storage com *kernel oops* antes mesmo do login, e a `CVE-2026-157519` expõe memória via contagens do `perf`.
+- **Afetados / Correção:** Correções iniciais presentes nas séries upstream `7.4`, `7.3.10`, `6.18.69`, `6.12.123`, `6.6.166` e `6.1.196` (linhas `6.1`/`6.6` ainda sem patch listado para `perf`, ramos `5.15`/`5.10` em EOL dependem de distribuidores, e kernels de segurança do Debian 12/13 seguem pendentes para TUN/iSCSI; patch complementar de lock foi enfileirado para `< 7.1`). Restringir acesso de rede a portais iSCSI até atualizar.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html) (23/12/2026), Kernel.org, Debian Security Tracker
 
 ## 2026-12-19 — Project Zero demonstra que falha crítica no TCP do kernel Linux (CVE-2026-98432) dispensa Multipath TCP
 - **CVE / Severidade:** CVE-2026-98432 (Crítica / CVSS 9.8)

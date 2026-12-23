@@ -1,16 +1,48 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-21
+ultima_atualizacao: 2026-12-23
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
 
+## 2026-12-23 — Vazamento na terceirizada Scala Communications expõe até 27,57 milhões de registros da seguradora Sompo
+- **Tipo:** Incidente / Seguros e Cadeia de Suprimentos (Sompo / Scala Communications)
+- **Resumo:** A seguradora japonesa **Sompo** informou que um ataque em **04/12/2026** contra o sistema de pesquisas `i-entry` operado pela terceirizada **Scala Communications** (acesso por ~15h, sem comprometer sistemas internos da Sompo nem ligação ao incidente de out/2026 no `i-ask`) expôs aproximadamente **27,57 milhões de registros**. Até **16,3 milhões** incluem nomes, contatos e números de apólices (11,62M com datas de nascimento), ~960 mil contêm respostas em texto livre com possíveis dados de saúde e há ainda registros de empregados atuais/antigos (sem dados bancários, cartões ou documentos nacionais).
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/) (23/12/2026), Sompo
+
+## 2026-12-23 — Voya Financial confirma invasão em dois portais com exposição de SSNs de milhares de consultores
+- **Tipo:** Incidente / Setor Financeiro e Vazamento de Dados (Voya Financial)
+- **Resumo:** Em comunicado à SEC em 21/12, a gigante norte-americana **Voya Financial** (~US$ 1,2 trilhão sob gestão/administração) revelou acesso não autorizado detectado em **29/10/2026** em dois portais — incluindo o **Voya for Professionals (VPro)** — com furto de dados pessoais e **SSNs** de consultores financeiros. Notificações estaduais no Texas (6.356) e Carolina do Sul (1.340) já somam ao menos **7.696 afetados** (fundos e acessos de clientes não foram impactados).
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/) (23/12/2026)
+
+## 2026-12-22 — W3C sofre invasão de 32h via falha crítica no Nu HTML Checker (GHSA-h42g-x9f9-rgvr) e reseta todas as senhas
+- **CVE / Severidade:** `GHSA-h42g-x9f9-rgvr` (Nu HTML Checker — Crítica / CVSS 9.8, sem CVE)
+- **Tipo:** Incidente / Exploração de Vulnerabilidade e Vazamento (W3C)
+- **Resumo:** O **World Wide Web Consortium (W3C)** redefiniu as senhas de todas as contas após um invasor explorar seu validador HTML público (**Nu HTML Checker**, permitindo que esquemas Schematron invocassem execução de código Java via componente **Saxon 9.1** embutido) e circular por sistemas internos por **32 horas**. Usando chaves SSH e senhas de sistema/backup descobertas, o atacante copiou o diretório com todos os **hashes de senhas** de usuários e leu caixas de e-mail de staff/conselho em busca de pagamentos/cripto, mantendo acesso potencial a repositórios de código e documentos de membros (especificações publicadas não foram alteradas).
+- **Afetados / Correção:** Operadores *self-hosted* do Nu HTML Checker (`vnu.jar`, `vnu.war`, `vnu-jar`, Docker e Maven Saxon-HE) devem atualizar imediatamente para a versão **`26.12.22`** (que remove Schematron e desvincula Saxon) e rotacionar todas as credenciais acessíveis ao serviço; usuários W3C devem trocar senhas reutilizadas.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html) (22/12/2026), W3C
+
+## 2026-12-22 — Aplicativo Yazio confirma exposição de 26,5 milhões de usuários após invasão a ambiente analítico
+- **Tipo:** Incidente / Aplicativos de Saúde e Extorsão (Yazio)
+- **Resumo:** A alemã **Yazio** notificou reguladores nos EUA (CA) e Alemanha sobre invasão ocorrida em **15–16/11/2026** (descoberta em 18/11) usando credenciais técnicas comprometidas para acessar ambiente interno de análise de dados. Segundo a autoridade de proteção de dados da Turíngia (TLfDI), cerca de **26,5 milhões de usuários** (~23% da base global, além de dados de funcionários, mídias e suporte) tiveram nomes, e-mails, datas de nascimento, perfis nutricionais/fitness e integrações como **Polar** potencialmente expostos (sem senhas ou cartões completos); segundo o Business Insider, invasores pediram resgate de € 25 mil, recusado pela empresa.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/) (22/12/2026), Business Insider
+
+## 2026-12-22 — Austrália atribui onda de ciberataques (incluindo Woolworths com 14M de clientes) a sindicatos criminosos
+- **Tipo:** Incidente / Varejo e Infraestrutura Comercial (Austrália — ACSC / Woolworths)
+- **Resumo:** A diretora do **ACSC** (Abigail Bradshaw) e o premiê Anthony Albanese confirmaram em 22/12 que sindicatos cibercriminosos estrangeiros visando ganho financeiro — e não atores estatais — conduziram a recente onda de ataques contra empresas australianas, incluindo **Woolworths** (invasões em 04 e 08/12 expondo ~**14 milhões de clientes** australianos e milhões na Nova Zelândia, mantendo compras/entregas online suspensas possivelmente até a Páscoa e causando desabastecimento temporário), **Australia Post**, **Monash IVF**, **Bunnings** e o serviço jurídico de NSW.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/) (22/12/2026)
+
+## 2026-12-22 — Click (ex-ClickDimensions) tira plataforma do ar após abuso de segredos de aplicativos em 18 tenants
+- **Tipo:** Incidente / Cloud, Marketing e Credenciais (Click / Huntress)
+- **Resumo:** A plataforma de automação de marketing **Click** (ex-ClickDimensions) suspendeu temporariamente o serviço após a **Huntress** detectar abuso não autorizado de *client secrets* de clientes em **18 tenants** do **Microsoft 365** e **Google Workspace** (obtendo tokens para Dataverse, Azure Resource Manager e Microsoft Graph, e adicionando 6 novos segredos em 3 apps de um tenant via tomada de conta do proprietário), a partir dos blocos `38.179.74[.]0/24`, `149.126.93[.]0/24`, `154.64.155[.]0/24` com UAs `Python-urllib/3.12` / `python-requests/2.34.2`. Clientes online devem remover imediatamente o *client secret* associado ao app Click no **Microsoft Entra ID** e auditar contas proprietárias.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html) (21/12/2026), Click, Huntress
+
 ## 2026-12-21 — Incidentes em sequência atingem ScyllaDB (11 clientes), Thread, Akamai Guardicore e Quantum CatDV Server
 - **Tipo:** Incidentes Corporativos / Nuvem, IA e Exploração de Zero-Day (ScyllaDB / Thread / Akamai / Quantum)
-- **Resumo:** Quatro novos incidentes corporativos foram compilados no boletim semanal: (1) **ScyllaDB** confirmou acesso não autorizado entre 16 e 18/12 usando credenciais roubadas em suas contas de nuvem para ler segredos e abrir acesso de rede a clusters gerenciados, notificando **11 clientes afetados** após leitura de dados e rotacionando credenciais; (2) o service desk de IA **Thread** tirou a plataforma de produção do ar em 20/12 após atividade não autorizada originada do IP `47.74.8[.]171`; (3) a **Akamai** investiga acesso não autorizado limitado ao ambiente **Akamai Guardicore** (sem evidência até o momento de impacto a clientes); e (4) a **Quantum** revelou que invasores exploraram vulnerabilidades até então desconhecidas no **CatDV Server `10.8.0`** para criar contas de administrador não autorizadas e obter acesso autenticado à aplicação em ambiente de cliente.
-- **Fontes:** [The Hacker News — Recap](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html) (21/12/2026)
+- **Resumo:** Quatro novos incidentes corporativos ganharam destaque nesta semana: (1) **ScyllaDB** confirmou invasão inicial em 16–18/12 — detalhada em relatório forense da **NebuSec** em 22/12 como originada via **SSRF** em visualizador de builds Jenkins exposto à internet, permitindo extrair o token admin do Jenkins, decriptar credenciais de produção, abrir regras de firewall em **11 clusters de clientes** e até **retornar no sábado 19/12 às 18:52 UTC** usando credenciais AWS que haviam sido apagadas do Jenkins mas **não revogadas na nuvem** (IOCs `43.250.54[.]169`, `43.250.54[.]165`, `84.201.5[.]230`, usuário `scylla_user`; clientes devem auditar CloudTrail de 16 a 19/12); (2) o service desk de IA **Thread** tirou a plataforma de produção do ar em 20/12 após atividade não autorizada do IP `47.74.8[.]171`; (3) a **Akamai** investiga acesso não autorizado limitado ao ambiente **Akamai Guardicore**; e (4) a **Quantum** revelou exploração de falhas desconhecidas no **CatDV Server `10.8.0`** para criar contas admin não autorizadas.
+- **Fontes:** [The Hacker News — Recap](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html) (21/12/2026 e [23/12/2026](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)), NebuSec, ScyllaDB
 
 ## 2026-12-21 — Quest Diagnostics confirma vazamento de dados médicos e SSNs atingindo 2,45 milhões de pessoas
 - **Tipo:** Incidente / Saúde e Vazamento de Dados (Quest Diagnostics)
@@ -131,8 +163,8 @@ tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 
 ## 2026-12-10 — Nestlé confirma acesso não autorizado a dados de funcionários, consumidores e parceiros
 - **Tipo:** Atualização de Incidente / Vazamento de Dados (Nestlé)
-- **Resumo:** Atualizando a investigação de 08/12, a **Nestlé** confirmou oficialmente que invasores acessaram sistemas corporativos contendo dados de funcionários, consumidores e parceiros de negócios (os grupos **Emperador** e **The Cabal** reivindicaram ~51 GB / ~988 mil registros ligados ao Microsoft Entra ID). A empresa acionou especialistas externos e autoridades, mantendo fábricas e cadeia de suprimentos operando normalmente.
-- **Fontes:** SecurityWeek (10/12/2026), Nestlé
+- **Resumo:** Atualizando a investigação de 08/12, a **Nestlé** confirmou oficialmente que invasores acessaram sistemas corporativos contendo dados de funcionários, consumidores e parceiros de negócios (os grupos **Emperador** e **The Cabal** reivindicaram ~51 GB / ~988 mil registros ligados ao Microsoft Entra ID; em 22/12, o *HaveIBeenPwned* confirmou a exposição de **mais de 1 milhão de endereços de e-mail**, além de nomes, telefones, cargos, empregadores e localizações). A empresa acionou especialistas externos e autoridades, mantendo fábricas e cadeia de suprimentos operando normalmente.
+- **Fontes:** SecurityWeek (10/12/2026 e [22/12/2026](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)), Nestlé, Have I Been Pwned
 
 ## 2026-12-09 — Vazamento de dados no Australia Post atinge 5,3 milhões de pessoas
 - **Tipo:** Vazamento de Dados / Incidente (Australia Post)

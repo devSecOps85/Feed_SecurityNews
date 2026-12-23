@@ -1,11 +1,21 @@
 ---
 tecnologia: Cibercrime e Extorsão
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-21
+ultima_atualizacao: 2026-12-22
 tags: [ameacas-incidentes, exploracao-ativa, rce, ia, vazamento]
 ---
 
 # Cibercrime e Extorsão
+
+## 2026-12-22 — Novo kit AitM Demon Cookies burla MFA no Microsoft 365; NovaTokens (IA) e JuggedSMS expandem PhaaS e vishing bancário
+- **Tipo:** Cibercrime / Phishing AitM e Vishing (ZeroBEC / urlscan)
+- **Resumo:** A **ZeroBEC** detalhou o kit *adversary-in-the-middle* (**AitM**) **Demon Cookies** (`v3.5.9` em `94.154.32[.]198:8443` e outros 6 países, com pistas de desenvolvimento assistido por IA), usado desde 11/12 com falsos documentos **Adobe Sign** e convites de calendário (`noacss[.]pk`) que geram código de 9 dígitos no navegador antes de redirecionar à página falsa do **Microsoft 365** (`98oiukjq.f1maimigp[.]com`) para roubar sessões protegidas por MFA. Na mesma análise, a ZeroBEC identificou a plataforma **NovaTokens** (70 painéis) usando iscas de tokens gratuitos do Claude para aplicar *device code phishing* no M365 ou AitM no Google Workspace, enquanto a **urlscan** expôs kit com *proof-of-work* e aprovação manual mirando ~40 bancos do Reino Unido e EUA integrado a softphone no Telegram (`sip.refund[.]ac`) e à ferramenta **JuggedSMS / JuggedP1bot** para vishing automatizado.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html) (22/12/2026), ZeroBEC, urlscan
+
+## 2026-12-22 — EUA revelam denúncia contra membros franceses do ShinyHunters por ataques a mais de 60 empresas e operação do BreachForums
+- **Tipo:** Cibercrime / Decisão Judicial e Aplicação da Lei (DOJ / ShinyHunters / TeamPCP)
+- **Resumo:** O Departamento de Justiça dos EUA (**DOJ**) tornou pública denúncia contra os franceses **Adel Zohair El Mainy** (`Yuro`/`YuroSH`, 23 anos — o mesmo **Adel E.** citado no julgamento holandês de Pepijn van der Stap) e **Rafael Lenoir** (`Hollow`/`Clown Piece`/`Trihash`, 27 anos), presos na França em jun e set/2025. A dupla é acusada de invadir mais de **60 empresas** (2020–2021), extorquir ao menos **30 vítimas** entre 2023 e 2025 (exigindo >US$ 30 milhões e recebendo >US$ 6,9 milhões, além de vender base de 70M de clientes de telecom) e operar o fórum **BreachForums**. A investigação destacou ainda conflitos internos com o grupo **TeamPCP**, que usou ferramenta de IA para desenvolver zero-day em ferramenta de administração open-source antes de romper parceria após o ShinyHunters reter pagamentos de extorsão.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html) (22/12/2026), DOJ
 
 ## 2026-12-21 — Suspeito ligado ao ShinyHunters (Pepijn van der Stap) é acusado na Holanda de planejar assassinatos de pesquisador ex-Google e ex-membro
 - **Tipo:** Cibercrime / Extorsão e Aplicação da Lei (Holanda / ShinyHunters / The Com)

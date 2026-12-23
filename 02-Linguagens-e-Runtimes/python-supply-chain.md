@@ -1,11 +1,17 @@
 ---
 tecnologia: Python / Supply Chain (PyPI)
 categoria: Linguagens e Runtimes
-ultima_atualizacao: 2026-12-14
+ultima_atualizacao: 2026-12-22
 tags: [linguagens-runtimes, supply-chain, rce]
 ---
 
 # Python / Supply Chain (PyPI)
+
+## 2026-12-22 — Atacantes comprometem pipeline de release do `pymilvus` no PyPI (`3.0.6`) e invadem CI do Open Interpreter
+- **Tipo:** Ataque à Cadeia de Suprimentos (*Supply Chain* / PyPI e GitHub Actions)
+- **Resumo:** Pesquisadores da **SafeDep, Socket, StepSecurity, JFrog, Aikido, Endor Labs e OX Security** detectaram em 22/12 o comprometimento da versão **`3.0.6`** do SDK oficial **`pymilvus`** (Milvus/Zilliz) via commit da conta de automação `sre-ci-robot` usando *PyPI Trusted Publishing* (e `3.1.0rc122` no TestPyPI). O código injetado em `pymilvus/__init__.py` disparava no `import pymilvus` um ladrão de credenciais cloud, tokens VCS e chaves do **Claude Code, Gemini CLI, OpenCode e OpenClaw** mirando `131.162.125[.]176:8080`, mas um erro de implementação causou falha antes da exfiltração (ficou ~30 min no PyPI). No mesmo dia, a **SafeDep** revelou invasão via conta do contribuidor `KillianLucas` em três repositórios do **Open Interpreter** (`openinterpreter`, `interpreter-workstation`, `oo-editors`) criando *branches* efêmeros (`i<Número>`, assinatura compatível com sub-tarefas do agente **ARTEX** segundo a ReliaQuest) para vazar **22 segredos de CI** (Apple, Azure, AWS) em HEX nos logs de execução, padrão similar aos ataques recentes a **Redis**, **Julia** e **Bex**.
+- **Afetados / Correção:** Remover `pymilvus 3.0.6` e fixar na versão segura **`3.0.5`**; limpar caches, reconstruir ambientes e rotacionar credenciais/segredos em runners e projetos potencialmente expostos.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html) (22/12/2026), SafeDep, Socket, StepSecurity, ReliaQuest
 
 ## 2026-12-14 — Pacote oficial `zotero-mcp-server` no PyPI foi sequestrado para distribuir malware em Windows e macOS
 - **Tipo:** Cadeia de Suprimentos / Malware em MCP (PyPI)

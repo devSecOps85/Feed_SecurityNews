@@ -1,11 +1,16 @@
 ---
 tecnologia: CISO e Estratégia
 categoria: Gestão e Governança
-ultima_atualizacao: 2026-12-21
+ultima_atualizacao: 2026-12-22
 tags: [gestao-governanca, exploracao-ativa, sem-patch, ia]
 ---
 
 # CISO e Estratégia
+
+## 2026-12-22 — Análise aponta gargalo de triagem após Microsoft corrigir mais de 19 mil CVEs em um ano
+- **Tipo:** Análise / Gestão de Vulnerabilidades e Estratégia (Tod Beardsley / runZero)
+- **Resumo:** Em coluna técnica na **SecurityWeek**, Tod Beardsley (VP de Pesquisa da runZero e membro do CVE Board) destaca que, entre dez/2025 e nov/2026, a Microsoft endereçou **mais de 19.360 CVEs** (pico de ~4.000 em out/2026, salto de 9x na média), mas apenas **22** (~0,1%) tiveram exploração pré-patch conhecida. Diante do aumento de achados e duplicatas gerados por LLMs, o texto argumenta que o gargalo deixou de ser descoberta para se tornar **triagem e validação**, recomendando inventários em tempo real legíveis por máquina, monitoramento contínuo de entrada/saída, erradicação de ativos EOL e caça a credenciais padrão.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/game-over-continue/) (22/12/2026)
 
 ## 2026-12-21 — Balanço 2026: aceleração por IA supera capacidade tradicional de remediação e governança
 - **Tipo:** Análise / Estratégia e Gestão de Riscos (SecurityWeek)

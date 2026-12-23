@@ -1,11 +1,16 @@
 ---
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-18
+ultima_atualizacao: 2026-12-22
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Mercado e Ferramentas de IA e Segurança
+
+## 2026-12-22 — Tophant detalha LLM ofensivo MopMonk-DS-1.0-Preview com ganho de 58% sobre DeepSeek no ExploitGym
+- **Tipo:** Pesquisa e Ferramentas / LLM Ofensivo (Tophant Technology / MopMonk AI)
+- **Resumo:** A chinesa **Tophant Technology** detalhou a arquitetura do **MopMonk-DS-1.0-Preview**, LLM especializado em *red teaming*, *pentest* e validação automatizada de exploits binários e web construído sobre o **DeepSeek-V4.1-Flash** (MoE de 552 bilhões de parâmetros, 8B–16B ativos). Após pré-treinamento contínuo em 241,1B tokens (31% conteúdo de segurança) e ajuste fino em 5,4B tokens de trajetórias verificadas em contêiner Docker com base *Cyber Wiki*, o modelo resolveu **211 de 869 alvos** no benchmark **ExploitGym** (taxa de **24,3%**, alta relativa de **58%** sobre os 15,3% do modelo base e acima de `Claude Opus 5` com 22,0%), reavivando discussões sobre governança de modelos duais.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html) (22/12/2026), Tophant / MopMonk AI
 
 ## 2026-12-18 — Palo Alto Networks confirma aquisição da Clutch Security (negócio estimado em ~US$ 500M)
 - **Tipo:** Mercado / M&A (Palo Alto Networks / Clutch Security)

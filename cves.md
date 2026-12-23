@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-21
+ultima_atualizacao: 2026-12-23
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,13 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | `CVE-2026-155101` | MongoDB Ops Manager | Sem patch público nomeado (autorregistro padrão afetado) | [mongodb.md](./03-Bancos-de-Dados/mongodb.md) |
+| 2026-12-23 | `CVE-2026-142621, CVE-2026-130389, CVE-2026-130388, CVE-2026-111006, CVE-2026-107509` | Grafana (SQL Expressions / Core) | Patch disponível (sem exploração conhecida; workaround `sqlExpressions = false`) | [grafana.md](./05-Plataformas-e-Cloud/grafana.md) |
+| 2026-12-23 | `CVE-2026-11721, CVE-2026-44690, CVE-2026-52688` | Resolvedores DNS (BIND 9 / Unbound / PowerDNS) | Patch disponível (jul/2026; sem exploração conhecida) | [dns-resolvers.md](./01-Redes-e-Infraestrutura/dns-resolvers.md) |
+| 2026-12-23 | `CVE-2026-146388, CVE-2026-146391, CVE-2026-157425, CVE-2026-157519` (+544 CVEs Linux) | Linux Kernel (TUN / TAP / iSCSI / perf) | Patch upstream disponível (`6.1.196`–`7.4`; Debian 12/13 pendentes em TUN/iSCSI) | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
+| 2026-12-23 | `CVE-2026-13403, CVE-2026-107105, CVE-2026-107101` | Trellix HX (Appliances) | Exploração zero-day / ENISA KEV / Patch disponível (auto-update desde 12/12) | [trellix.md](./05-Plataformas-e-Cloud/trellix.md) |
+| 2026-12-23 | `CVE-2022-0434` (+ `CVE-2026-125812` WP Rocket) | Malware e Botnets (MemuPlay / PentestCode) | Explorada por agente PentestCode (patch disponível) | [malware-e-botnets.md](./07-Ameacas-APTs-e-Incidentes/malware-e-botnets.md) |
+| 2026-12-22 | `CVE-2026-145459, CVE-2026-114015, CVE-2026-145443` | Apple (iOS / iPadOS / macOS `27.3.1` / BoringSSL) | Exploração zero-day suspeita / **CISA KEV** (`CVE-2026-145459`, prazo 25/12) / Patch disponível | [apple-ios-macos.md](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md) |
 | 2026-12-21 | `CVE-2026-43499, CVE-2026-43284, CVE-2025-43520` | Malware e Botnets (GhostBroker / DarkSwordBroker — Android e iOS) | Exploração ativa em malware e exploit kits móveis | [malware-e-botnets.md](./07-Ameacas-APTs-e-Incidentes/malware-e-botnets.md) |
 | 2026-12-21 | `CVE-2017-10271, CVE-2020-2555` | Violações e Incidentes (HMRC / Oracle WebLogic e Coherence) | Explorada em incidente de 2023 (patch disponível desde 2017 / 2020) | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
 | 2026-12-19 | `CVE-2026-98432` | Linux Kernel (IPv4 TCP options) | Teste em laboratório (sem MPTCP) / Patch disponível (out/2026) | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
@@ -18,7 +25,7 @@ tags: [cves, historico, referencia]
 | 2026-12-18 | `CVE-2026-146868, CVE-2026-146888, CVE-2026-155112, CVE-2026-155111, CVE-2026-155117, CVE-2026-146859, CVE-2026-146857, CVE-2026-146879` (+7 CVEs até 10.0) | Mitel MiCollab / MiVB SVI | Exploração ativa (8 CVEs) / CISA KEV (BOD 26-04 — prazo 21/12) / Patch disponível (`10.3.0.105+` / `R2.1.0.9-6+`) | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
 | 2026-12-18 | `CVE-2026-126533` | VMware (vSphere Supervisor / Kubernetes) | Patch pendente / Workaround disponível | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
 | 2026-12-18 | `CVE-2026-152654` | Firewalls (SonicWall SMA 1000) | Suspeita de tentativas de exploração / Patch emergencial (`12.4.3-04052+`) | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
-| 2026-12-18 | `CVE-2026-138442, CVE-2026-129922, CVE-2026-133518` | ServiceNow AI Platform | Exploração limitada pré-patch (`CVE-2026-138442`) / Patch disponível | [servicenow.md](./05-Plataformas-e-Cloud/servicenow.md) |
+| 2026-12-18 | `CVE-2026-138442, CVE-2026-129922, CVE-2026-133518` | ServiceNow AI Platform | Exploração limitada pré-patch / **CISA KEV** (`CVE-2026-138442`, BOD 26-04 — prazo 25/12) / Patch disponível | [servicenow.md](./05-Plataformas-e-Cloud/servicenow.md) |
 | 2026-12-18 | `CVE-2026-133146` | Ping Identity (PingAM) | Exploração ativa / CISA KEV (BOD 26-04 — prazo 20/12) / Patch disponível | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
 | 2026-12-18 | `CVE-2026-152070, CVE-2026-152079` | Acronis e Veeam (Acronis Backup cPanel & WHM) | Exploração ativa limitada / CISA KEV (BOD 26-04 — prazo 01/01/2027) / Patch disponível (`1.9.3.1040 HF6`) | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
 | 2026-12-18 | `CVE-2026-149556, CVE-2026-149557, CVE-2026-149558, CVE-2026-149568, CVE-2026-149565, CVE-2026-149559` | VMware (ESX / vCenter / Workstation / Fusion) | Patch disponível (sem exploração ativa relatada) | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
