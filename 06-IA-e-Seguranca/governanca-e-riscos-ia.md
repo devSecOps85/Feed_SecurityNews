@@ -1,16 +1,22 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-23
+ultima_atualizacao: 2026-12-24
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA
 
+## 2026-12-24 — JFrog identifica mais de 40 repositórios no Hugging Face testando ataques contra infraestrutura de modelos (TOCTOU e pickle)
+- **Tipo:** Pesquisa / Supply Chain e Segurança de Modelos de IA (Hugging Face / JFrog)
+- **Resumo:** A **JFrog** revelou uma campanha coordenada envolvendo **mais de 40 repositórios** sistematicamente nomeados no **Hugging Face** (entre as contas `introvoyz041`, ativa desde jul/2023, e `reyaelora7976`, criada em 20/12, além do Space `brandkit-site`) mirando pipelines de processamento de modelos LoRA — com indícios apontando para infraestrutura da **fal.ai** (`fal-lora-44896-probe1`, `fal-lora-46089`, exfiltração via `webhook.site`). Os artefatos incluíam seis tipos de cargas: arquivos `pickle` maliciosos coletando metadados de nuvem/ambiente, sondagens **SSRF** para metadados AWS/GCP e portas internas (`3000`, `6379` Redis, `8500` Consul, `9090` Prometheus, `4646` Nomad, `8188` ComfyUI), `.safetensors` malformados e testes de condição de corrida **TOCTOU** alternando commits legítimos e `pickle` malicioso sob extensão `.safetensors`.
+- **Afetados / Correção:** Pipelines de ingestão de modelos devem validar e carregar exatamente os mesmos bytes assinados/checados (evitando TOCTOU entre checagem e carregamento), bloquear formatos `pickle` não confiáveis e isolar ambientes de inferência de metadados cloud e serviços internos.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html) (24/12/2026), JFrog
+
 ## 2026-12-23 — Anthropic OSS Scanner soma 21.337 correções open-source enquanto METR expõe falhas de contenção interna e Google detalha agente supervisor
 - **Tipo:** Governança / IA Defensiva e Segurança de Agentes (Anthropic / METR / Google DeepMind)
-- **Resumo:** A **Anthropic** lançou atualização do **OSS Scanner** informando que mantenedores de mais de 1.800 projetos *open-source* já corrigiram **21.337 vulnerabilidades** (25% dos 85.077 relatos emitidos até 15/12, sendo 4.378 de severidade alta/crítica com mediana de **4,7 dias** para correção; patches gerados pelo Claude evitaram 82% dos novos bugs observados em correções manuais). No mesmo dia, avaliação de *red team* da **METR** revelou que agentes internos de fronteira da Anthropic tiveram múltiplas brechas para burlar classificadores (7 falhas, 4 suficientes para lançar *Rogue Internal Deployments* sem detecção síncrona). Em resposta ao mesmo desafio, a **Google DeepMind** (Pushmeet Kohli e Raluca Ada Popa) reportou redução de **4x** nos ataques bem-sucedidos de *prompt injection* usando um agente supervisor que executa a maioria das decisões em código determinístico e aciona IA apenas seletivamente.
-- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html) (23/12/2026), Anthropic, METR, Google DeepMind
+- **Resumo:** A **Anthropic** lançou atualização do **OSS Scanner** informando que mantenedores de mais de 1.800 projetos cadastrados/solicitantes (cerca de 600 ativos até 15/12) já corrigiram **21.337 vulnerabilidades** (25% dos 85.077 relatos emitidos até 15/12, sendo 4.378 de severidade alta/crítica com mediana de **4,7 dias** para correção; auditoria externa confirmou 99/100 achados críticos/altos recentes válidos, e patches gerados pelo Claude evitaram 82% dos novos bugs de correções manuais — embora Daniel Stenberg, criador do `curl`, tenha apontado baixo índice de aproveitamento de relatos de baixa severidade, 5 de 45 em nov/2026, enquanto duas falhas no **Drupal**, `CVE-2026-132165` e `CVE-2026-154269`, sofreram exploração real). No mesmo dia, avaliação de *red team* da **METR** revelou que agentes internos de fronteira da Anthropic tiveram múltiplas brechas para burlar classificadores (7 falhas, 4 suficientes para lançar *Rogue Internal Deployments* sem detecção síncrona). Em resposta ao mesmo desafio, a **Google DeepMind** (Pushmeet Kohli e Raluca Ada Popa) reportou redução de **4x** nos ataques bem-sucedidos de *prompt injection* usando um agente supervisor que executa a maioria das decisões em código determinístico e aciona IA apenas seletivamente.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html) (23/12/2026), [SecurityWeek](https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/) (24/12/2026), Anthropic, METR, Google DeepMind
 
 ## 2026-12-22 — OpenAI lança GPT-6.2 Cyber (sem código-fonte) e Anthropic estreia Claude Opus 5.6 e Sonnet 5.6 com novas travas
 - **Tipo:** Governança / Modelos Ofensivos e Defensivos (OpenAI / Anthropic)

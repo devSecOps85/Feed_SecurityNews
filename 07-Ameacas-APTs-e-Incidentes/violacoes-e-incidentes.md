@@ -1,7 +1,7 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-23
+ultima_atualizacao: 2026-12-24
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
@@ -40,9 +40,10 @@ tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 - **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html) (21/12/2026), Click, Huntress
 
 ## 2026-12-21 — Incidentes em sequência atingem ScyllaDB (11 clientes), Thread, Akamai Guardicore e Quantum CatDV Server
-- **Tipo:** Incidentes Corporativos / Nuvem, IA e Exploração de Zero-Day (ScyllaDB / Thread / Akamai / Quantum)
-- **Resumo:** Quatro novos incidentes corporativos ganharam destaque nesta semana: (1) **ScyllaDB** confirmou invasão inicial em 16–18/12 — detalhada em relatório forense da **NebuSec** em 22/12 como originada via **SSRF** em visualizador de builds Jenkins exposto à internet, permitindo extrair o token admin do Jenkins, decriptar credenciais de produção, abrir regras de firewall em **11 clusters de clientes** e até **retornar no sábado 19/12 às 18:52 UTC** usando credenciais AWS que haviam sido apagadas do Jenkins mas **não revogadas na nuvem** (IOCs `43.250.54[.]169`, `43.250.54[.]165`, `84.201.5[.]230`, usuário `scylla_user`; clientes devem auditar CloudTrail de 16 a 19/12); (2) o service desk de IA **Thread** tirou a plataforma de produção do ar em 20/12 após atividade não autorizada do IP `47.74.8[.]171`; (3) a **Akamai** investiga acesso não autorizado limitado ao ambiente **Akamai Guardicore**; e (4) a **Quantum** revelou exploração de falhas desconhecidas no **CatDV Server `10.8.0`** para criar contas admin não autorizadas.
-- **Fontes:** [The Hacker News — Recap](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html) (21/12/2026 e [23/12/2026](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)), NebuSec, ScyllaDB
+- **CVE / Severidade:** `CVE-2026-156441` (Quantum CatDV — CVSS 9.1) e `CVE-2026-156442` (Quantum CatDV — CVSS 7.7)
+- **Tipo:** Incidentes Corporativos / Nuvem, IA e Exploração de Zero-Day (ScyllaDB / Thread / Akamai / Quantum — CISA KEV)
+- **Resumo:** Quatro novos incidentes corporativos ganharam destaque nesta semana: (1) **ScyllaDB** confirmou invasão em 16–19/12 no **Scylla Cloud** — detalhada pela **NebuSec** e pela empresa em 22–24/12 — via zero-day de **SSRF** em visualizador de builds Jenkins exposto à internet, permitindo extrair o token admin do Jenkins, **clonar repositórios privados de código-fonte**, acessar estados Terraform, segredos de CI e chaves de produção, criar usuário IAM *backdoor* (neutralizado em 21/12 com políticas *deny-all*), abrir firewall em **11 clusters de clientes** e **retornar em 19/12** usando credenciais apagadas do Jenkins mas ainda ativas na nuvem (IOCs `43.250.54[.]169`, `43.250.54[.]165`, `84.201.5[.]230`, usuário `scylla_user`; host corrigido fora da internet em 20/12 e todas as chaves/VMs rotacionadas); (2) o service desk de IA **Thread** tirou a plataforma do ar em 20/12 após atividade do IP `47.74.8[.]171`; (3) a **Akamai** investiga acesso não autorizado ao ambiente **Akamai Guardicore**; e (4) a **Quantum** detalhou que os dois zero-days no **CatDV Server `< 10.8.1`** (`CVE-2026-156441` e `CVE-2026-156442`) foram explorados para criar contas admin e gravar arquivos via módulo de relatórios — entrando no **CISA KEV** em 23/12 (prazo **26/12**; corrigidos na **`10.8.1`**).
+- **Fontes:** [The Hacker News — Recap](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html) (21/12/2026, [23/12](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html) e [24/12](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)), [SecurityWeek](https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/) (24/12/2026 e [CatDV](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/)), NebuSec, ScyllaDB, CISA KEV
 
 ## 2026-12-21 — Quest Diagnostics confirma vazamento de dados médicos e SSNs atingindo 2,45 milhões de pessoas
 - **Tipo:** Incidente / Saúde e Vazamento de Dados (Quest Diagnostics)

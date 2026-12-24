@@ -1,11 +1,16 @@
 ---
 tecnologia: Mercado e Ferramentas de IA/Segurança
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-22
+ultima_atualizacao: 2026-12-24
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Mercado e Ferramentas de IA e Segurança
+
+## 2026-12-24 — Palo Alto Networks vai adquirir startup israelense Terra Security por ~US$ 500–550 milhões
+- **Tipo:** Mercado / M&A e Segurança Ofensiva com IA (Palo Alto Networks / Terra Security)
+- **Resumo:** A **Palo Alto Networks** anunciou acordo para adquirir a startup israelense **Terra Security** (fundada em 2024, US$ 38M captados; negócio estimado pela imprensa em ~US$ 500–550 milhões e conclusão prevista para o 3º tri fiscal de 2027), menos de uma semana após fechar acordo pela Clutch Security. A plataforma utiliza **agentes de IA** com supervisão humana e controles de segurança em produção para executar *pentest* e *red teaming* contínuos em rede, nuvem, identidade, APIs e sistemas de IA — aplicando ainda *virtual patches* — e será integrada ao **Cortex** (já ofertada pela Unit 42).
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/) (24/12/2026)
 
 ## 2026-12-22 — Tophant detalha LLM ofensivo MopMonk-DS-1.0-Preview com ganho de 58% sobre DeepSeek no ExploitGym
 - **Tipo:** Pesquisa e Ferramentas / LLM Ofensivo (Tophant Technology / MopMonk AI)

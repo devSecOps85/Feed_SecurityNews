@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-23
+ultima_atualizacao: 2026-12-24
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,9 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 | `CVE-2026-126983` | Windows (11 `23H2`–`26H2` / Server `2022`/`2025` — SMB AES-GMAC) | Divulgada / PoC discutida / **Sem patch da Microsoft** (Samba corrigido em dez/2026) | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
+| 2026-12-24 | `CVE-2026-125615, CVE-2026-144980, CVE-2026-139968, CVE-2026-154040, CVE-2026-150519` | Movable Type (Six Apart) | Exploração ativa (3 CVEs) / **CISA KEV** (`CVE-2026-125615`, `CVE-2026-144980`, prazo **26/12**) / Patch (`9.3.3` / `9.0.13` / `8.8.9`) | [movable-type.md](./05-Plataformas-e-Cloud/movable-type.md) |
+| 2026-12-24 | `CVE-2026-156441, CVE-2026-156442` | Violações e Incidentes (Quantum CatDV Server) | Exploração zero-day / **CISA KEV** (BOD 26-04 — prazo **26/12**) / Patch (`10.8.1`) | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
 | 2026-12-23 | `CVE-2026-155101` | MongoDB Ops Manager | Sem patch público nomeado (autorregistro padrão afetado) | [mongodb.md](./03-Bancos-de-Dados/mongodb.md) |
 | 2026-12-23 | `CVE-2026-142621, CVE-2026-130389, CVE-2026-130388, CVE-2026-111006, CVE-2026-107509` | Grafana (SQL Expressions / Core) | Patch disponível (sem exploração conhecida; workaround `sqlExpressions = false`) | [grafana.md](./05-Plataformas-e-Cloud/grafana.md) |
 | 2026-12-23 | `CVE-2026-11721, CVE-2026-44690, CVE-2026-52688` | Resolvedores DNS (BIND 9 / Unbound / PowerDNS) | Patch disponível (jul/2026; sem exploração conhecida) | [dns-resolvers.md](./01-Redes-e-Infraestrutura/dns-resolvers.md) |
