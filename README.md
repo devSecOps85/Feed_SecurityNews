@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-24 10:42 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-24 16:30 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -14,6 +14,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2026-12-24 | **PaperCut NG / MF** (Zero-Day / Ataques com IA) | Cadeias multiestágio geradas por IA sob ataque direcionado sem patch até **28/12 23:00 UTC** (`26.0.8`/`25.0.15`); isolar servidores da internet e checar IoCs. | [papercut.md](./05-Plataformas-e-Cloud/papercut.md) |
 | 2026-12-24 | **Windows 11 / Server (SMB AES-GMAC)** (`CVE-2026-126983`, CVSS 7.4/8.1) | Reuso de *nonce* com SMB Multichannel permite forjar tráfego SMB assinado sem conta e sem patch da Microsoft; exigir criptografia SMB. | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
 | 2026-12-23 | **MongoDB Ops Manager** (`CVE-2026-155101`, CVSS 9.8 / 9.3) | Falha no reset de senha permite redefinir **Global Owner** sem login com autorregistro padrão ativo; sem build público corrigido nomeado. | [mongodb.md](./03-Bancos-de-Dados/mongodb.md) |
 | 2026-12-07 | **Microsoft Exchange Server** (`CVE-2026-145693`, CVSS 9.3) | Zero-day de XSS/spoofing no OWA sob ataque ativo sem patch permanente; aplicar mitigação EM/EOMT. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
@@ -111,6 +112,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [N-able (`n-able.md`)](./05-Plataformas-e-Cloud/n-able.md)
 - [ONLYOFFICE Workspace (`onlyoffice.md`)](./05-Plataformas-e-Cloud/onlyoffice.md)
 - [OpenEMR (`openemr.md`)](./05-Plataformas-e-Cloud/openemr.md)
+- [PaperCut NG / MF (`papercut.md`)](./05-Plataformas-e-Cloud/papercut.md)
 - [Plesk (`plesk.md`)](./05-Plataformas-e-Cloud/plesk.md)
 - [RabbitMQ (`rabbitmq.md`)](./05-Plataformas-e-Cloud/rabbitmq.md)
 - [SAP NetWeaver (`sap.md`)](./05-Plataformas-e-Cloud/sap.md)
