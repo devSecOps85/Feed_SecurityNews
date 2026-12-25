@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-25 08:32 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-25 12:05 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -19,7 +19,6 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | 2026-12-07 | **Microsoft Exchange Server** (`CVE-2026-145693`, CVSS 9.3) | Zero-day de XSS/spoofing no OWA sob ataque ativo sem patch permanente; aplicar mitigação EM/EOMT. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
 | 2026-12-07 | **Apache Submarine** (`CVE-2026-129817`, CVSS 9.8) | Bypass de autenticação na API sem patch planejado (projeto aposentado); isolar rede e migrar. | [apache-atlassian.md](./05-Plataformas-e-Cloud/apache-atlassian.md) |
 | 2026-11-23 | **ASP.NET `Idunno.AntiCsrf`** (`CVE-2026-131914`, CVSS 9.3) | RCE sem autenticação sob exploração ativa e no CISA KEV; biblioteca descontinuada — remover dependência. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
-| 2026-11-20 | **Windows 11** (`FastUnlock`) | Zero-day físico sem patch na tela de bloqueio permite executar programas via Narrador. | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
 | 2026-11-19 | **Copeland XWEB EVO** (`CVE-2026-124010` / `CVE-2026-124014`) | RCE crítica como `root` em controladores de refrigeração (*End-of-Support*, sem patch) com sondagens ativas. | [ics-ot.md](./01-Redes-e-Infraestrutura/ics-ot.md) |
 
 ### Exploração Ativa / CISA KEV (Últimos 7 dias)

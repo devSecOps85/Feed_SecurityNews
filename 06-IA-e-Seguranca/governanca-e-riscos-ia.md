@@ -1,11 +1,16 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-24
+ultima_atualizacao: 2026-12-25
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA
+
+## 2026-12-25 — Estudo da Alice & Bob reduz para 1.388 qubits lógicos o requisito teórico contra RSA-2048 (sem risco imediato)
+- **Tipo:** Pesquisa / Criptografia Pós-Quântica (Alice & Bob / Shor / RSA-2048)
+- **Resumo:** A empresa de computação quântica **Alice & Bob** publicou pesquisa reduzindo a estimativa teórica de recursos necessários ao algoritmo de Shor para quebrar **RSA-2048** de 1.432 para **1.388 qubits lógicos** (com correção de erros) e cerca de **16% menos operações quânticas** principais — além de uma variante compacta com **1.200 qubits** que exige tempo computacional muito maior. A publicação ressalta que **não há risco imediato** ao RSA atual pela ausência de hardware capaz de executar tal ataque, reforçando o cronograma de transição preventiva para **criptografia pós-quântica (PQC)**.
+- **Fontes:** [SecurityWeek — In Other News](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/) (25/12/2026), Alice & Bob
 
 ## 2026-12-24 — JFrog identifica mais de 40 repositórios no Hugging Face testando ataques contra infraestrutura de modelos (TOCTOU e pickle)
 - **Tipo:** Pesquisa / Supply Chain e Segurança de Modelos de IA (Hugging Face / JFrog)

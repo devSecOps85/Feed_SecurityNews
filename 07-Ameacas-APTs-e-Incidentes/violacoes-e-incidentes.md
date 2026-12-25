@@ -1,11 +1,16 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-24
+ultima_atualizacao: 2026-12-25
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-25 — Ciberataques atingem setor energético polonês (Orlen em modo isolado e Tauron); USPS contém ataque reivindicado por The Cabal
+- **Tipo:** Incidente / Infraestrutura Crítica e Extorsão (Polônia — Orlen / Tauron / PSE | EUA — USPS / The Cabal)
+- **Resumo:** Na **Polônia**, empresas estratégicas de energia enfrentaram onda de ciberataques atribuída por autoridades a atores estatais do Leste: ransomware interrompeu o comércio de gás, terminais de pagamento de postos e portais da **Orlen** na Polônia, Lituânia e República Tcheca — levando a gigante a colocar a refinaria de Płock em *"island mode"* (refinarias e usinas seguiram operando) — enquanto a **Tauron** apura possível vazamento de clientes e o operador de rede **PSE** também esteve entre os alvos. Em incidente distinto nos **EUA**, o **USPS** confirmou ter contido invasão na semana de pico natalino sem interromper entregas postais, após o grupo de extorsão **The Cabal** reivindicar furto de registros de clientes, funcionários, transações e ~5.700 senhas em texto claro.
+- **Fontes:** [SecurityWeek — In Other News](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/) (25/12/2026), TVP World, BleepingComputer
 
 ## 2026-12-23 — Vazamento na terceirizada Scala Communications expõe até 27,57 milhões de registros da seguradora Sompo
 - **Tipo:** Incidente / Seguros e Cadeia de Suprimentos (Sompo / Scala Communications)

@@ -80,7 +80,7 @@ tags: [cves, historico, referencia]
 | 2026-12-04 | `CVE-2026-139281` | Linux Kernel | ** Patch disponível | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-04 | `CVE-2026-87887` | Acronis e Veeam (Backup) | ** Exploração ativa / CISA KEV / Patch disponível | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
 | 2026-12-04 | `CVE-2026-58072, CVE-2026-58073` | Acronis e Veeam (Backup) | ** Exploração ativa / CISA KEV (campanhas com IA) / Patch disponível (agosto/2026) | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
-| 2026-12-04 | `CVE-2026-137843` | Zimbra Collaboration Suite | ** Detalhes públicos (Rapid7) / Sem patch oficial | [zimbra.md](./05-Plataformas-e-Cloud/zimbra.md) |
+| 2026-12-04 | `CVE-2026-137843` | Zimbra Collaboration Suite | ** Patch disponível (`ZCS 10.1.23`) | [zimbra.md](./05-Plataformas-e-Cloud/zimbra.md) |
 | 2026-12-03 | `CVE-2026-137285, CVE-2026-137286, CVE-2026-137287, CVE-2026-137288, CVE-2026-137289, CVE-2026-137290` | HPE Networking Central On-Premises | ** Patch disponível (sem indícios de exploração ativa) | [hpe.md](./01-Redes-e-Infraestrutura/hpe.md) |
 | 2026-12-03 | `CVE-2026-124827` | Python / Supply Chain (PyPI) | ** Patch disponível | [python-supply-chain.md](./02-Linguagens-e-Runtimes/python-supply-chain.md) |
 | 2026-12-03 | `CVE-2026-59024, CVE-2026-59039, CVE-2026-49928, CVE-2026-45530` | Apps Android | ** Patch disponível (sem indícios de exploração ativa) | [android-apps.md](./04-Endpoints-Browsers-e-Mobile/android-apps.md) |
