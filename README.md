@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-25 12:05 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-25 16:05 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -76,6 +76,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [wolfSSL (`wolfssl.md`)](./02-Linguagens-e-Runtimes/wolfssl.md)
 
 ### 03. Bancos de Dados
+- [Adminer (`adminer.md`)](./03-Bancos-de-Dados/adminer.md)
 - [MongoDB (`mongodb.md`)](./03-Bancos-de-Dados/mongodb.md)
 - [MySQL (`mysql.md`)](./03-Bancos-de-Dados/mysql.md)
 - [Oracle (`oracle.md`)](./03-Bancos-de-Dados/oracle.md)
@@ -114,7 +115,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Splunk (`splunk.md`)](./05-Plataformas-e-Cloud/splunk.md)
 - [Trellix (`trellix.md`)](./05-Plataformas-e-Cloud/trellix.md)
 - [Vates Xen Orchestra (`vates-xen-orchestra.md`)](./05-Plataformas-e-Cloud/vates-xen-orchestra.md)
-- [WordPress — WP Rocket (`wordpress.md`)](./05-Plataformas-e-Cloud/wordpress.md)
+- [WordPress (`wordpress.md`)](./05-Plataformas-e-Cloud/wordpress.md)
 - [Zimbra Collaboration Suite (`zimbra.md`)](./05-Plataformas-e-Cloud/zimbra.md)
 - [TYPO3 CMS (`typo3.md`)](./05-Plataformas-e-Cloud/typo3.md)
 - [vBulletin (`vbulletin.md`)](./05-Plataformas-e-Cloud/vbulletin.md)

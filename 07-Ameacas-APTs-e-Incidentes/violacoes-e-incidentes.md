@@ -7,6 +7,12 @@ tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 
 # Violações e Incidentes
 
+## 2026-12-25 — Atacantes exploram falha no processamento de depósitos da Coinbase e desviam fundos corporativos
+- **Tipo:** Incidente / Criptomoedas e Falha Lógica (Coinbase)
+- **Resumo:** Em 25/12, a **Coinbase** confirmou (CSO Jeff Lunglhofer) que invasores exploraram uma falha no serviço de **processamento de depósitos** para subtrair uma quantia descrita pela empresa como *"pequena"* de seu próprio caixa corporativo. Embora analistas *on-chain* (*MLM Onchain* e *Lookonchain*) tenham rastreado saques atípicos somando cerca de **US$ 80 milhões a US$ 86 milhões** (sobretudo `USDC` e `cbBTC`, rapidamente convertidos em `ETH` e `DAI`) horas antes do comunicado, a corretora não confirmou a cifra e garantiu que **fundos de clientes, contas e sistemas centrais não foram afetados**.
+- **Afetados / Correção:** A Coinbase informou ter corrigido a falha ainda na manhã de sexta-feira (25/12) e acionado medidas de rastreamento e recuperação dos valores.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) (25/12/2026), Coinbase, MLM Onchain, Lookonchain
+
 ## 2026-12-25 — Ciberataques atingem setor energético polonês (Orlen em modo isolado e Tauron); USPS contém ataque reivindicado por The Cabal
 - **Tipo:** Incidente / Infraestrutura Crítica e Extorsão (Polônia — Orlen / Tauron / PSE | EUA — USPS / The Cabal)
 - **Resumo:** Na **Polônia**, empresas estratégicas de energia enfrentaram onda de ciberataques atribuída por autoridades a atores estatais do Leste: ransomware interrompeu o comércio de gás, terminais de pagamento de postos e portais da **Orlen** na Polônia, Lituânia e República Tcheca — levando a gigante a colocar a refinaria de Płock em *"island mode"* (refinarias e usinas seguiram operando) — enquanto a **Tauron** apura possível vazamento de clientes e o operador de rede **PSE** também esteve entre os alvos. Em incidente distinto nos **EUA**, o **USPS** confirmou ter contido invasão na semana de pico natalino sem interromper entregas postais, após o grupo de extorsão **The Cabal** reivindicar furto de registros de clientes, funcionários, transações e ~5.700 senhas em texto claro.
