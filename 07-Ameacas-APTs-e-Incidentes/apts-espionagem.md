@@ -1,11 +1,16 @@
 ---
 tecnologia: APTs e Espionagem
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-23
+ultima_atualizacao: 2026-12-25
 tags: [ameacas-incidentes, zero-day, exploracao-ativa, supply-chain, apt, ia, vazamento, cisa-kev]
 ---
 
 # APTs e Espionagem
+
+## 2026-12-25 — Grupo Lazarus reescreve backdoor BLINDINGCAN com X25519/ChaCha20 e módulos para roubar senhas do Chrome e Edge
+- **Tipo:** APT / Espionagem Cibernética e Malware (Coreia do Norte — Lazarus / Gen Threat Labs)
+- **Resumo:** Pesquisadores da **Gen Threat Labs (Gen Digital)** identificaram uma nova geração do backdoor **BLINDINGCAN** implantada pelo grupo norte-coreano **Lazarus** (*Hidden Cobra*, ligado historicamente à campanha *Operation Dream Job*) contra um alvo no **Japão** em novembro de 2026. Embora preserve comandos e formatos de resposta anteriores, o núcleo foi reescrito do zero para evadir detecções: passa a usar acordo de chaves **X25519**, criptografia **ChaCha20**, compressão **LZMA**, transporte HTTPS POST via **`libcurl`**, chamadas de sistema indiretas (*indirect syscalls*) e arquitetura modular baseada em plugins. A cadeia quase completa capturada inclui *stager* em serviço executado dentro de processos legítimos como `svchost.exe`, múltiplos carregadores via *DLL sideloading* e plugins dedicados a extrair e decriptar senhas e segredos salvos no **Google Chrome** e **Microsoft Edge**.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html) (25/12/2026), Gen Threat Labs
 
 ## 2026-12-23 — Campanha assistida por IA (ARTEX e Hermes) mira mais de 130 organizações aeroespaciais e de defesa nos EUA e Europa
 - **Tipo:** APT / Espionagem e Ameaças com IA (Hunt.io / ARTEX / Hermes)

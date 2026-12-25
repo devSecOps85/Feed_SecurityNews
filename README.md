@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-25 07:35 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-25 08:30 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -77,6 +77,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [PHP (`php.md`)](./02-Linguagens-e-Runtimes/php.md)
 - [Python / Supply Chain (`python-supply-chain.md`)](./02-Linguagens-e-Runtimes/python-supply-chain.md)
 - [Ruby (`ruby.md`)](./02-Linguagens-e-Runtimes/ruby.md)
+- [wolfSSL (`wolfssl.md`)](./02-Linguagens-e-Runtimes/wolfssl.md)
 
 ### 03. Bancos de Dados
 - [MongoDB (`mongodb.md`)](./03-Bancos-de-Dados/mongodb.md)
