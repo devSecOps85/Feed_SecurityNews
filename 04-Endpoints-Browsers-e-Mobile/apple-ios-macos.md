@@ -1,7 +1,7 @@
 ---
 tecnologia: Apple (iOS / iPadOS / macOS)
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-22
+ultima_atualizacao: 2026-12-25
 tags: [endpoints-mobile, ia, zero-day, exploracao-ativa, cisa-kev]
 ---
 
@@ -10,9 +10,9 @@ tags: [endpoints-mobile, ia, zero-day, exploracao-ativa, cisa-kev]
 ## 2026-12-22 — Apple corrige zero-day no iOS (CVE-2026-145459, CISA KEV), falha estilo Goto Fail no BoringSSL e regressão do Private Relay
 - **CVE / Severidade:** `CVE-2026-145459` (MobileBackup — CVSS 7.0), `CVE-2026-114015` (BoringSSL TLS — CVSS 8.1) e `CVE-2026-145443` (WebKit Private Relay — CVSS 6.5)
 - **Status:** Exploração ativa suspeita (`CVE-2026-145459`) / **CISA KEV** (BOD 26-04 — prazo 25/12/2026) / Patch disponível
-- **Resumo:** A **Apple** lançou atualizações emergenciais incluindo a correção de `CVE-2026-145459` (descoberta por **Maddie Stone / OpenAI** usando o `GPT-6.2 Cyber` e **Bill Marczak / Citizen Lab**), uma execução arbitrária de código no **MobileBackup** via banco SQLite malicioso que pode ter sido explorada em ataques sofisticados e direcionados anteriores ao iOS `27.3` — incluída no catálogo **CISA KEV** em 22/12. O pacote corrige também `CVE-2026-145443` (regressão do iOS `27.3` no iCloud Private Relay, embora Tommy Mysk alerte que *DNS prefetch* ainda vaza configurações DNS) e `CVE-2026-114015` (reportada por OpenAI Codex, Anthropic Research, Substrate e Katherine Leaver), bug desde 2018 no **BoringSSL** (`_boringssl_helper_copy_certificates_from_CRYPTO_BUFFERs`) comparado ao *Goto Fail* por aceitar certificados inválidos e viabilizar ataques AitM.
+- **Resumo:** A **Apple** lançou atualizações emergenciais incluindo a correção de `CVE-2026-145459` (descoberta por **Maddie Stone / OpenAI** usando o `GPT-6.2 Cyber` e **Bill Marczak / Citizen Lab**), uma execução arbitrária de código no **MobileBackup** via banco SQLite malicioso que pode ter sido explorada em ataques sofisticados e direcionados anteriores ao iOS `27.3` — incluída no catálogo **CISA KEV** em 22/12. O pacote corrige também `CVE-2026-145443` (regressão do iOS `27.3` no iCloud Private Relay, embora Tommy Mysk alerte que *DNS prefetch* ainda vaza configurações DNS) e `CVE-2026-114015` (reportada por OpenAI Codex, Anthropic Research, Substrate e Katherine Leaver), bug desde 2018 no **BoringSSL** (`_boringssl_helper_copy_certificates_from_CRYPTO_BUFFERs`) comparado ao *Goto Fail* por aceitar certificados inválidos e viabilizar ataques AitM. **Atualização (25/12/2026 — Calif / *"AirDrop Me If You Can"*):** Pesquisadores da **Calif** demonstraram que a `CVE-2026-114015` permite a um atacante em proximidade falsificar o proprietário do iPhone no handshake TLS do **AirDrop** (um certificado folha malformado fazia a verificação falhar silenciosamente e aceitar credenciais válidas do proprietário em seguida), contornando até o modo *"Apenas Contatos"* para enviar e abrir automaticamente (**zero-click**) um PDF malicioso sem nenhum toque na tela; o patch torna erros de parsing de certificado fatais.
 - **Afetados / Correção:** Atualizar imediatamente para **iOS/iPadOS `27.3.1`**, **`26.7.5`** (iPadOS), **`18.7.13`**, **`17.7.12`** (iPadOS), **macOS `27.3.1` / `26.7.5` / `15.8.5` / `14.8.10`**, **Safari `27.3.1`**, `watchOS`/`tvOS`/`visionOS`/`HomePod 27.3.1`.
-- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html) (21/12/2026), Apple, CISA KEV
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html) (21/12/2026 e [25/12/2026](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)), Apple, CISA KEV, Calif
 
 ## 2026-12-19 — Cinco apps falsos do "Meta Muse" na App Store roubam contas do Facebook mesmo com 2FA
 - **Tipo:** Malware Mobile / Phishing e Abuso de Loja Oficial (iOS / App Store)

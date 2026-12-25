@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-24 16:30 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-25 07:35 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -34,7 +34,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | 2026-12-23 | **Trellix HX** (`CVE-2026-13403` CVSS 10.0, `CVE-2026-107105`, `CVE-2026-107101`) | Três falhas críticas ligadas a ataques *zero-day* entram no **ENISA KEV**; aplicar `HX-DMZ HF1`, restringir porta `3000` e checar IoCs. | [trellix.md](./05-Plataformas-e-Cloud/trellix.md) |
 | 2026-12-23 | **ServiceNow AI Platform** (`CVE-2026-138442`, CVSS 9.3) | *Sandbox escape* com RCE sem login entra no **CISA KEV** (prazo **25/12**); atualizar instâncias *self-hosted*. | [servicenow.md](./05-Plataformas-e-Cloud/servicenow.md) |
 | 2026-12-22 | **Nu HTML Checker (W3C)** (`GHSA-h42g-x9f9-rgvr`, CVSS 9.8) | RCE via Schematron/Saxon explorada por 32h contra o **W3C** (hashes copiados); atualizar para **`26.12.22`** e remover Saxon. | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
-| 2026-12-22 | **Apple iOS / iPadOS (MobileBackup / BoringSSL)** (`CVE-2026-145459` KEV, `CVE-2026-114015`) | Zero-day suspeito de uso direcionado entra no **CISA KEV** (prazo **25/12**) + falha AitM TLS; atualizar para `27.3.1` / `18.7.13`. | [apple-ios-macos.md](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md) |
+| 2026-12-22 | **Apple iOS / iPadOS (MobileBackup / BoringSSL)** (`CVE-2026-145459` KEV, `CVE-2026-114015`) | Zero-day suspeito de uso direcionado no **CISA KEV** (prazo **25/12**) + falha BoringSSL permite abertura **zero-click** de PDFs via AirDrop; atualizar para `27.3.1` / `18.7.13`. | [apple-ios-macos.md](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md) |
 | 2026-12-21 | **Android / iOS Exploit Kits** (`CVE-2026-43499`, `CVE-2026-43284`, `CVE-2025-43520`) | Malwares **GhostBroker** e **DarkSwordBroker** e campanhas *drive-by* (**Coruna**, **DarkSword**, **GhostWave**) exploram falhas de kernel/WebKit ativamente; atualizar Android e iOS. | [malware-e-botnets.md](./07-Ameacas-APTs-e-Incidentes/malware-e-botnets.md) |
 | 2026-12-20 | **Mitel MiCollab / MiVB SVI** (`CVE-2026-146868`, `CVE-2026-146888` +6 CVEs sob ataque) | Oito falhas confirmadas sob exploração ativa e incluídas no **CISA KEV** (prazo 21/12; 15 corrigidas); atualizar para `10.3.0.105+` / `R2.1.0.9-6+`. | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
 | 2026-12-19 | **Acronis Backup (cPanel & WHM)** (`CVE-2026-152070`, `CVE-2026-152079`, CVSS 8.8) | Escalonamento local de privilégios sob ataques direcionados entra no **CISA KEV** (prazo 01/01/2027); atualizar para `1.9.3.1040 (HF6)`. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
@@ -42,10 +42,6 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | 2026-12-18 | **Ping Identity PingAM** (`CVE-2026-133146`, CVSS 9.5) | Registro de usuário reservado dá privilégio elevado temporário; incluída no **CISA KEV** (prazo 20/12). | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
 | 2026-12-18 | **Barracuda ESG** (`CVE-2026-151754`, CVSS 9.2) | Injeção de comandos no portal de logs dá `root` sob ataque zero-day e no **CISA KEV** (prazo 20/12); aplicar `BNSF-40690` / `9.4.0.033+`. | [barracuda.md](./01-Redes-e-Infraestrutura/barracuda.md) |
 | 2026-12-18 | **Drupal Core (JSON:API)** (`CVE-2026-154269`) | Falha zero-day no JSON:API expõe dados restritos e entra no **CISA KEV** (prazo 20/12); atualizar (`12.0.1` / `11.5.1` / `11.4.15` / `10.6.24`). | [drupal.md](./05-Plataformas-e-Cloud/drupal.md) |
-| 2026-12-17 | **Cisco Secure Firewall ASA / FTD** (`CVE-2026-131524`, CVSS 10.0) | RCE como `root` no servidor web VPN sob exploração ativa e no **CISA KEV** (prazo 19/12, sem workaround); atualizar. | [cisco.md](./01-Redes-e-Infraestrutura/cisco.md) |
-| 2026-12-17 | **Fortinet FortiWeb** (`CVE-2026-142383`, CVSS 9.8) | *Path traversal* na GUI cria contas admin backdoor persistentes sob ataque ativo e no **CISA KEV** (prazo 19/12); atualizar e auditar contas. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
-| 2026-12-17 | **Windows HTTP.sys (IIS2Bleed)** (`CVE-2026-145705`, CVSS 7.5) | Vazamento de memória (`machineKey`) em IIS confirmado sob exploração ativa pela Microsoft e no **CISA KEV** (prazo 19/12); aplicar patch dez/2026. | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
-| 2026-12-17 | **ASP.NET NemesIIS** (`CVE-2026-142748`, CVSS 9.8) | RCE em IIS atinge **DOJ (EUA)**, Luxemburgo e ~80 agências via **ARTEX** e worm **Autohunt** (**CISA KEV**); aplicar patch dez/2026 e reiniciar. | [dotnet-aspnet.md](./02-Linguagens-e-Runtimes/dotnet-aspnet.md) |
 
 ---
 
@@ -55,6 +51,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 - [Barracuda ESG (`barracuda.md`)](./01-Redes-e-Infraestrutura/barracuda.md)
 - [Cisco (`cisco.md`)](./01-Redes-e-Infraestrutura/cisco.md)
 - [Citrix NetScaler (`citrix.md`)](./01-Redes-e-Infraestrutura/citrix.md)
+- [Debian / Ubuntu (`debian-ubuntu.md`)](./01-Redes-e-Infraestrutura/debian-ubuntu.md)
 - [Firewalls (`firewalls.md`)](./01-Redes-e-Infraestrutura/firewalls.md)
 - [GL.iNet (`gl-inet.md`)](./01-Redes-e-Infraestrutura/gl-inet.md)
 - [Hardware e TPM (`hardware-tpm.md`)](./01-Redes-e-Infraestrutura/hardware-tpm.md)

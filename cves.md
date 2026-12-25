@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-24
+ultima_atualizacao: 2026-12-25
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,7 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-25 | `CVE-2026-159651` | Debian / Ubuntu (`anacron` `2.3-46` a `2.3-53`) | Backdoor divulgado (`oss-security`) / Patch disponível (`2.3-53.1`; Debian 13 estável não afetado) | [debian-ubuntu.md](./01-Redes-e-Infraestrutura/debian-ubuntu.md) |
 | 2026-12-24 | `CVE-2026-126983` | Windows (11 `23H2`–`26H2` / Server `2022`/`2025` — SMB AES-GMAC) | Divulgada / PoC discutida / **Sem patch da Microsoft** (Samba corrigido em dez/2026) | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
 | 2026-12-24 | `CVE-2026-125615, CVE-2026-144980, CVE-2026-139968, CVE-2026-154040, CVE-2026-150519` | Movable Type (Six Apart) | Exploração ativa (3 CVEs) / **CISA KEV** (`CVE-2026-125615`, `CVE-2026-144980`, prazo **26/12**) / Patch (`9.3.3` / `9.0.13` / `8.8.9`) | [movable-type.md](./05-Plataformas-e-Cloud/movable-type.md) |
 | 2026-12-24 | `CVE-2026-156441, CVE-2026-156442` | Violações e Incidentes (Quantum CatDV Server) | Exploração zero-day / **CISA KEV** (BOD 26-04 — prazo **26/12**) / Patch (`10.8.1`) | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
@@ -20,7 +21,7 @@ tags: [cves, historico, referencia]
 | 2026-12-23 | `CVE-2026-146388, CVE-2026-146391, CVE-2026-157425, CVE-2026-157519` (+544 CVEs Linux) | Linux Kernel (TUN / TAP / iSCSI / perf) | Patch upstream disponível (`6.1.196`–`7.4`; Debian 12/13 pendentes em TUN/iSCSI) | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
 | 2026-12-23 | `CVE-2026-13403, CVE-2026-107105, CVE-2026-107101` | Trellix HX (Appliances) | Exploração zero-day / ENISA KEV / Patch disponível (auto-update desde 12/12) | [trellix.md](./05-Plataformas-e-Cloud/trellix.md) |
 | 2026-12-23 | `CVE-2022-0434` (+ `CVE-2026-125812` WP Rocket) | Malware e Botnets (MemuPlay / PentestCode) | Explorada por agente PentestCode (patch disponível) | [malware-e-botnets.md](./07-Ameacas-APTs-e-Incidentes/malware-e-botnets.md) |
-| 2026-12-22 | `CVE-2026-145459, CVE-2026-114015, CVE-2026-145443` | Apple (iOS / iPadOS / macOS `27.3.1` / BoringSSL) | Exploração zero-day suspeita / **CISA KEV** (`CVE-2026-145459`, prazo 25/12) / Patch disponível | [apple-ios-macos.md](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md) |
+| 2026-12-22 | `CVE-2026-145459, CVE-2026-114015, CVE-2026-145443` | Apple (iOS / iPadOS / macOS `27.3.1` / BoringSSL) | Exploração zero-day suspeita (`CVE-2026-145459`) + PoC **zero-click AirDrop** (`CVE-2026-114015`, 25/12) / **CISA KEV** (prazo 25/12) / Patch disponível | [apple-ios-macos.md](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md) |
 | 2026-12-21 | `CVE-2026-43499, CVE-2026-43284, CVE-2025-43520` | Malware e Botnets (GhostBroker / DarkSwordBroker — Android e iOS) | Exploração ativa em malware e exploit kits móveis | [malware-e-botnets.md](./07-Ameacas-APTs-e-Incidentes/malware-e-botnets.md) |
 | 2026-12-21 | `CVE-2017-10271, CVE-2020-2555` | Violações e Incidentes (HMRC / Oracle WebLogic e Coherence) | Explorada em incidente de 2023 (patch disponível desde 2017 / 2020) | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
 | 2026-12-19 | `CVE-2026-98432` | Linux Kernel (IPv4 TCP options) | Teste em laboratório (sem MPTCP) / Patch disponível (out/2026) | [linux-kernel.md](./01-Redes-e-Infraestrutura/linux-kernel.md) |
