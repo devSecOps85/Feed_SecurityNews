@@ -1,11 +1,21 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-25
+ultima_atualizacao: 2026-12-26
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-26 — Grupo italiano de pagamentos Nexi revela vazamento de dados de cartões em ~42 mil transações (incluindo CVVs)
+- **Tipo:** Incidente / Serviços Financeiros e Pagamentos (Nexi — Itália)
+- **Resumo:** A gigante italiana de pagamentos digitais **Nexi** divulgou um acesso não autorizado detectado em **10/12/2026**, no qual invasores obtiveram dados de transações e cartões referentes a cerca de **42 mil operações** (~0,0001% dos 42 bilhões de transações anuais processadas pelo grupo), incluindo códigos **CVV** em um número limitado de casos e contatos de clientes em um subconjunto ainda menor. Segundo a empresa, protocolos de Autenticação Forte do Cliente (**SCA**, com biometria e confirmação via aplicativo) mitigam o abuso fraudulento apenas com os dados expostos; a Nexi conteve o acesso, reforçou monitoramento antifraude e notificou bandeiras, clientes e a autoridade italiana de proteção de dados.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) (26/12/2026), Nexi, SecurityAffairs
+
+## 2026-12-26 — Skimmer via WebRTC em script da SkyGlue expõe cartões de mais de 32 mil clientes da varejista Supré
+- **Tipo:** Incidente / Supply Chain Web e E-skimming (Supré / SkyGlue / QuickFetch)
+- **Resumo:** A varejista australiana de moda **Supré** alertou que **mais de 32 mil clientes** (~32.462 potenciais afetados) podem ter tido cartões de crédito e cartões-presente capturados na página de checkout entre **10/11 e 24/12/2026**. Segundo pesquisadores (incluindo a Sansec), a invasão partiu de um script adulterado do provedor terceirizado de análise **SkyGlue**, atribuído ao grupo **QuickFetch** (*KghRtc*): para contornar regras de CSP e logs HTTP tradicionais, o skimmer abria uma sessão **WebRTC** cifrada (AES-256-GCM sobre servidores TURN) para baixar o payload e exfiltrar silenciosamente os campos de pagamento. O script foi removido em 24/12 e os clientes começaram a ser notificados.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html) (26/12/2026), Sansec, ABC News
 
 ## 2026-12-25 — Atacantes exploram falha no processamento de depósitos da Coinbase e desviam fundos corporativos
 - **Tipo:** Incidente / Criptomoedas e Falha Lógica (Coinbase)

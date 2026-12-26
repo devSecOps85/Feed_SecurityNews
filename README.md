@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2026-12-25 21:40 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2026-12-26 11:00 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -34,10 +34,6 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | 2026-12-21 | **Android / iOS Exploit Kits** (`CVE-2026-43499`, `CVE-2026-43284`, `CVE-2025-43520`) | Malwares **GhostBroker** e **DarkSwordBroker** e campanhas *drive-by* (**Coruna**, **DarkSword**, **GhostWave**) exploram falhas de kernel/WebKit ativamente; atualizar Android e iOS. | [malware-e-botnets.md](./07-Ameacas-APTs-e-Incidentes/malware-e-botnets.md) |
 | 2026-12-20 | **Mitel MiCollab / MiVB SVI** (`CVE-2026-146868`, `CVE-2026-146888` +6 CVEs sob ataque) | Oito falhas confirmadas sob exploração ativa e incluídas no **CISA KEV** (prazo 21/12; 15 corrigidas); atualizar para `10.3.0.105+` / `R2.1.0.9-6+`. | [mitel.md](./05-Plataformas-e-Cloud/mitel.md) |
 | 2026-12-19 | **Acronis Backup (cPanel & WHM)** (`CVE-2026-152070`, `CVE-2026-152079`, CVSS 8.8) | Escalonamento local de privilégios sob ataques direcionados entra no **CISA KEV** (prazo 01/01/2027); atualizar para `1.9.3.1040 (HF6)`. | [acronis-veeam.md](./05-Plataformas-e-Cloud/acronis-veeam.md) |
-| 2026-12-18 | **SonicWall SMA 1000** (`CVE-2026-152654`, CVSS 9.8) | Bypass na REST API de gerência sob suspeita de tentativas de exploração em campo; atualizar para `12.4.3-04052+`. | [firewalls.md](./01-Redes-e-Infraestrutura/firewalls.md) |
-| 2026-12-18 | **Ping Identity PingAM** (`CVE-2026-133146`, CVSS 9.5) | Registro de usuário reservado dá privilégio elevado temporário; incluída no **CISA KEV** (prazo 20/12). | [ping-identity.md](./05-Plataformas-e-Cloud/ping-identity.md) |
-| 2026-12-18 | **Barracuda ESG** (`CVE-2026-151754`, CVSS 9.2) | Injeção de comandos no portal de logs dá `root` sob ataque zero-day e no **CISA KEV** (prazo 20/12); aplicar `BNSF-40690` / `9.4.0.033+`. | [barracuda.md](./01-Redes-e-Infraestrutura/barracuda.md) |
-| 2026-12-18 | **Drupal Core (JSON:API)** (`CVE-2026-154269`) | Falha zero-day no JSON:API expõe dados restritos e entra no **CISA KEV** (prazo 20/12); atualizar (`12.0.1` / `11.5.1` / `11.4.15` / `10.6.24`). | [drupal.md](./05-Plataformas-e-Cloud/drupal.md) |
 
 ---
 
