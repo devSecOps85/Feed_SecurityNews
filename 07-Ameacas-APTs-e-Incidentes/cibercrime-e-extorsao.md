@@ -1,11 +1,16 @@
 ---
 tecnologia: Cibercrime e Extorsão
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-22
+ultima_atualizacao: 2026-12-25
 tags: [ameacas-incidentes, exploracao-ativa, rce, ia, vazamento]
 ---
 
 # Cibercrime e Extorsão
+
+## 2026-12-25 — Operação HAECHI-VII (INTERPOL) identifica 5.760 suspeitos e apreende ~US$ 142 milhões contra fraudes financeiras digitais
+- **Tipo:** Cibercrime / Operação Policial Internacional (INTERPOL / KNPA — HAECHI-VII)
+- **Resumo:** Coordenada pela **INTERPOL** entre julho e novembro de 2026 em **48 jurisdições** com apoio da Agência Nacional de Polícia da Coreia (**KNPA**), a **Operação HAECHI-VII** identificou **5.760 suspeitos** e apreendeu cerca de **US$ 142 milhões** (sendo ~US$ 132 milhões em moeda fiduciária, ~US$ 8 milhões em criptoativos e ~US$ 2 milhões em bens físicos). A ação bloqueou aproximadamente **163 mil contas bancárias** e congelou **50 carteiras virtuais** associadas a *voice phishing*, golpes românticos, sextorsão, fraudes de investimento, BEC, fraudes em e-commerce e lavagem ligada a apostas ilegais, com apoio dos mecanismos *Silver Notices* e **I-GRIP**.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html) (25/12/2026), INTERPOL, Infosecurity Magazine
 
 ## 2026-12-22 — Novo kit AitM Demon Cookies burla MFA no Microsoft 365; NovaTokens (IA) e JuggedSMS expandem PhaaS e vishing bancário
 - **Tipo:** Cibercrime / Phishing AitM e Vishing (ZeroBEC / urlscan)
