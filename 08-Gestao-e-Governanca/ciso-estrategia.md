@@ -1,11 +1,16 @@
 ---
 tecnologia: CISO e Estratégia
 categoria: Gestão e Governança
-ultima_atualizacao: 2026-12-22
+ultima_atualizacao: 2026-12-31
 tags: [gestao-governanca, exploracao-ativa, sem-patch, ia]
 ---
 
 # CISO e Estratégia
+
+## 2026-12-31 — Pentágono publica resumo não classificado da Estratégia Cibernética de 2026 com foco em IA e postura proativa
+- **Tipo:** Estratégia / Política Cibernética e Defesa (EUA — Departamento de Defesa)
+- **Resumo:** O Departamento de Defesa dos EUA divulgou o resumo não classificado da **Estratégia Cibernética de 2026** do Pentágono, determinando maior integração de capacidades cibernéticas às operações militares, postura mais proativa contra adversários, ampliação da cooperação com o setor privado e uso intensivo de **inteligência artificial** em operações ofensivas e defensivas.
+- **Fontes:** [SecurityWeek — In Other News](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/) (31/12/2026)
 
 ## 2026-12-22 — Análise aponta gargalo de triagem após Microsoft corrigir mais de 19 mil CVEs em um ano
 - **Tipo:** Análise / Gestão de Vulnerabilidades e Estratégia (Tod Beardsley / runZero)

@@ -1,11 +1,37 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-26
+ultima_atualizacao: 2026-12-31
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2026-12-31 — Zoho confirma exfiltração de dados de clientes após engenharia social contra dois funcionários
+- **Tipo:** Incidente / Engenharia Social e CRM (Zoho)
+- **Resumo:** A fornecedora corporativa **Zoho** divulgou que atacantes comprometeram por engenharia social as contas de trabalho de dois funcionários baseados nos EUA e usaram uma delas para copiar registros de clientes (nomes, cargos, e-mails, telefones, endereços, assinaturas, renovações, faturas, contratos e históricos comerciais/suporte). A empresa garantiu que dados armazenados pelos clientes nos aplicativos, senhas, tokens e cartões/contas bancárias **não** foram comprometidos, alertando contra golpes direcionados de *phishing* usando informações de faturas e renovações.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html) (30/12/2026), [SecurityWeek](https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/) (31/12/2026), Zoho
+
+## 2026-12-31 — ZeroTier investiga invasão à plataforma Legacy Central por provável zero-day (18–22/12)
+- **Tipo:** Incidente / Rede Virtual e Exploração de Zero-Day (ZeroTier)
+- **Resumo:** A provedora de redes virtuais **ZeroTier** confirmou acesso não autorizado à rede interna, bancos de dados e dados limitados de faturamento ocorrido entre **18 e 22/12/2026**, apontando indícios preliminares de exploração de uma vulnerabilidade **zero-day** na plataforma **Legacy Central**. Embora o acesso pudesse alcançar chaves de controladores hospedados, a empresa afirmou não haver evidência de comprometimento efetivo dessas chaves.
+- **Fontes:** [SecurityWeek — In Other News](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/) (31/12/2026), ZeroTier
+
+## 2026-12-30 — Oscar Health (8,1M), ezTaxReturn (2,6M) e estado de emergência cibernética no Wyoming marcam fim de ano nos EUA
+- **Tipo:** Incidentes / Saúde, Impostos e Setor Público (EUA — Oscar Health / ezTaxReturn / Wyoming)
+- **Resumo:** Três ocorrências de alto impacto afetaram usuários e órgãos nos EUA: (1) a seguradora **Oscar Health** notificou que **8,1 milhões de pessoas** foram afetadas em três incidentes ocorridos entre novembro e dezembro (conta interna não autorizada, registros fraudulentos de prestadores e credenciais comprometidas, expondo contatos, **SSNs** e dados de seguro saúde); (2) a plataforma fiscal **ezTaxReturn** revelou vazamento ocorrido em **10/12/2026** expondo **SSNs** e formulários **W-2** de cerca de **2,6 milhões de clientes**; e (3) o governador Mark Gordon declarou **estado de emergência cibernética no Wyoming** — quarto estado norte-americano apenas em dezembro — acionando a Guarda Nacional após quatro ciberataques estatais no mês (dois com suspeita de apoio por IA).
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/) (30/12/2026, [ezTaxReturn](https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/) e [Wyoming](https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/))
+
+## 2026-12-29 — Invasor rouba código de Gemini 4 Hydrogen e Carbon em ambiente de testes do Google; Anthropic barra ataque semelhante
+- **Tipo:** Incidente / Propriedade Intelectual de IA e Nuvem (Google DeepMind / Anthropic)
+- **Resumo:** Em 29/12, o **Google** revelou (Form 8-K da Alphabet) que um atacante explorou em **24 e 25/12/2026** uma falha envolvendo credencial de funcionário para invadir um ambiente isolado de testes em nuvem e copiar código dos modelos **Gemini 4 Hydrogen** e **Gemini 4 Carbon**, com investigação em curso para identificar o autor. Na sequência (31/12), a **Anthropic** confirmou ter detectado e bloqueado com sucesso uma tentativa de intrusão semelhante contra seus sistemas, sem vazamento de código-fonte, pesos ou dados de clientes.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) (29/12/2026 e [Anthropic](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html) em 31/12/2026), [SecurityWeek](https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/) (29/12/2026 e [In Other News](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/)), Reuters
+
+## 2026-12-29 — Apache Software Foundation sofre invasão via demo pública do Apache Syncope (CVE-2026-149407)
+- **CVE / Severidade:** `CVE-2026-149407` (Apache Syncope — falha em conector padrão embutido)
+- **Tipo:** Incidente / Sistemas Internos e Backups (Apache Software Foundation)
+- **Resumo:** A **Apache Software Foundation (ASF)** revelou invasão identificada em **08/12/2026** com acesso a sistemas internos, backups e credenciais armazenadas. O vetor inicial partiu de uma instância de **demonstração pública do Apache Syncope** (que fornecia credenciais administrativas de teste aos visitantes), combinada à exploração da `CVE-2026-149407` em um pacote conector padrão para executar comandos no servidor subjacente. A ASF tirou a demo do ar, revogou e rotacionou credenciais e recomendou atualizar o Syncope removendo pacotes de conectores não utilizados.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html) (29/12/2026), ASF
 
 ## 2026-12-26 — Grupo italiano de pagamentos Nexi revela vazamento de dados de cartões em ~42 mil transações (incluindo CVVs)
 - **Tipo:** Incidente / Serviços Financeiros e Pagamentos (Nexi — Itália)
@@ -38,12 +64,12 @@ tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 - **Resumo:** Em comunicado à SEC em 21/12, a gigante norte-americana **Voya Financial** (~US$ 1,2 trilhão sob gestão/administração) revelou acesso não autorizado detectado em **29/10/2026** em dois portais — incluindo o **Voya for Professionals (VPro)** — com furto de dados pessoais e **SSNs** de consultores financeiros. Notificações estaduais no Texas (6.356) e Carolina do Sul (1.340) já somam ao menos **7.696 afetados** (fundos e acessos de clientes não foram impactados).
 - **Fontes:** [SecurityWeek](https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/) (23/12/2026)
 
-## 2026-12-22 — W3C sofre invasão de 32h via falha crítica no Nu HTML Checker (GHSA-h42g-x9f9-rgvr) e reseta todas as senhas
-- **CVE / Severidade:** `GHSA-h42g-x9f9-rgvr` (Nu HTML Checker — Crítica / CVSS 9.8, sem CVE)
-- **Tipo:** Incidente / Exploração de Vulnerabilidade e Vazamento (W3C)
-- **Resumo:** O **World Wide Web Consortium (W3C)** redefiniu as senhas de todas as contas após um invasor explorar seu validador HTML público (**Nu HTML Checker**, permitindo que esquemas Schematron invocassem execução de código Java via componente **Saxon 9.1** embutido) e circular por sistemas internos por **32 horas**. Usando chaves SSH e senhas de sistema/backup descobertas, o atacante copiou o diretório com todos os **hashes de senhas** de usuários e leu caixas de e-mail de staff/conselho em busca de pagamentos/cripto, mantendo acesso potencial a repositórios de código e documentos de membros (especificações publicadas não foram alteradas).
+## 2026-12-22 — W3C sofre invasão de 32h via falha crítica no Nu HTML Checker (CVE-2026-161211 / GHSA-h42g-x9f9-rgvr) e reseta todas as senhas
+- **CVE / Severidade:** `CVE-2026-161211` / `GHSA-h42g-x9f9-rgvr` (Nu.Validator / Nu HTML Checker — Crítica / CVSS 9.8)
+- **Tipo:** Incidente / Exploração de Vulnerabilidade e Vazamento (W3C — **CISA KEV** em 29/12/2026, prazo **19/01/2027**)
+- **Resumo:** O **World Wide Web Consortium (W3C)** redefiniu as senhas de todas as contas após um invasor explorar seu validador HTML público (**Nu HTML Checker**, permitindo que esquemas Schematron invocassem execução de código Java via componente **Saxon 9.1** embutido) e circular por sistemas internos por **32 horas**. Usando chaves SSH e senhas de sistema/backup descobertas, o atacante copiou o diretório com todos os **hashes de senhas** de usuários e leu caixas de e-mail de staff/conselho em busca de pagamentos/cripto, mantendo acesso potencial a repositórios de código e documentos de membros (especificações publicadas não foram alteradas). Em **29/12/2026**, a falha recebeu oficialmente a `CVE-2026-161211` e foi adicionada pela **CISA** ao catálogo **KEV** (prazo **19/01/2027**).
 - **Afetados / Correção:** Operadores *self-hosted* do Nu HTML Checker (`vnu.jar`, `vnu.war`, `vnu-jar`, Docker e Maven Saxon-HE) devem atualizar imediatamente para a versão **`26.12.22`** (que remove Schematron e desvincula Saxon) e rotacionar todas as credenciais acessíveis ao serviço; usuários W3C devem trocar senhas reutilizadas.
-- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html) (22/12/2026), W3C
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html) (22/12/2026 e [30/12/2026 — CISA KEV](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)), [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/) (30/12/2026), W3C, CISA KEV
 
 ## 2026-12-22 — Aplicativo Yazio confirma exposição de 26,5 milhões de usuários após invasão a ambiente analítico
 - **Tipo:** Incidente / Aplicativos de Saúde e Extorsão (Yazio)

@@ -1,11 +1,16 @@
 ---
 tecnologia: Hardware e TPM
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-15
+ultima_atualizacao: 2026-12-31
 tags: [redes-infra, ia, rce, virtualizacao]
 ---
 
 # Hardware e TPM
+
+## 2026-12-31 — Estudantes da TU Wien ganham recompensa de US$ 100 mil por cadeia de root em terminal Starlink da SpaceX
+- **Tipo:** Pesquisa / Segurança de Hardware e Telecomunicações (SpaceX Starlink / TU Wien)
+- **Resumo:** Dois estudantes da universidade austríaca **TU Wien** apresentaram no Chaos Communication Congress (**CCC**) o encadeamento de duas vulnerabilidades que concedia acesso **`root`** a um terminal de internet via satélite **Starlink**, bastando acesso à rede local (sem acesso físico ao equipamento). A **SpaceX** pagou recompensa de **US$ 100 mil** no programa de *bug bounty* e corrigiu as falhas horas após a divulgação coordenada.
+- **Fontes:** [SecurityWeek — In Other News](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/) (31/12/2026)
 
 ## 2026-12-12 — Ledger alerta usuários para moverem fundos após falha de assinatura expor chaves privadas em 8 apps cripto
 - **Tipo:** Vulnerabilidade / Criptografia e Hardware Wallet

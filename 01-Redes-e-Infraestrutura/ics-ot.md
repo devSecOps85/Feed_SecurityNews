@@ -1,11 +1,18 @@
 ---
 tecnologia: ICS e OT
 categoria: Redes e Infraestrutura
-ultima_atualizacao: 2026-12-10
+ultima_atualizacao: 2026-12-31
 tags: [redes-infra, cisa-kev, exploracao-ativa, sem-patch, ics-ot, rce, ia]
 ---
 
 # ICS e OT
+
+## 2026-12-30 — Credenciais fracas em supervisores CAREL boss (CVE-2026-149358) entram no CISA KEV sob exploração ativa
+- **CVE / Severidade:** `CVE-2026-149358` (Uso de credenciais fracas/previsíveis em contas privilegiadas nativas)
+- **Status:** Exploração ativa / **CISA KEV** (29/12/2026 — prazo **01/01/2027**) / Patch disponível
+- **Resumo:** Em 29/12, a **CISA** incluiu a `CVE-2026-149358` nos controladores supervisores prediais/industriais **CAREL** (*boss, boss one, boss micro e boss mini*) no catálogo **KEV**, com prazo curto até **01/01/2027**. A vulnerabilidade envolve credenciais padrão previsíveis/fracas em contas privilegiadas embutidas, permitindo acesso administrativo não autorizado a equipamentos expostos.
+- **Afetados / Correção:** Aplicar imediatamente o **Service Pack `1.15.0`** (modelos **CAREL boss mini** exigem adicionalmente o hotfix **`20260501`**), alterar todas as senhas padrão e isolar os supervisores da internet pública.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html) (30/12/2026), [SecurityWeek](https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/) (30/12/2026), CISA KEV
 
 ## 2026-12-10 — Turntag: 10º malware ICS conhecido atingiu centenas de CLPs Rockwell Automation (STRUVITE)
 - **Tipo:** Malware ICS / Infraestrutura Crítica (Dragos / STRUVITE)

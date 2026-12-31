@@ -1,11 +1,16 @@
 ---
 tecnologia: Apps Android
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-21
-tags: [endpoints-mobile, rce, ia, exploracao-ativa, supply-chain]
+ultima_atualizacao: 2026-12-31
+tags: [endpoints-mobile, rce, ia, exploracao-ativa, supply-chain, pqc]
 ---
 
 # Apps Android
+
+## 2026-12-31 — Google inicia rollout de TLS 1.3 pós-quântico híbrido (X25519MLKEM768) para Android 12 e superiores
+- **Tipo:** Segurança de Plataforma / Criptografia Pós-Quântica (Google Android / TLS 1.3)
+- **Resumo:** O **Google** anunciou a atualização da pilha de rede do **Android** para adotar a troca de chaves híbrida pós-quântica **`X25519MLKEM768`** (combinando `X25519` clássico com **`ML-KEM-768`** padronizado pelo NIST) como mecanismo preferencial no **TLS 1.3** em aparelhos suportados com **Android 12 ou superior** (rollout até janeiro/2027), protegendo o tráfego contra interceptações *"harvest now, decrypt later"*. Em conexões que recuam para algoritmos clássicos, o Android passa a priorizar **P-384** antes de `X25519` e rebaixa **P-256** ao final da ordem, além de restringir a confiança pública em certas ACs baseadas em `P-256`.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html) (31/12/2026), Google / Android
 
 ## 2026-12-21 — Pesquisador encadeia falha em anexos RCS para RCE zero-click no Google Messages (sem CVE)
 - **Tipo:** Vulnerabilidade Mobile / Mensageria RCS (Android / Google Messages — sem CVE)

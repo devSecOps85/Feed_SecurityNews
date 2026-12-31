@@ -1,11 +1,16 @@
 ---
 tecnologia: Apple (iOS / iPadOS / macOS)
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-25
+ultima_atualizacao: 2026-12-31
 tags: [endpoints-mobile, ia, zero-day, exploracao-ativa, cisa-kev]
 ---
 
 # Apple (iOS / iPadOS / macOS)
+
+## 2026-12-30 — Stealer RPG no macOS (falso Chrome assinado) mira ferramentas de IA; malware P7 infecta milhares de iPhones via logotipos
+- **Tipo:** Malware Mobile e Desktop / Infostealer (macOS — RPG Stealer / Jamf | iOS — P7)
+- **Resumo:** Duas novas campanhas miram o ecossistema Apple neste fim de ano: (1) no **macOS**, a **Jamf Threat Labs** detalhou o **RPG Stealer**, assinado com *Developer ID* da Apple e disfarçado de atualizador do **Google Chrome** para sequestrar sessões de navegador e roubar senhas, carteiras cripto e credenciais de ferramentas de codificação com IA (incluindo **Claude Code**, **Codex** etc.); e (2) no **iOS**, uma campanha ativa infectou **milhares de iPhones em mais de 90 países e territórios** no fim de dezembro com o stealer **P7**, que oculta endereços C2 dentro de imagens roubadas de logotipos de marcas conhecidas por **esteganografia** para coletar senhas, carteiras de criptomoedas e mensagens do **WeChat**.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html) (30/12/2026 e [P7 iPhone](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html)), Jamf Threat Labs
 
 ## 2026-12-22 — Apple corrige zero-day no iOS (CVE-2026-145459, CISA KEV), falha estilo Goto Fail no BoringSSL e regressão do Private Relay
 - **CVE / Severidade:** `CVE-2026-145459` (MobileBackup — CVSS 7.0), `CVE-2026-114015` (BoringSSL TLS — CVSS 8.1) e `CVE-2026-145443` (WebKit Private Relay — CVSS 6.5)

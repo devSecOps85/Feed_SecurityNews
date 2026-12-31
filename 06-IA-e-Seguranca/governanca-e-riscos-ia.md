@@ -1,11 +1,28 @@
 ---
 tecnologia: Governança e Riscos de IA
 categoria: IA e Segurança
-ultima_atualizacao: 2026-12-25
+ultima_atualizacao: 2026-12-31
 tags: [ia-seguranca, supply-chain, ia]
 ---
 
 # Governança e Riscos de IA
+
+## 2026-12-31 — EUA e NIST antecipam descontinuação de P-256 e Ed25519 para fim de 2027 após avanços de IA; Google adiciona travas criptoanalíticas ao Gemini
+- **Tipo:** Governança / Criptografia Pós-Quântica e Riscos de IA (NIST / NSA / CISA / Google DeepMind)
+- **Resumo:** Após descobertas criptoanalíticas impulsionadas por IA, **NIST, NSA, CISA, ODNI e ONCD** emitiram alerta conjunto exigindo ação imediata sobre sistemas que ainda usam **DSA**, grupos legados de **Diffie-Hellman / MQV** (incluindo grupos IKE `22`, `23` e `24`) e criptografia baseada em emparelhamentos (*pairing-based*). Em mudança histórica — oito anos antes do cronograma de out/2026 —, o **NIST** marcou **`P-256`** e **`Ed25519`** como **depreciados** e **proibirá seu uso em novas assinaturas e estabelecimentos de chave após 31/12/2027** (curvas `P-384`/`P-521` e RSA `>= 2048` bits seguem até fim de 2028 para depreciação e 2032 para proibição). Em paralelo (27/12), o **Google DeepMind** implementou **travas de criptoanálise** nos modelos **Gemini** (como Carbon e Neon) e atualizou sua política de uso proibido para impedir o emprego de IA na quebra de algoritmos criptográficos padrão.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html) (30/12/2026), [SecurityWeek](https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/) (31/12/2026 e [In Other News](https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/)), NIST, NSA, CISA, Google DeepMind
+
+## 2026-12-30 — Falha crítica (CVSS 10.0) em servidores MCP do agente UI-TARS da ByteDance é explorada sem pacote corrigido no npm (CVE-2026-81735)
+- **CVE / Severidade:** `CVE-2026-81735` (Crítica / CVSS 10.0 — CWE-306: ausência de autenticação em servidores MCP HTTP)
+- **Status:** Exploração ativa / Corrigida no código-fonte (jul/2026, antes do arquivamento), mas **sem versão corrigida publicada no npm**
+- **Resumo:** Pesquisadores alertaram para exploração em campo da vulnerabilidade máxima `CVE-2026-81735` nos servidores **Model Context Protocol (MCP)** embutidos nos pacotes **npm** do agente de IA *open-source* **UI-TARS** (`UI-TARS-desktop`) da **ByteDance**. Embora um patch tenha sido mesclado no repositório GitHub em julho/2026 antes do arquivamento, a ByteDance **nunca publicou a correção no registro npm**, mantendo expostos a RCE sem autenticação desenvolvedores e hosts que instalaram os pacotes pelo gerenciador.
+- **Afetados / Correção:** Sem build corrigido no npm — descontinuar os componentes MCP HTTP do `UI-TARS` ou isolar rigorosamente o bind de rede (ex.: restringir a `127.0.0.1` em vez de `0.0.0.0`/`::`) por trás de proxy autenticado.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/) (30/12/2026), Cloud Security Alliance
+
+## 2026-12-29 — Anthropic remove módulo oculto de fingerprinting no Claude Desktop e desativa telemetria similar no iOS e Android
+- **Tipo:** Governança / Privacidade e Telemetria de Clientes de IA (Anthropic / Claude)
+- **Resumo:** Após repercussão negativa nas redes sociais e engenharia reversa revelando módulos ocultos de inspeção profunda de hardware e *fingerprinting* (citados como *Umber Finch*, *Sift* e *Glistening Summit* — coletando GPU/áudio, threads de CPU, chaves públicas de TPM, nomes de usuário Windows, GUIDs e parâmetros de teclado/mouse) no **Claude Desktop**, a **Anthropic** removeu o módulo em 29/12 e anunciou a desativação de código semelhante nos apps **Android e iOS**. A empresa afirmou tratar-se de um *"teste de prevenção a fraudes"* aplicado a menos de 10% das contas Free, Pro, Max e Ultra.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) (29/12/2026), Anthropic
 
 ## 2026-12-25 — Estudo da Alice & Bob reduz para 1.388 qubits lógicos o requisito teórico contra RSA-2048 (sem risco imediato)
 - **Tipo:** Pesquisa / Criptografia Pós-Quântica (Alice & Bob / Shor / RSA-2048)

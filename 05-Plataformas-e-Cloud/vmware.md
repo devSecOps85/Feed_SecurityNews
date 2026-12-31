@@ -1,11 +1,18 @@
 ---
 tecnologia: VMware vCenter
 categoria: Plataformas Corporativas e Cloud
-ultima_atualizacao: 2026-12-25
+ultima_atualizacao: 2026-12-31
 tags: [plataformas-cloud, cisa-kev, zero-day, exploracao-ativa, rce, virtualizacao, apt]
 ---
 
 # VMware vCenter
+
+## 2026-12-31 — Terceira falha do VMware vCenter em dois meses (CVE-2026-149566) entra no CISA KEV sob exploração ativa
+- **CVE / Severidade:** `CVE-2026-149566` (Alta / CVSS 7.2 — injeção de comandos OS no workflow `sendmail`)
+- **Status:** Exploração ativa / **CISA KEV** (30/12/2026) / Patch disponível (`VMSA-2026-0012` em 17/12/2026)
+- **Resumo:** Em **30/12/2026**, a **CISA** adicionou a `CVE-2026-149566` ao catálogo **KEV** após confirmar exploração ativa — marcando a terceira vulnerabilidade do **VMware vCenter** explorada em campo nos últimos dois meses (após `CVE-2026-123890` e `CVE-2026-123903`). A falha permite a um atacante autenticado com privilégios administrativos e acesso de rede executar comandos arbitrários no sistema operacional subjacente via workflow `sendmail`.
+- **Afetados / Correção:** Aplicar imediatamente as correções do boletim **`VMSA-2026-0012`** (publicadas pela Broadcom em 17/12/2026, junto ao pacote de `9.1.2.0100` / `8.0 U3n`), restringir acesso administrativo à interface de rede de gerência do vCenter e auditar contas/execuções anômalas.
+- **Fontes:** [SecurityWeek](https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/) (31/12/2026), [The Hacker News](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html) (31/12/2026), Broadcom (`VMSA-2026-0012`), CISA KEV
 
 ## 2026-12-18 — Broadcom alerta para falha no Kubernetes em produtos VMware (CVE-2026-126533)
 - **CVE / Severidade:** CVE-2026-126533 (Alta / CVSS 8.8 — Kubernetes)
