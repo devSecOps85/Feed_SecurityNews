@@ -1,11 +1,16 @@
 ---
 tecnologia: Cibercrime e Extorsão
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-25
+ultima_atualizacao: 2027-01-01
 tags: [ameacas-incidentes, exploracao-ativa, rce, ia, vazamento]
 ---
 
 # Cibercrime e Extorsão
+
+## 2027-01-01 — Rede descentralizada de IA Bittensor sofre desvio de ~US$ 36–39 milhões via falha em biblioteca RISC Zero
+- **Tipo:** Cibercrime / Criptoativos e Migração Pós-Quântica (Bittensor / RISC Zero)
+- **Resumo:** Em 30/12/2026, a rede descentralizada de IA **Bittensor** sofreu um ataque que drenou cerca de **229 mil tokens TAO** (avaliados entre **US$ 36 milhões e US$ 39 milhões**). Os atacantes exploraram uma vulnerabilidade em uma biblioteca de terceiros da **RISC Zero** utilizada durante processo de migração pós-quântica para verificação de propriedade de carteiras, permitindo falsificar autorizações e esvaziar fundos.
+- **Fontes:** [The Hacker News — ThreatsDay](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html) (31/12/2026), Cointelegraph, PYMNTS
 
 ## 2026-12-25 — Operação HAECHI-VII (INTERPOL) identifica 5.760 suspeitos e apreende ~US$ 142 milhões contra fraudes financeiras digitais
 - **Tipo:** Cibercrime / Operação Policial Internacional (INTERPOL / KNPA — HAECHI-VII)

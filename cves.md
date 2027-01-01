@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2026-12-31
+ultima_atualizacao: 2027-01-01
 tags: [cves, historico, referencia]
 ---
 
@@ -11,11 +11,12 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | `CVE-2026-149298` | Foxit Admin Console | Exploração ativa (segredos Entra ID) / Hotfix aplicado (revogar segredos manualmente) | [foxit.md](./05-Plataformas-e-Cloud/foxit.md) |
 | 2026-12-31 | `CVE-2026-149566` | VMware (vCenter Server — `sendmail`) | Exploração ativa / **CISA KEV** (30/12/2026) / Patch (`VMSA-2026-0012`) | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
 | 2026-12-31 | `CVE-2026-94182, CVE-2026-160616, CVE-2026-160618, CVE-2026-160619` | PaperCut NG / MF | Exploração ativa em cadeia / **CISA KEV** (30/12, prazo **02/01/2027**) / **Patch (`26.0.8` / `25.0.15`)** | [papercut.md](./05-Plataformas-e-Cloud/papercut.md) |
 | 2026-12-30 | `CVE-2026-19490` | Citrix NetScaler (ADC / Gateway SAML) | Exploração ativa em massa (9.337 alvos varridos) / Patch (`14.1-73.32+` / `13.1-63.21+`) | [citrix.md](./01-Redes-e-Infraestrutura/citrix.md) |
 | 2026-12-30 | `CVE-2026-162355` (+9 falhas) | Ubiquiti UniFi OS | Patch disponível (`6.1.13+` / `5.2.18+` / `4.0.38+` / `6.0.27+`) | [ubiquiti-unifi.md](./01-Redes-e-Infraestrutura/ubiquiti-unifi.md) |
-| 2026-12-30 | `CVE-2026-160777` | HaloPSA / HaloITSM (`Halo2Shell`) | Sondagem pré-divulgação (agente IA *Numa*) / Patch (`2.250.115+`) | [halopsa.md](./05-Plataformas-e-Cloud/halopsa.md) |
+| 2026-12-30 | `CVE-2026-160777` | HaloPSA / HaloITSM (`Halo2Shell`) | Exploração ativa / **CISA KEV** (31/12, prazo **03/01/2027**) / Patch (`2.250.115+`) | [halopsa.md](./05-Plataformas-e-Cloud/halopsa.md) |
 | 2026-12-30 | `CVE-2026-81735` | Governança e Riscos de IA (ByteDance `UI-TARS` MCP) | Exploração ativa / Corrigida no código, **sem pacote corrigido no npm** | [governanca-e-riscos-ia.md](./06-IA-e-Seguranca/governanca-e-riscos-ia.md) |
 | 2026-12-30 | `CVE-2026-161211` (`GHSA-h42g-x9f9-rgvr`) | Nu.Validator / Nu HTML Checker (W3C) | Exploração ativa (W3C) / **CISA KEV** (29/12, prazo **19/01/2027**) / Patch (`26.12.22`) | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
 | 2026-12-30 | `CVE-2020-15175, CVE-2026-52728` | GLPI (Teclib / `pluginsGLPI` GenericObject) | Exploração ativa / **CISA KEV** (29/12, prazo **19/01/2027**) / Patch (`2.14.15+`) | [glpi.md](./05-Plataformas-e-Cloud/glpi.md) |

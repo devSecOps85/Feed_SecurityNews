@@ -1,11 +1,16 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2026-12-31
+ultima_atualizacao: 2027-01-01
 tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2027-01-01 — Zapier confirma acesso indevido ao Looker por ~4 meses e possível exposição de chaves de API em Zaps
+- **Tipo:** Incidente / Automação SaaS e Credenciais (Zapier / Looker)
+- **Resumo:** A plataforma de automação **Zapier** divulgou que um terceiro não autorizado comprometeu a conta de um colaborador e usou suas permissões existentes no **Looker** (ferramenta interna de análise) entre **30/03 e 27/07/2026** para consultar registros de clientes e dados de configuração de **Zaps** (incluindo fluxos pausados e excluídos). Embora as conexões criptografadas padrão (*App Connections*) não tenham sido comprometidas, o acesso expôs potenciais segredos **inseridos diretamente (hardcoded)** em etapas de automação — como chaves de API, *bearer tokens*, cabeçalhos `Authorization` e senhas em Webhooks, *Code by Zapier* ou URLs. A Zapier reforçou SSO/MFA internos e lançou uma ferramenta de auditoria/limpeza para ajudar usuários a identificar e rotacionar segredos expostos.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html) (01/01/2027), Zapier
 
 ## 2026-12-31 — Zoho confirma exfiltração de dados de clientes após engenharia social contra dois funcionários
 - **Tipo:** Incidente / Engenharia Social e CRM (Zoho)
@@ -192,8 +197,8 @@ tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
 ## 2026-12-12 — Invasão ao portal de empregos do FBI comprometeu dados de ao menos 100 mil pessoas
 - **CVE / Severidade:** CVE-2026-35273 (Oracle PeopleSoft)
 - **Tipo:** Incidente / Vazamento de Dados (Governo — EUA / ShinyHunters)
-- **Resumo:** Divulgações do Congresso dos EUA confirmaram que a invasão ao portal **FBIJobs.gov** (ocorrida em setembro de 2026 e reivindicada pelo grupo **ShinyHunters**) comprometeu dados de **ao menos 100 mil pessoas**, incluindo agentes do FBI, juízes federais e funcionários da Casa Branca e do Congresso. Os invasores exploraram uma vulnerabilidade conhecida no **Oracle PeopleSoft** (`CVE-2026-35273`) mantida sem correção, expondo números de Seguro Social, endereços, registros médicos e históricos de investigação de segurança (*security clearance*).
-- **Fontes:** SecurityWeek (12/12/2026), TechCrunch, LA Times
+- **Resumo:** Divulgações do Congresso dos EUA confirmaram que a invasão ao portal **FBIJobs.gov** (ocorrida em setembro de 2026 e reivindicada pelo grupo **ShinyHunters**) comprometeu dados de **ao menos 100 mil pessoas**, incluindo agentes do FBI, juízes federais e funcionários da Casa Branca e do Congresso. Os invasores exploraram uma vulnerabilidade conhecida no **Oracle PeopleSoft** (`CVE-2026-35273`) mantida sem correção, expondo números de Seguro Social, endereços, registros médicos e históricos de investigação de segurança (*security clearance*). Em desdobramentos de dezembro/2026, parlamentares cobraram esclarecimentos e o FBI também passou a investigar possível intrusão separada na base criminal **NCIC**.
+- **Fontes:** SecurityWeek (12/12/2026), TechCrunch, LA Times, [The Hacker News — ThreatsDay](https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html) (31/12/2026)
 
 ## 2026-12-12 — Vazamento na fintech Avant expõe dados de quase 11 milhões de pessoas
 - **Tipo:** Incidente / Vazamento de Dados e Extorsão (Avant / n0n)
