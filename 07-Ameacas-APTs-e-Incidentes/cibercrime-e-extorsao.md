@@ -1,11 +1,23 @@
 ---
 tecnologia: Cibercrime e Extorsão
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2027-01-01
+ultima_atualizacao: 2027-01-02
 tags: [ameacas-incidentes, exploracao-ativa, rce, ia, vazamento]
 ---
 
 # Cibercrime e Extorsão
+
+## 2027-01-02 — Invasão à Alby drena bitcoins de carteiras Cloud e leva empresa a pedir desligamento de Alby Hubs self-hosted vinculados
+- **Tipo:** Cibercrime / Criptoativos e Lightning Network (Alby / Alby Cloud / Alby Hub)
+- **Resumo:** A provedora de carteiras Bitcoin Lightning **Alby** confirmou que invasores comprometeram sua infraestrutura e drenaram fundos de clientes do serviço hospedado **Alby Cloud** — análises *on-chain* apontam centenas de varreduras e fechamentos de canais Lightning desde o fim de 01/01 somando cerca de **3,2 a 4,3+ BTC** (mais de **US$ 150–204 mil**). A empresa tirou do ar seu painel, APIs, relay e instâncias hospedadas do **Alby Hub**.
+- **Afetados / Correção:** Como precaução imediata, quem opera um **Alby Hub *self-hosted*** vinculado a uma conta web da Alby (ex.: via *Nostr Wallet Connect*) deve **desligar temporariamente a carteira** até o esclarecimento completo do vetor de ataque e atentar para golpes de falsa recuperação.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html) (02/01/2027), Alby
+
+## 2027-01-02 — Campanha automatizada com IA coleta mais de 23.900 tokens do WhatsApp Business para golpes em conversas reais
+- **Tipo:** Cibercrime / Engenharia Social e Abuso de APIs (WhatsApp Business / CloudSEK)
+- **Resumo:** A **CloudSEK** revelou uma campanha em andamento operada de forma coordenada por **agentes de IA** que coletou **23.926+ tokens de acesso do WhatsApp Business** em mais de **55 provedores de solução (*BSPs*)**, expondo acima de **16.000 organizações** (bancos, varejistas e órgãos governamentais). Embora a infraestrutura central do WhatsApp **não** tenha sido violada, tokens obtidos via parceiros comprometidos ou exposições externas permitem que atacantes enviem mensagens fraudulentas dentro da **conversa já existente** da vítima sob o nome e selo verificado da instituição real.
+- **Afetados / Correção:** Organizações que utilizam APIs do WhatsApp Business via BSPs devem auditar e rotacionar tokens de acesso, restringir permissões e monitorar disparos anômalos nas contas comerciais.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html) (02/01/2027), CloudSEK
 
 ## 2027-01-01 — Rede descentralizada de IA Bittensor sofre desvio de ~US$ 36–39 milhões via falha em biblioteca RISC Zero
 - **Tipo:** Cibercrime / Criptoativos e Migração Pós-Quântica (Bittensor / RISC Zero)

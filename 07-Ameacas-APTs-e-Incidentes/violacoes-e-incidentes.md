@@ -1,11 +1,17 @@
 ---
 tecnologia: Violações e Incidentes
 categoria: Ameaças, APTs e Incidentes
-ultima_atualizacao: 2027-01-01
-tags: [ameacas-incidentes, supply-chain, ia, vazamento, ransomware]
+ultima_atualizacao: 2027-01-02
+tags: [ameacas-incidentes, zero-day, sem-patch, supply-chain, ia, vazamento, ransomware]
 ---
 
 # Violações e Incidentes
+
+## 2027-01-02 — AlmaLinux sofre invasão no bug tracker via provável zero-day no MantisBT e reseta todas as senhas
+- **Status / Tipo:** Incidente / Suspeita de Zero-Day sem CVE ou patch oficial (`MantisBT` / `bugs.almalinux.org`)
+- **Resumo:** O projeto **AlmaLinux** revelou invasão ao servidor público de rastreamento de bugs (`bugs.almalinux.org`) por meio de uma provável vulnerabilidade **zero-day no MantisBT**, reportada em sigilo aos mantenedores do software (sem CVE atribuída nem patch público até o momento). O caso veio à tona após a equipe de segurança da **Anthropic** compartilhar evidências de tentativas sistemáticas envolvendo o servidor comprometido. Segundo o projeto, o acesso ficou contido ao *bug tracker*, sem evidências de movimento lateral à infraestrutura principal nem adulteração de pacotes da distribuição Linux.
+- **Afetados / Correção:** Por precaução, o AlmaLinux **redefiniu as senhas de todas as contas** que já acessaram o *bug tracker* (já que se conectam à conta central da infraestrutura), exigindo criação de nova senha antes do próximo login. Administradores de instâncias **MantisBT** expostas devem restringir acesso/monitorar logs enquanto aguardam correção oficial.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html) (02/01/2027), AlmaLinux, Anthropic
 
 ## 2027-01-01 — Zapier confirma acesso indevido ao Looker por ~4 meses e possível exposição de chaves de API em Zaps
 - **Tipo:** Incidente / Automação SaaS e Credenciais (Zapier / Looker)

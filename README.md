@@ -2,7 +2,7 @@
 
 Repositório organizado por **tema e tecnologia**, com as notícias mais recentes sempre no topo de cada arquivo.
 
-> **Última atualização:** 2027-01-02 06:10 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
+> **Última atualização:** 2027-01-02 16:05 | Consulte o [Glossário de Siglas e Termos Técnicos](./glossario.md) para definições rápidas e o [Registro Histórico de CVEs](./cves.md) para o índice cronológico consolidado de vulnerabilidades.
 
 ---
 
@@ -14,6 +14,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
+| 2027-01-02 | **MantisBT (`bugs.almalinux.org`)** (sem CVE) | Suspeita de zero-day explorado na invasão ao *bug tracker* do AlmaLinux, ainda sem CVE ou patch oficial publicado; restringir acesso e monitorar logs. | [violacoes-e-incidentes.md](./07-Ameacas-APTs-e-Incidentes/violacoes-e-incidentes.md) |
 | 2026-12-30 | **ByteDance `UI-TARS` (MCP / npm)** (`CVE-2026-81735`, CVSS 10.0) | Ausência de autenticação em servidores MCP HTTP explorada em campo; patch no código (jul/2026) **nunca foi publicado no npm** — isolar bind de rede/descontinuar. | [governanca-e-riscos-ia.md](./06-IA-e-Seguranca/governanca-e-riscos-ia.md) |
 | 2026-12-24 | **Windows 11 / Server (SMB AES-GMAC)** (`CVE-2026-126983`, CVSS 7.4/8.1) | Reuso de *nonce* com SMB Multichannel permite forjar tráfego SMB assinado sem conta e sem patch da Microsoft; exigir criptografia SMB. | [windows.md](./04-Endpoints-Browsers-e-Mobile/windows.md) |
 | 2026-12-07 | **Microsoft Exchange Server** (`CVE-2026-145693`, CVSS 9.3) | Zero-day de XSS/spoofing no OWA sob ataque ativo sem patch permanente; aplicar mitigação EM/EOMT. | [microsoft-cloud.md](./05-Plataformas-e-Cloud/microsoft-cloud.md) |
@@ -26,7 +27,7 @@ Repositório organizado por **tema e tecnologia**, com as notícias mais recente
 | Data | Tecnologia / CVE | Resumo | Nota |
 | :--- | :--- | :--- | :--- |
 | 2027-01-02 | **Apple iOS / iPadOS (`d0wnp0ur`)** (`CVE-2026-132519`, `CVE-2026-113897`) | Exploit kit *drive-by* no Safari visando **iOS 27.0–27.2.1** rouba cookies e arquivos sem interação; atualizar **`27.3+` / `26.7.4`**. | [apple-ios-macos.md](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md) |
-| 2027-01-01 | **Foxit Admin Console** (`CVE-2026-149298`, CVSS 8.2) | Falha *cross-tenant* explorada para roubar segredos do **Microsoft Entra ID** e realizar logins maliciosos em massa; **revogar client secrets** e pausar sync. | [foxit.md](./05-Plataformas-e-Cloud/foxit.md) |
+| 2027-01-01 | **Foxit Admin Console** (`CVE-2026-149298`, CVSS 8.2) | Falha *cross-tenant* expôs configs de **11 mil** clientes e credenciais Entra/Google/Okta de **4.500–5.000 orgs** (+ **eSign/Account**); **revogar client secrets e trocar senhas**. | [foxit.md](./05-Plataformas-e-Cloud/foxit.md) |
 | 2027-01-01 | **HaloPSA / HaloITSM (`Halo2Shell`)** (`CVE-2026-160777`, CVSS 9.3–9.8) | RCE pré-autenticação em `/api/Tickets` entra no **CISA KEV** em 31/12 (prazo **03/01/2027**); atualizar *self-hosted* (**`2.250.115+`**). | [halopsa.md](./05-Plataformas-e-Cloud/halopsa.md) |
 | 2026-12-31 | **VMware vCenter Server** (`CVE-2026-149566`, CVSS 7.2) | Injeção de comandos OS no workflow `sendmail` entra no **CISA KEV** (30/12; 3ª falha explorada em 2 meses); aplicar **`VMSA-2026-0012`**. | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
 | 2026-12-31 | **PaperCut NG / MF** (`CVE-2026-94182`, `CVE-2026-160616`, `CVE-2026-160618`, `CVE-2026-160619`) | Quatro falhas encadeáveis até RCE (desserialização/XML-RPC) corrigidas em **`26.0.8`/`25.0.15`** (29/12) e incluídas no **CISA KEV** (prazo **02/01**). | [papercut.md](./05-Plataformas-e-Cloud/papercut.md) |
