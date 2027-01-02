@@ -1,7 +1,7 @@
 ---
 tecnologia: Registro Histórico de CVEs
 categoria: Base de Conhecimento
-ultima_atualizacao: 2027-01-01
+ultima_atualizacao: 2027-01-02
 tags: [cves, historico, referencia]
 ---
 
@@ -11,6 +11,7 @@ tags: [cves, historico, referencia]
 
 | Data | CVE(s) | Tecnologia | Status | Nota |
 | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-02 | `CVE-2026-132519, CVE-2026-113897` | Apple (iOS / iPadOS 27 — kit `d0wnp0ur`) | Exploração ativa (*drive-by* Safari) / Patch disponível (`27.3+` / `26.7.4`) | [apple-ios-macos.md](./04-Endpoints-Browsers-e-Mobile/apple-ios-macos.md) |
 | 2027-01-01 | `CVE-2026-149298` | Foxit Admin Console | Exploração ativa (segredos Entra ID) / Hotfix aplicado (revogar segredos manualmente) | [foxit.md](./05-Plataformas-e-Cloud/foxit.md) |
 | 2026-12-31 | `CVE-2026-149566` | VMware (vCenter Server — `sendmail`) | Exploração ativa / **CISA KEV** (30/12/2026) / Patch (`VMSA-2026-0012`) | [vmware.md](./05-Plataformas-e-Cloud/vmware.md) |
 | 2026-12-31 | `CVE-2026-94182, CVE-2026-160616, CVE-2026-160618, CVE-2026-160619` | PaperCut NG / MF | Exploração ativa em cadeia / **CISA KEV** (30/12, prazo **02/01/2027**) / **Patch (`26.0.8` / `25.0.15`)** | [papercut.md](./05-Plataformas-e-Cloud/papercut.md) |

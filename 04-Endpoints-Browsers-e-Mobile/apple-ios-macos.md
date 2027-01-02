@@ -1,11 +1,18 @@
 ---
 tecnologia: Apple (iOS / iPadOS / macOS)
 categoria: Endpoints, Browsers e Mobile
-ultima_atualizacao: 2026-12-31
+ultima_atualizacao: 2027-01-02
 tags: [endpoints-mobile, ia, zero-day, exploracao-ativa, cisa-kev]
 ---
 
 # Apple (iOS / iPadOS / macOS)
+
+## 2027-01-02 — Exploit kit d0wnp0ur ataca iOS 27 sem interação via Safari (CVE-2026-132519 e CVE-2026-113897)
+- **CVE / Severidade:** `CVE-2026-132519` (WebKit *out-of-bounds write* — CVSS 8.8) e `CVE-2026-113897` (WebKit *process model* / escape de sandbox)
+- **Status:** Exploração ativa em sites comprometidos / PoC pública weaponizada em ~14h / Patch disponível (`iOS/iPadOS 27.3+` e `26.7.4`)
+- **Resumo:** Pesquisadores da **Report URI** e da **iVerify** revelaram o **`d0wnp0ur`**, primeiro exploit kit conhecido mirando o **iOS 27** (`27.0` a `27.2.1`) via Safari sem necessidade de cliques ou downloads. Baseado no template público `sl0pra1n`, o kit foi armado apenas **14 horas** após a divulgação de uma PoC funcional para `CVE-2026-132519` em 27/12/2026 e passou por **449 modificações** em uma janela de 55 horas enquanto testava visitantes reais. Encadeando falhas no WebKit (incluindo `CVE-2026-113897`), o código busca escapar do sandbox do navegador para ler arquivos locais e coletar cookies e sessões de login do Safari.
+- **Afetados / Correção:** Afeta iPhones e iPads em **iOS/iPadOS `27.0` a `27.2.1`**. Atualizar imediatamente para **iOS/iPadOS `27.3`** ou superior (atualmente **`27.3.1`**) ou **`26.7.4`** em dispositivos legados elegíveis.
+- **Fontes:** [The Hacker News](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html) (01/01/2027), Report URI, iVerify
 
 ## 2026-12-30 — Stealer RPG no macOS (falso Chrome assinado) mira ferramentas de IA; malware P7 infecta milhares de iPhones via logotipos
 - **Tipo:** Malware Mobile e Desktop / Infostealer (macOS — RPG Stealer / Jamf | iOS — P7)
